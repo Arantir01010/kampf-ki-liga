@@ -1,0 +1,8270 @@
+{
+ "Haven": {
+  "town_id": "TOWN_HEAVEN",
+  "name": "TOWN_HEAVEN",
+  "creature_faction": "Haven",
+  "buildings": [
+   {
+    "id": "Village_Hall",
+    "name": "Village_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "Town_Hall",
+    "name": "Town_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Village_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "City_Hall",
+    "name": "City_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Town_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "City_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fortification",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fortification",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 12,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fortification",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "New_Tavern",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "MarketPlace",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "MarketPlace",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "Blacksmith",
+    "name": "Blacksmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "NewBlacksmith",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "Peasant_Huts",
+    "name": "Peasant_Huts",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Haven/Peasant"
+    ],
+    "kind": "dwelling",
+    "arena": "field",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Peasant_Cabins",
+    "name": "Peasant_Cabins",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Peasant_Huts"
+    ],
+    "creatures": [
+     "Haven/Militiaman",
+     "Haven/Renegates/Landlord"
+    ],
+    "kind": "dwelling",
+    "arena": "field",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Archer_Tower",
+    "name": "Archer_Tower",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1200,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Haven/Archer"
+    ],
+    "kind": "dwelling",
+    "arena": "ArcherTower",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Marksman_Tower",
+    "name": "Marksman_Tower",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2700,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Archer_Tower"
+    ],
+    "creatures": [
+     "Haven/Marksman",
+     "Haven/Renegates/Longbowman"
+    ],
+    "kind": "dwelling",
+    "arena": "ArcherTower",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Barracks",
+    "name": "Barracks",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1500,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Blacksmith"
+    ],
+    "creatures": [
+     "Haven/Footman"
+    ],
+    "kind": "dwelling",
+    "arena": "Barrack",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Garrison",
+    "name": "Garrison",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 3000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Barracks"
+    ],
+    "creatures": [
+     "Haven/Swordsman",
+     "Haven/Renegates/Vindicator"
+    ],
+    "kind": "dwelling",
+    "arena": "Barrack",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Griffin_Tower",
+    "name": "Griffin_Tower",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 2500,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Haven/Griffin"
+    ],
+    "kind": "dwelling",
+    "arena": "GriffinBastion",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Griffin_Bastion",
+    "name": "Griffin_Bastion",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 4000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Griffin_Tower"
+    ],
+    "creatures": [
+     "Haven/Royal_Griffin",
+     "Haven/Renegates/BattleGriffin"
+    ],
+    "kind": "dwelling",
+    "arena": "GriffinBastion",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Monastery",
+    "name": "Monastery",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 3000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [
+     "Haven/Priest"
+    ],
+    "kind": "dwelling",
+    "arena": "Monastery",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Cathedral",
+    "name": "Cathedral",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 8000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Monastery"
+    ],
+    "creatures": [
+     "Haven/Cleric",
+     "Haven/Renegates/Zealot"
+    ],
+    "kind": "dwelling",
+    "arena": "Monastery",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Jousting_Arena",
+    "name": "Jousting_Arena",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 6000,
+     "wood": 15,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 10,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Stables"
+    ],
+    "creatures": [
+     "Haven/Cavalier"
+    ],
+    "kind": "dwelling",
+    "arena": "Order_Of_Paladins",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Order_of_Paladins",
+    "name": "Order_of_Paladins",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 9000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 15,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Jousting_Arena"
+    ],
+    "creatures": [
+     "Haven/Paladin",
+     "Haven/Renegates/Champion"
+    ],
+    "kind": "dwelling",
+    "arena": "Order_Of_Paladins",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Altar_of_Light",
+    "name": "Altar_of_Light",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 15,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 10
+    },
+    "prereqs": [
+     "Monastery"
+    ],
+    "creatures": [
+     "Haven/Angel"
+    ],
+    "kind": "dwelling",
+    "arena": "Angel",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Altar_of_Heaven",
+    "name": "Altar_of_Heaven",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 12000,
+     "wood": 0,
+     "ore": 20,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 10
+    },
+    "prereqs": [
+     "Altar_of_Light"
+    ],
+    "creatures": [
+     "Haven/Archangel",
+     "Haven/Renegates/Seraph"
+    ],
+    "kind": "dwelling",
+    "arena": "Angel",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Training_Grounds",
+    "name": "Training_Grounds",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 3500,
+     "wood": 10,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "TrainingGround",
+    "effect": {}
+   },
+   {
+    "id": "Monument_to_Fallen_Heroes",
+    "name": "Monument_to_Fallen_Heroes",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "Training_Grounds"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Military_Academy",
+    "effect": {}
+   },
+   {
+    "id": "Stables",
+    "name": "Stables",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2000,
+     "wood": 10,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Stable",
+    "effect": {}
+   },
+   {
+    "id": "Farms",
+    "name": "Farms",
+    "desc": "",
+    "type": "TB_SPECIAL_5",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Peasant_Huts"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Farm",
+    "effect": {
+     "growth_flat_tier": 1,
+     "growth_flat": 5
+    }
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 2000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "Shipyard3",
+    "effect": {}
+   },
+   {
+    "id": "Colossus",
+    "name": "Colossus",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "MFh",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "Peasant_Huts",
+    "upgraded": "Peasant_Cabins"
+   },
+   "2": {
+    "base": "Archer_Tower",
+    "upgraded": "Marksman_Tower"
+   },
+   "3": {
+    "base": "Barracks",
+    "upgraded": "Garrison"
+   },
+   "4": {
+    "base": "Griffin_Tower",
+    "upgraded": "Griffin_Bastion"
+   },
+   "5": {
+    "base": "Monastery",
+    "upgraded": "Cathedral"
+   },
+   "6": {
+    "base": "Jousting_Arena",
+    "upgraded": "Order_of_Paladins"
+   },
+   "7": {
+    "base": "Altar_of_Light",
+    "upgraded": "Altar_of_Heaven"
+   }
+  }
+ },
+ "Inferno": {
+  "town_id": "TOWN_INFERNO",
+  "name": "TOWN_INFERNO",
+  "creature_faction": "Inferno",
+  "buildings": [
+   {
+    "id": "Village_Hall",
+    "name": "Village_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "town",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "Town_Hall",
+    "name": "Town_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Village_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "town",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "City_Hall",
+    "name": "City_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Town_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "town",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "City_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "town",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "fort",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "fort",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 15,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Sacrificial_Pit",
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "fort",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "tavern",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "marketplace",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "marketplace",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "Blacksmith",
+    "name": "Blacksmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "blacksmith",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "magicguild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "magicguild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "magicguild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "magicguild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "magicguild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "Familiar_Crucible",
+    "name": "Familiar_Crucible",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 400,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Inferno/Familiar"
+    ],
+    "kind": "dwelling",
+    "arena": "impcrucible",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Imp_Crucible",
+    "name": "Imp_Crucible",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 1200,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Familiar_Crucible"
+    ],
+    "creatures": [
+     "Inferno/Imp",
+     "Inferno/3rd/Quasit"
+    ],
+    "kind": "dwelling",
+    "arena": "impcrucible",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Demon_Gate",
+    "name": "Demon_Gate",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Inferno/Demon"
+    ],
+    "kind": "dwelling",
+    "arena": "demongate",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Demon_Portal",
+    "name": "Demon_Portal",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2500,
+     "wood": 10,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Demon_Gate"
+    ],
+    "creatures": [
+     "Inferno/HornedDemon",
+     "Inferno/3rd/HornedLeaper"
+    ],
+    "kind": "dwelling",
+    "arena": "demongate",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Kennels",
+    "name": "Kennels",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1200,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 2,
+     "gem": 0
+    },
+    "prereqs": [
+     "Tavern"
+    ],
+    "creatures": [
+     "Inferno/HellHound"
+    ],
+    "kind": "dwelling",
+    "arena": "kennels",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Cerberi_Kennels",
+    "name": "Cerberi_Kennels",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2500,
+     "wood": 15,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "Kennels"
+    ],
+    "creatures": [
+     "Inferno/Cerberius",
+     "Inferno/3rd/FirebreatherHound"
+    ],
+    "kind": "dwelling",
+    "arena": "kennels",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Hall_of_Temptations",
+    "name": "Hall_of_Temptations",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 3500,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 0,
+     "sulfur": 3,
+     "gem": 0
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [
+     "Inferno/Succubus"
+    ],
+    "kind": "dwelling",
+    "arena": "hallofsigns",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Hall_of_Sins",
+    "name": "Hall_of_Sins",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 5,
+     "crystal": 3,
+     "sulfur": 5,
+     "gem": 3
+    },
+    "prereqs": [
+     "Hall_of_Temptations"
+    ],
+    "creatures": [
+     "Inferno/InfernalSuccubus",
+     "Inferno/3rd/SuccubusSeducer"
+    ],
+    "kind": "dwelling",
+    "arena": "hallofsigns",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Hell_Hole",
+    "name": "Hell_Hole",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 4000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Inferno/Nightmare"
+    ],
+    "kind": "dwelling",
+    "arena": "hellhole",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Hell_Chasm",
+    "name": "Hell_Chasm",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 6000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 7,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [
+     "Hell_Hole"
+    ],
+    "creatures": [
+     "Inferno/FrightfulNightmare",
+     "Inferno/3rd/Hellmare"
+    ],
+    "kind": "dwelling",
+    "arena": "hellhole",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Temple_of_the_Damned",
+    "name": "Temple_of_the_Damned",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Hall_of_Temptations"
+    ],
+    "creatures": [
+     "Inferno/PitFiend"
+    ],
+    "kind": "dwelling",
+    "arena": "templeofdamned",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Desecrated_Temple",
+    "name": "Desecrated_Temple",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 8000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 7
+    },
+    "prereqs": [
+     "Temple_of_the_Damned"
+    ],
+    "creatures": [
+     "Inferno/Balor",
+     "Inferno/3rd/PitSpawn"
+    ],
+    "kind": "dwelling",
+    "arena": "templeofdamned",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Forsaken_Palace",
+    "name": "Forsaken_Palace",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Inferno/Devil"
+    ],
+    "kind": "dwelling",
+    "arena": "forsakenpalace",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Sinister_Palace",
+    "name": "Sinister_Palace",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 15,
+     "crystal": 0,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [
+     "Forsaken_Palace"
+    ],
+    "creatures": [
+     "Inferno/ArchDevil_",
+     "Inferno/3rd/ArchDemon"
+    ],
+    "kind": "dwelling",
+    "arena": "forsakenpalace",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Infernal_Loom",
+    "name": "Infernal_Loom",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 2,
+     "crystal": 0,
+     "sulfur": 2,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "infloom",
+    "effect": {}
+   },
+   {
+    "id": "Brimstone_Clouds",
+    "name": "Brimstone_Clouds",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "Demon_Gate"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Brimstone_Clouds",
+    "effect": {
+     "growth_flat_tier": 2,
+     "growth_flat": 2
+    }
+   },
+   {
+    "id": "Halls_of_Horror",
+    "name": "Halls_of_Horror",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "Hell_Hole"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Halls_of_Horror",
+    "effect": {
+     "growth_flat_tier": 5,
+     "growth_flat": 1
+    }
+   },
+   {
+    "id": "Sacrificial_Pit",
+    "name": "Sacrificial_Pit",
+    "desc": "",
+    "type": "TB_SPECIAL_5",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "sacrificialpit",
+    "effect": {}
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 2000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "shipyard",
+    "effect": {}
+   },
+   {
+    "id": "Diety_of_Fire",
+    "name": "Diety_of_Fire",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "Grail",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "Familiar_Crucible",
+    "upgraded": "Imp_Crucible"
+   },
+   "2": {
+    "base": "Demon_Gate",
+    "upgraded": "Demon_Portal"
+   },
+   "3": {
+    "base": "Kennels",
+    "upgraded": "Cerberi_Kennels"
+   },
+   "4": {
+    "base": "Hall_of_Temptations",
+    "upgraded": "Hall_of_Sins"
+   },
+   "5": {
+    "base": "Hell_Hole",
+    "upgraded": "Hell_Chasm"
+   },
+   "6": {
+    "base": "Temple_of_the_Damned",
+    "upgraded": "Desecrated_Temple"
+   },
+   "7": {
+    "base": "Forsaken_Palace",
+    "upgraded": "Sinister_Palace"
+   }
+  }
+ },
+ "Necromancy": {
+  "town_id": "TOWN_NECROMANCY",
+  "name": "TOWN_NECROMANCY",
+  "creature_faction": "Necropolis",
+  "buildings": [
+   {
+    "id": "VillageHall",
+    "name": "VillageHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "Town_Hall",
+    "name": "Town_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "ForgottenCrypt",
+     "VillageHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "City_Hall",
+    "name": "City_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Town_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "City_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "RuinedTower",
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 12,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "Tavern",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "MarketPlace_Silo",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "MarketPlace_Silo",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "Blacksmith",
+    "name": "Blacksmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "Blacksmith",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "Graveyard",
+    "name": "Graveyard",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 300,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Necropolis/Skeleton"
+    ],
+    "kind": "dwelling",
+    "arena": "GraveYard",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Boneyard",
+    "name": "Boneyard",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 900,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Graveyard"
+    ],
+    "creatures": [
+     "Necropolis/Skeleton_Archer",
+     "Necropolis/3rd/SkeletonWarrior"
+    ],
+    "kind": "dwelling",
+    "arena": "GraveYard",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "ForgottenCrypt",
+    "name": "ForgottenCrypt",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 800,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "VillageHall"
+    ],
+    "creatures": [
+     "Necropolis/Walking_Dead"
+    ],
+    "kind": "dwelling",
+    "arena": "Crypt",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "DreadedCrypt",
+    "name": "DreadedCrypt",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "ForgottenCrypt"
+    ],
+    "creatures": [
+     "Necropolis/Zombie",
+     "Necropolis/3rd/DiseaseZombie"
+    ],
+    "kind": "dwelling",
+    "arena": "Crypt",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "RuinedTower",
+    "name": "RuinedTower",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [
+     "Necropolis/Manes"
+    ],
+    "kind": "dwelling",
+    "arena": "Ruinedtower",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "HauntedTower",
+    "name": "HauntedTower",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "RuinedTower"
+    ],
+    "creatures": [
+     "Necropolis/Ghosts",
+     "Necropolis/3rd/Poltergeist"
+    ],
+    "kind": "dwelling",
+    "arena": "Ruinedtower",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Mansion",
+    "name": "Mansion",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 1500,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Tavern"
+    ],
+    "creatures": [
+     "Necropolis/Vampire"
+    ],
+    "kind": "dwelling",
+    "arena": "Estate",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Estate",
+    "name": "Estate",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 4000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "Mansion"
+    ],
+    "creatures": [
+     "Necropolis/Vampire_Lord",
+     "Necropolis/3rd/Nosferatu"
+    ],
+    "kind": "dwelling",
+    "arena": "Estate",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Mausoleum",
+    "name": "Mausoleum",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "NecromancyAmplifier"
+    ],
+    "creatures": [
+     "Necropolis/Lich"
+    ],
+    "kind": "dwelling",
+    "arena": "Mausoleum",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "GreatMausoleum",
+    "name": "GreatMausoleum",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 6000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Mausoleum"
+    ],
+    "creatures": [
+     "Necropolis/Demilich",
+     "Necropolis/3rd/LichMaster"
+    ],
+    "kind": "dwelling",
+    "arena": "Mausoleum",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "HallOfDarkness",
+    "name": "HallOfDarkness",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 4000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "unholytemple"
+    ],
+    "creatures": [
+     "Necropolis/Wight"
+    ],
+    "kind": "dwelling",
+    "arena": "Hall_of_Darkness",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "DarkCathedral",
+    "name": "DarkCathedral",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 8000,
+     "wood": 10,
+     "ore": 5,
+     "mercury": 10,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "HallOfDarkness"
+    ],
+    "creatures": [
+     "Necropolis/Wraith",
+     "Necropolis/3rd/Banshee"
+    ],
+    "kind": "dwelling",
+    "arena": "Hall_of_Darkness",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "DragonGraveyard",
+    "name": "DragonGraveyard",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 6000,
+     "wood": 20,
+     "ore": 20,
+     "mercury": 20,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Castle"
+    ],
+    "creatures": [
+     "Necropolis/Bone_Dragon"
+    ],
+    "kind": "dwelling",
+    "arena": "DragonGraveyrd",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "DragonVault",
+    "name": "DragonVault",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 8000,
+     "wood": 20,
+     "ore": 10,
+     "mercury": 15,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "DragonGraveyard"
+    ],
+    "creatures": [
+     "Necropolis/Shadow_Dragon",
+     "Necropolis/3rd/HorrorDragon"
+    ],
+    "kind": "dwelling",
+    "arena": "DragonGraveyrd",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "NecromancyAmplifier",
+    "name": "NecromancyAmplifier",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "NecromancyAmplifier",
+    "effect": {}
+   },
+   {
+    "id": "unholytemple",
+    "name": "unholytemple",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "UnholyTemple",
+    "effect": {}
+   },
+   {
+    "id": "UnearthedGraves",
+    "name": "UnearthedGraves",
+    "desc": "",
+    "type": "TB_SPECIAL_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 500,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "Graveyard"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "UneartheGrave",
+    "effect": {
+     "growth_flat_tier": 1,
+     "growth_flat": 6
+    }
+   },
+   {
+    "id": "DragonTombstone",
+    "name": "DragonTombstone",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 3000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "DragonGraveyard"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "DragonTombstone",
+    "effect": {
+     "growth_flat_tier": 7,
+     "growth_flat": 1
+    }
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 2000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "Shipyard",
+    "effect": {}
+   },
+   {
+    "id": "ObeliskOfConfinedSouls",
+    "name": "ObeliskOfConfinedSouls",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "Grail",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "Graveyard",
+    "upgraded": "Boneyard"
+   },
+   "2": {
+    "base": "ForgottenCrypt",
+    "upgraded": "DreadedCrypt"
+   },
+   "3": {
+    "base": "RuinedTower",
+    "upgraded": "HauntedTower"
+   },
+   "4": {
+    "base": "Mansion",
+    "upgraded": "Estate"
+   },
+   "5": {
+    "base": "Mausoleum",
+    "upgraded": "GreatMausoleum"
+   },
+   "6": {
+    "base": "HallOfDarkness",
+    "upgraded": "DarkCathedral"
+   },
+   "7": {
+    "base": "DragonGraveyard",
+    "upgraded": "DragonVault"
+   }
+  }
+ },
+ "Dungeon": {
+  "town_id": "TOWN_DUNGEON",
+  "name": "TOWN_DUNGEON",
+  "creature_faction": "Dungeon",
+  "buildings": [
+   {
+    "id": "VillageHall",
+    "name": "VillageHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "TownHall",
+    "name": "TownHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "VillageHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "CityHall",
+    "name": "CityHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "TownHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "CityHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "townhall",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "fort",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "fort",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 12,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "fort",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "tavern",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "market_place_silo",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "market_place_silo",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "Blacksmith",
+    "name": "Blacksmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "blacksmith",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "mg",
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "mg",
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "mg",
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "mg",
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "mg",
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "BattleSchool",
+    "name": "BattleSchool",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 400,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dungeon/Scout"
+    ],
+    "kind": "dwelling",
+    "arena": "battle_school",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "BattleAcademy",
+    "name": "BattleAcademy",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 1200,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "BattleSchool"
+    ],
+    "creatures": [
+     "Dungeon/Assassin",
+     "Dungeon/3rd/Stalker"
+    ],
+    "kind": "dwelling",
+    "arena": "battle_school",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "BloodStone",
+    "name": "BloodStone",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dungeon/Witch"
+    ],
+    "kind": "dwelling",
+    "arena": "blood_stone",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "BloodMemorial",
+    "name": "BloodMemorial",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2500,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 3,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "BloodStone"
+    ],
+    "creatures": [
+     "Dungeon/Blood_Witch",
+     "Dungeon/3rd/BloodWitch2"
+    ],
+    "kind": "dwelling",
+    "arena": "blood_stone",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Labyrinth",
+    "name": "Labyrinth",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1200,
+     "wood": 5,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Blacksmith"
+    ],
+    "creatures": [
+     "Dungeon/Minotaur"
+    ],
+    "kind": "dwelling",
+    "arena": "maze",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Maze",
+    "name": "Maze",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2500,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "Labyrinth"
+    ],
+    "creatures": [
+     "Dungeon/Minotaur_King",
+     "Dungeon/3rd/MinotaurCaptain"
+    ],
+    "kind": "dwelling",
+    "arena": "maze",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "DarkPastures",
+    "name": "DarkPastures",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2000,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dungeon/Rider"
+    ],
+    "kind": "dwelling",
+    "arena": "wicked_pastures",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "WickedPastures",
+    "name": "WickedPastures",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 4000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "DarkPastures"
+    ],
+    "creatures": [
+     "Dungeon/Ravager",
+     "Dungeon/3rd/BlackRider"
+    ],
+    "kind": "dwelling",
+    "arena": "wicked_pastures",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "DampCavern",
+    "name": "DampCavern",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2500,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dungeon/Hydra"
+    ],
+    "kind": "dwelling",
+    "arena": "chaos_cavern",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "ChaosCavern",
+    "name": "ChaosCavern",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 4000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 10,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "DampCavern"
+    ],
+    "creatures": [
+     "Dungeon/Chaos_Hydra",
+     "Dungeon/3rd/AcidicHydra"
+    ],
+    "kind": "dwelling",
+    "arena": "chaos_cavern",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "MatronChambers",
+    "name": "MatronChambers",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 4000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 4,
+     "crystal": 0,
+     "sulfur": 4,
+     "gem": 4
+    },
+    "prereqs": [
+     "HallOfIntrigue"
+    ],
+    "creatures": [
+     "Dungeon/Matron"
+    ],
+    "kind": "dwelling",
+    "arena": "matron_chambers",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "MatriarchChambers",
+    "name": "MatriarchChambers",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 6000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "MatronChambers"
+    ],
+    "creatures": [
+     "Dungeon/Matriarch",
+     "Dungeon/3rd/ShadowMistress"
+    ],
+    "kind": "dwelling",
+    "arena": "matron_chambers",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "DragonLair",
+    "name": "DragonLair",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 12000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 15,
+     "sulfur": 15,
+     "gem": 0
+    },
+    "prereqs": [
+     "DarkPastures"
+    ],
+    "creatures": [
+     "Dungeon/Deep_Dragon"
+    ],
+    "kind": "dwelling",
+    "arena": "dragon",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "DragonThrone",
+    "name": "DragonThrone",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 15000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 15,
+     "sulfur": 20,
+     "gem": 0
+    },
+    "prereqs": [
+     "DragonLair"
+    ],
+    "creatures": [
+     "Dungeon/Black_Dragon",
+     "Dungeon/3rd/RedDragon"
+    ],
+    "kind": "dwelling",
+    "arena": "dragon",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "AltarOfElements",
+    "name": "AltarOfElements",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "altar_of_elements",
+    "effect": {}
+   },
+   {
+    "id": "AltarOfPrimalChaos",
+    "name": "AltarOfPrimalChaos",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 3000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "AltarOfElements"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "altar_of_elements",
+    "effect": {}
+   },
+   {
+    "id": "RitualPit",
+    "name": "RitualPit",
+    "desc": "",
+    "type": "TB_SPECIAL_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "BloodStone"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "ritual_pit",
+    "effect": {}
+   },
+   {
+    "id": "TradeGuild",
+    "name": "TradeGuild",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "trade_guild",
+    "effect": {}
+   },
+   {
+    "id": "HallOfIntrigue",
+    "name": "HallOfIntrigue",
+    "desc": "",
+    "type": "TB_SPECIAL_6",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "hall_of_inrigue",
+    "effect": {}
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "shipyard",
+    "effect": {}
+   },
+   {
+    "id": "DarkGuardian",
+    "name": "DarkGuardian",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "grail",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "BattleSchool",
+    "upgraded": "BattleAcademy"
+   },
+   "2": {
+    "base": "BloodStone",
+    "upgraded": "BloodMemorial"
+   },
+   "3": {
+    "base": "Labyrinth",
+    "upgraded": "Maze"
+   },
+   "4": {
+    "base": "DarkPastures",
+    "upgraded": "WickedPastures"
+   },
+   "5": {
+    "base": "DampCavern",
+    "upgraded": "ChaosCavern"
+   },
+   "6": {
+    "base": "MatronChambers",
+    "upgraded": "MatriarchChambers"
+   },
+   "7": {
+    "base": "DragonLair",
+    "upgraded": "DragonThrone"
+   }
+  }
+ },
+ "Academy": {
+  "town_id": "TOWN_ACADEMY",
+  "name": "TOWN_ACADEMY",
+  "creature_faction": "Academy",
+  "buildings": [
+   {
+    "id": "VillageHall",
+    "name": "VillageHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "TownHall",
+    "name": "TownHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Magic_Guild_1",
+     "VillageHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "CityHall",
+    "name": "CityHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "TownHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "CityHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 15,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "Taverna",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "MarketPlace",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "MarketPlace",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "Blacksmith",
+    "name": "Blacksmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "Blacksmith",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "VillageHall"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "Workshop",
+    "name": "Workshop",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Academy/Gremlin"
+    ],
+    "kind": "dwelling",
+    "arena": "Workshop",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Manufactory",
+    "name": "Manufactory",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Workshop"
+    ],
+    "creatures": [
+     "Academy/Master_Gremlin",
+     "Academy/3rd/GremlinSaboteur"
+    ],
+    "kind": "dwelling",
+    "arena": "Workshop",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "StoneParapet",
+    "name": "StoneParapet",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1200,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Academy/Stone_Gargoyle"
+    ],
+    "kind": "dwelling",
+    "arena": "Stoneparapet",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "ObsidianParapet",
+    "name": "ObsidianParapet",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2400,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "StoneParapet"
+    ],
+    "creatures": [
+     "Academy/Obsidian_Gargoyle",
+     "Academy/3rd/MarbleGargoyle"
+    ],
+    "kind": "dwelling",
+    "arena": "Stoneparapet",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "GolemForge",
+    "name": "GolemForge",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "Blacksmith"
+    ],
+    "creatures": [
+     "Academy/Iron_Golem"
+    ],
+    "kind": "dwelling",
+    "arena": "GolemForge",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "GolemFoundry",
+    "name": "GolemFoundry",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2500,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "GolemForge"
+    ],
+    "creatures": [
+     "Academy/Steel_Golem",
+     "Academy/3rd/ObsidianGolem"
+    ],
+    "kind": "dwelling",
+    "arena": "GolemForge",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "MageTower",
+    "name": "MageTower",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 2200,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 10,
+     "gem": 5
+    },
+    "prereqs": [],
+    "creatures": [
+     "Academy/Magi"
+    ],
+    "kind": "dwelling",
+    "arena": "MageTower",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "ArchmageTower",
+    "name": "ArchmageTower",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 10,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "MageTower"
+    ],
+    "creatures": [
+     "Academy/Arch_Magi",
+     "Academy/3rd/CombatMage"
+    ],
+    "kind": "dwelling",
+    "arena": "MageTower",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "PinnacleOfWishes",
+    "name": "PinnacleOfWishes",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2500,
+     "wood": 10,
+     "ore": 5,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Academy/Genie"
+    ],
+    "kind": "dwelling",
+    "arena": "PinnacleofWishes",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "AltarOfWishes",
+    "name": "AltarOfWishes",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 6000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "PinnacleOfWishes"
+    ],
+    "creatures": [
+     "Academy/Master_Genie",
+     "Academy/3rd/DjinnVizier"
+    ],
+    "kind": "dwelling",
+    "arena": "PinnacleofWishes",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "SilverPavilion",
+    "name": "SilverPavilion",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 10
+    },
+    "prereqs": [
+     "Library"
+    ],
+    "creatures": [
+     "Academy/Rakshasa"
+    ],
+    "kind": "dwelling",
+    "arena": "SilverPavilion",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "GoldenPavilion",
+    "name": "GoldenPavilion",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 8000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 10,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [
+     "SilverPavilion"
+    ],
+    "creatures": [
+     "Academy/Rakshasa_Rukh",
+     "Academy/3rd/RakshasaKshatri"
+    ],
+    "kind": "dwelling",
+    "arena": "SilverPavilion",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "CloudTemple",
+    "name": "CloudTemple",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 12000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [],
+    "creatures": [
+     "Academy/Giant"
+    ],
+    "kind": "dwelling",
+    "arena": "CloudTemple",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "ThundercloudTemple",
+    "name": "ThundercloudTemple",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 12000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 10
+    },
+    "prereqs": [
+     "CloudTemple"
+    ],
+    "creatures": [
+     "Academy/Titan",
+     "Academy/3rd/StormLord"
+    ],
+    "kind": "dwelling",
+    "arena": "CloudTemple",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Library",
+    "name": "Library",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 3000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "MageTower",
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Library",
+    "effect": {}
+   },
+   {
+    "id": "ArcaneForge",
+    "name": "ArcaneForge",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 1,
+     "ore": 1,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "ArcaneForge",
+    "effect": {}
+   },
+   {
+    "id": "ArtifactMerchant",
+    "name": "ArtifactMerchant",
+    "desc": "",
+    "type": "TB_SPECIAL_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "ArtefactMerchant",
+    "effect": {}
+   },
+   {
+    "id": "TreasureCave",
+    "name": "TreasureCave",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 3000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "PinnacleOfWishes"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "TreasureCave",
+    "effect": {
+     "growth_flat_tier": 5,
+     "growth_flat": 2,
+     "gold_flat": 500
+    }
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 2000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "Shipyard",
+    "effect": {}
+   },
+   {
+    "id": "Skyship",
+    "name": "Skyship",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "Grail",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "Workshop",
+    "upgraded": "Manufactory"
+   },
+   "2": {
+    "base": "StoneParapet",
+    "upgraded": "ObsidianParapet"
+   },
+   "3": {
+    "base": "GolemForge",
+    "upgraded": "GolemFoundry"
+   },
+   "4": {
+    "base": "MageTower",
+    "upgraded": "ArchmageTower"
+   },
+   "5": {
+    "base": "PinnacleOfWishes",
+    "upgraded": "AltarOfWishes"
+   },
+   "6": {
+    "base": "SilverPavilion",
+    "upgraded": "GoldenPavilion"
+   },
+   "7": {
+    "base": "CloudTemple",
+    "upgraded": "ThundercloudTemple"
+   }
+  }
+ },
+ "Preserve": {
+  "town_id": "TOWN_PRESERVE",
+  "name": "TOWN_PRESERVE",
+  "creature_faction": "Preserve",
+  "buildings": [
+   {
+    "id": "Village_Hall",
+    "name": "Village_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "Town_Hall",
+    "name": "Town_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Village_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "City_Hall",
+    "name": "City_Hall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Town_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "City_Hall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "TownHall",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 15,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "Tavern",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "MarketPlace",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "MarketPlace",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "Blacksmith",
+    "name": "Blacksmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "Blacksmith",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "MagicGuild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "FaerieTrees",
+    "name": "FaerieTrees",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 300,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Preserve/Pixie"
+    ],
+    "kind": "dwelling",
+    "arena": "FaerieTree",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "FaeriePenates",
+    "name": "FaeriePenates",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 900,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "FaerieTrees"
+    ],
+    "creatures": [
+     "Preserve/Sprite",
+     "Preserve/3rd/Dryad"
+    ],
+    "kind": "dwelling",
+    "arena": "FaerieTree",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "WoodGuardQuarters",
+    "name": "WoodGuardQuarters",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1100,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Preserve/Blade_Juggler"
+    ],
+    "kind": "dwelling",
+    "arena": "WoodGuard",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "WoodGuardTerraces",
+    "name": "WoodGuardTerraces",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 10,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 2,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "WoodGuardQuarters"
+    ],
+    "creatures": [
+     "Preserve/War_Dancer",
+     "Preserve/3rd/BladeSinger"
+    ],
+    "kind": "dwelling",
+    "arena": "WoodGuard",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "HighCabins",
+    "name": "HighCabins",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1500,
+     "wood": 12,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Preserve/Wood_Elf"
+    ],
+    "kind": "dwelling",
+    "arena": "HighCabins",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "HighPalace",
+    "name": "HighPalace",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2000,
+     "wood": 15,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "HighCabins"
+    ],
+    "creatures": [
+     "Preserve/Grand_Elf",
+     "Preserve/3rd/SharpShooter"
+    ],
+    "kind": "dwelling",
+    "arena": "HighCabins",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "RingOfStones",
+    "name": "RingOfStones",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 3,
+     "sulfur": 0,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [
+     "Preserve/Druid"
+    ],
+    "kind": "dwelling",
+    "arena": "RingOfStones",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "Stonehedge",
+    "name": "Stonehedge",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 4000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "RingOfStones"
+    ],
+    "creatures": [
+     "Preserve/Druid_Elder",
+     "Preserve/3rd/HighDruid"
+    ],
+    "kind": "dwelling",
+    "arena": "RingOfStones",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "UnicornGlade",
+    "name": "UnicornGlade",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [],
+    "creatures": [
+     "Preserve/Unicorn"
+    ],
+    "kind": "dwelling",
+    "arena": "UnicornGlade",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "UnicornArena",
+    "name": "UnicornArena",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 6000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 10
+    },
+    "prereqs": [
+     "UnicornGlade"
+    ],
+    "creatures": [
+     "Preserve/War_Unicorn",
+     "Preserve/3rd/WhiteUnicorn"
+    ],
+    "kind": "dwelling",
+    "arena": "UnicornGlade",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "TreantArches",
+    "name": "TreantArches",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 4000,
+     "wood": 15,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 3
+    },
+    "prereqs": [],
+    "creatures": [
+     "Preserve/Treant"
+    ],
+    "kind": "dwelling",
+    "arena": "TreantArches",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "TreantAlcove",
+    "name": "TreantAlcove",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 8000,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 7,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "TreantArches"
+    ],
+    "creatures": [
+     "Preserve/Treant_Guardian",
+     "Preserve/3rd/AngerTreant"
+    ],
+    "kind": "dwelling",
+    "arena": "TreantArches",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "ForestNest",
+    "name": "ForestNest",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 8000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 15,
+     "sulfur": 0,
+     "gem": 15
+    },
+    "prereqs": [],
+    "creatures": [
+     "Preserve/Green_Dragon"
+    ],
+    "kind": "dwelling",
+    "arena": "ForestNest",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "GoldenNest",
+    "name": "GoldenNest",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 10,
+     "sulfur": 0,
+     "gem": 10
+    },
+    "prereqs": [
+     "ForestNest"
+    ],
+    "creatures": [
+     "Preserve/Gold_Dragon",
+     "Preserve/3rd/RainbowDragon"
+    ],
+    "kind": "dwelling",
+    "arena": "ForestNest",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "AvengersGuild",
+    "name": "AvengersGuild",
+    "desc": "",
+    "type": "TB_SPECIAL_0",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "HighCabins"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "AvengersGuild",
+    "effect": {}
+   },
+   {
+    "id": "AvengersBrotherhood",
+    "name": "AvengersBrotherhood",
+    "desc": "",
+    "type": "TB_SPECIAL_0",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "AvengersGuild"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "AvengersGuild",
+    "effect": {}
+   },
+   {
+    "id": "MysticPond",
+    "name": "MysticPond",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 500,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "MysticPond",
+    "effect": {}
+   },
+   {
+    "id": "SparklingFountain",
+    "name": "SparklingFountain",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "MysticPond"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "MysticPond",
+    "effect": {}
+   },
+   {
+    "id": "BloomingGrove",
+    "name": "BloomingGrove",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "FaerieTrees"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "BloomingGrove",
+    "effect": {
+     "growth_flat_tier": 1,
+     "growth_flat": 4
+    }
+   },
+   {
+    "id": "TreantSamplings",
+    "name": "TreantSamplings",
+    "desc": "",
+    "type": "TB_SPECIAL_5",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 3000,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "TreantArches"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "TreantSapplings",
+    "effect": {
+     "growth_flat_tier": 6,
+     "growth_flat": 1
+    }
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 2000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "Shipyard",
+    "effect": {}
+   },
+   {
+    "id": "WoodGuardian",
+    "name": "WoodGuardian",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "WoodGuardian",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "FaerieTrees",
+    "upgraded": "FaeriePenates"
+   },
+   "2": {
+    "base": "WoodGuardQuarters",
+    "upgraded": "WoodGuardTerraces"
+   },
+   "3": {
+    "base": "HighCabins",
+    "upgraded": "HighPalace"
+   },
+   "4": {
+    "base": "RingOfStones",
+    "upgraded": "Stonehedge"
+   },
+   "5": {
+    "base": "UnicornGlade",
+    "upgraded": "UnicornArena"
+   },
+   "6": {
+    "base": "TreantArches",
+    "upgraded": "TreantAlcove"
+   },
+   "7": {
+    "base": "ForestNest",
+    "upgraded": "GoldenNest"
+   }
+  }
+ },
+ "Dwarves": {
+  "town_id": "TOWN_FORTRESS",
+  "name": "TOWN_FORTRESS",
+  "creature_faction": "Dwarf",
+  "buildings": [
+   {
+    "id": "VillageHall",
+    "name": "VillageHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "TownHall",
+    "name": "TownHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Blacksmith",
+     "VillageHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "CityHall",
+    "name": "CityHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 4000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "TownHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 8000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "CityHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 3500,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Woodworks"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 3500,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 15,
+    "cost": {
+     "gold": 3500,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Stoneworks",
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "Tavern",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "MarketPlace",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "MarketPlace",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "Blacksmith",
+    "name": "Blacksmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "VillageHall"
+    ],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "BlackSmitth",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "MilitiaStation",
+    "name": "MilitiaStation",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 400,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dwarf/Defender"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_1",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "MilitiaGarrison",
+    "name": "MilitiaGarrison",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 1200,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "MilitiaStation"
+    ],
+    "creatures": [
+     "Dwarf/Stout_Defender",
+     "Dwarf/3rd/StoneDefender"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_1",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Woodworks",
+    "name": "Woodworks",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dwarf/Axe_Fighter"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_2",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "ThrowingRange",
+    "name": "ThrowingRange",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2500,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 3,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Woodworks"
+    ],
+    "creatures": [
+     "Dwarf/Axe_Thrower",
+     "Dwarf/3rd/Harpooner"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_2",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "BearPens",
+    "name": "BearPens",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1200,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "MilitiaStation"
+    ],
+    "creatures": [
+     "Dwarf/Bear_Raider"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_3",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "BlackbearPens",
+    "name": "BlackbearPens",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 2500,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "BearPens"
+    ],
+    "creatures": [
+     "Dwarf/Blackbear_Raider",
+     "Dwarf/3rd/WhiteBearRider"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_3",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "FightingRing",
+    "name": "FightingRing",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 10,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dwarf/Brawler"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_4",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "FightningSquare",
+    "name": "FightningSquare",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 4000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "FightingRing"
+    ],
+    "creatures": [
+     "Dwarf/Berserker",
+     "Dwarf/3rd/BattleRager"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_4",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "RunicSeminary",
+    "name": "RunicSeminary",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 3000,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 5,
+     "crystal": 5,
+     "sulfur": 5,
+     "gem": 5
+    },
+    "prereqs": [
+     "Runic_Shrine_1"
+    ],
+    "creatures": [
+     "Dwarf/Rune_Mage"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_5",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "RunicUniversity",
+    "name": "RunicUniversity",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 6000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 10
+    },
+    "prereqs": [
+     "RunicSeminary"
+    ],
+    "creatures": [
+     "Dwarf/Flame_Mage",
+     "Dwarf/3rd/FlameKeeper"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_5",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "ClansHalls",
+    "name": "ClansHalls",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 4000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 20,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "BearPens"
+    ],
+    "creatures": [
+     "Dwarf/Thane"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_6",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "ClansPalace",
+    "name": "ClansPalace",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 8000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 10,
+     "sulfur": 0,
+     "gem": 10
+    },
+    "prereqs": [
+     "ClansHalls"
+    ],
+    "creatures": [
+     "Dwarf/Warlord",
+     "Dwarf/3rd/ThunderThane"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_6",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "LavaBelch",
+    "name": "LavaBelch",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 15,
+     "mercury": 0,
+     "crystal": 10,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Dwarf/Fire_Dragon"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_7",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "MagmaBelch",
+    "name": "MagmaBelch",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [
+     "LavaBelch"
+    ],
+    "creatures": [
+     "Dwarf/Magma_Dragon",
+     "Dwarf/3rd/LavaDragon"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_7",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "Runic_Shrine_1",
+    "name": "Runic_Shrine_1",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1000,
+     "wood": 0,
+     "ore": 1,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_1",
+    "effect": {}
+   },
+   {
+    "id": "Runic_Shrine_2",
+    "name": "Runic_Shrine_2",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 4000,
+     "wood": 0,
+     "ore": 2,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "Runic_Shrine_1"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_1",
+    "effect": {}
+   },
+   {
+    "id": "Runic_Shrine_3",
+    "name": "Runic_Shrine_3",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 6000,
+     "wood": 0,
+     "ore": 3,
+     "mercury": 3,
+     "crystal": 3,
+     "sulfur": 3,
+     "gem": 3
+    },
+    "prereqs": [
+     "Runic_Shrine_2"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_1",
+    "effect": {}
+   },
+   {
+    "id": "Arena",
+    "name": "Arena",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "FightingRing"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_2",
+    "effect": {
+     "growth_flat_tier": 4,
+     "growth_flat": 4
+    }
+   },
+   {
+    "id": "GuardPost",
+    "name": "GuardPost",
+    "desc": "",
+    "type": "TB_SPECIAL_3",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_3",
+    "effect": {}
+   },
+   {
+    "id": "Stoneworks",
+    "name": "Stoneworks",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_4",
+    "effect": {}
+   },
+   {
+    "id": "Runic_Academy",
+    "name": "Runic_Academy",
+    "desc": "",
+    "type": "TB_SPECIAL_5",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "RunicSeminary"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_5",
+    "effect": {
+     "growth_flat_tier": 5,
+     "growth_flat": 1
+    }
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 2000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "Shipyard",
+    "effect": {}
+   },
+   {
+    "id": "BlazingAnvil",
+    "name": "BlazingAnvil",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "Grail",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "MilitiaStation",
+    "upgraded": "MilitiaGarrison"
+   },
+   "2": {
+    "base": "Woodworks",
+    "upgraded": "ThrowingRange"
+   },
+   "3": {
+    "base": "BearPens",
+    "upgraded": "BlackbearPens"
+   },
+   "4": {
+    "base": "FightingRing",
+    "upgraded": "FightningSquare"
+   },
+   "5": {
+    "base": "RunicSeminary",
+    "upgraded": "RunicUniversity"
+   },
+   "6": {
+    "base": "ClansHalls",
+    "upgraded": "ClansPalace"
+   },
+   "7": {
+    "base": "LavaBelch",
+    "upgraded": "MagmaBelch"
+   }
+  }
+ },
+ "Stronghold": {
+  "town_id": "TOWN_STRONGHOLD",
+  "name": "TOWN_STRONGHOLD",
+  "creature_faction": "Orcs",
+  "buildings": [
+   {
+    "id": "VillageHall",
+    "name": "VillageHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 500
+    }
+   },
+   {
+    "id": "TownHall",
+    "name": "TownHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "VillageHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 1000
+    }
+   },
+   {
+    "id": "CityHall",
+    "name": "CityHall",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 3,
+    "level": 9,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "TownHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 2000
+    }
+   },
+   {
+    "id": "Capitol",
+    "name": "Capitol",
+    "desc": "",
+    "type": "TB_TOWN_HALL",
+    "upgrade": 4,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "SlaveMarket",
+     "CityHall"
+    ],
+    "creatures": [],
+    "kind": "hall",
+    "arena": "Townhall",
+    "effect": {
+     "hall_income": 4000
+    }
+   },
+   {
+    "id": "Fort",
+    "name": "Fort",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.0
+    }
+   },
+   {
+    "id": "Citadel",
+    "name": "Citadel",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 5000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Fort"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 0.5
+    }
+   },
+   {
+    "id": "Castle",
+    "name": "Castle",
+    "desc": "",
+    "type": "TB_FORT",
+    "upgrade": 3,
+    "level": 15,
+    "cost": {
+     "gold": 5000,
+     "wood": 10,
+     "ore": 15,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "PileOfOurFoes",
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "fort",
+    "arena": "Fort",
+    "effect": {
+     "growth_pct": 1.0
+    }
+   },
+   {
+    "id": "Tavern",
+    "name": "Tavern",
+    "desc": "",
+    "type": "TB_TAVERN",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "tavern",
+    "arena": "Tavern",
+    "effect": {}
+   },
+   {
+    "id": "Marketplace",
+    "name": "Marketplace",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 500,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "marketplace",
+    "arena": "MarketPlace",
+    "effect": {}
+   },
+   {
+    "id": "Resource_Silo",
+    "name": "Resource_Silo",
+    "desc": "",
+    "type": "TB_MARKETPLACE",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 5000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Marketplace"
+    ],
+    "creatures": [],
+    "kind": "silo",
+    "arena": "MarketPlace",
+    "effect": {
+     "silo": true
+    }
+   },
+   {
+    "id": "BlackSmith",
+    "name": "BlackSmith",
+    "desc": "",
+    "type": "TB_BLACKSMITH",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 1000,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "blacksmith",
+    "arena": "BlackSmitth",
+    "effect": {}
+   },
+   {
+    "id": "Magic_Guild_1",
+    "name": "Magic_Guild_1",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "platzhalter": true,
+    "effect": {
+     "spells": 3,
+     "guild_level": 1
+    }
+   },
+   {
+    "id": "Magic_Guild_2",
+    "name": "Magic_Guild_2",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Magic_Guild_1"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "platzhalter": true,
+    "effect": {
+     "spells": 3,
+     "guild_level": 2
+    }
+   },
+   {
+    "id": "Magic_Guild_3",
+    "name": "Magic_Guild_3",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 3,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Magic_Guild_2"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "platzhalter": true,
+    "effect": {
+     "spells": 3,
+     "guild_level": 3
+    }
+   },
+   {
+    "id": "Magic_Guild_4",
+    "name": "Magic_Guild_4",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 4,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Magic_Guild_3"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "platzhalter": true,
+    "effect": {
+     "spells": 2,
+     "guild_level": 4
+    }
+   },
+   {
+    "id": "Magic_Guild_5",
+    "name": "Magic_Guild_5",
+    "desc": "",
+    "type": "TB_MAGIC_GUILD",
+    "upgrade": 5,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "Magic_Guild_4"
+    ],
+    "creatures": [],
+    "kind": "magic_guild",
+    "arena": "Magic_Guild",
+    "platzhalter": true,
+    "effect": {
+     "spells": 2,
+     "guild_level": 5
+    }
+   },
+   {
+    "id": "GoblinSlum",
+    "name": "GoblinSlum",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 400,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Orcs/Goblin1"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_1",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "GoblinHuts",
+    "name": "GoblinHuts",
+    "desc": "",
+    "type": "TB_DWELLING_1",
+    "upgrade": 2,
+    "level": 0,
+    "cost": {
+     "gold": 1500,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "GoblinSlum"
+    ],
+    "creatures": [
+     "Orcs/Goblin2",
+     "Orcs/3rd/GoblinDefiler"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_1",
+    "tier": 1,
+    "effect": {
+     "dwelling": 1,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "CentaurOutpost",
+    "name": "CentaurOutpost",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 1100,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Orcs/Centaur1"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_2",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "CentaurCamp",
+    "name": "CentaurCamp",
+    "desc": "",
+    "type": "TB_DWELLING_2",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 2500,
+     "wood": 10,
+     "ore": 0,
+     "mercury": 3,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "CentaurOutpost"
+    ],
+    "creatures": [
+     "Orcs/Centaur2",
+     "Orcs/3rd/CentaurMaradeur"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_2",
+    "tier": 2,
+    "effect": {
+     "dwelling": 2,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "WarriorsTents",
+    "name": "WarriorsTents",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [
+     "Orcs/Orc1"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_3",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "WarPavillion",
+    "name": "WarPavillion",
+    "desc": "",
+    "type": "TB_DWELLING_3",
+    "upgrade": 2,
+    "level": 6,
+    "cost": {
+     "gold": 3100,
+     "wood": 5,
+     "ore": 10,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 4
+    },
+    "prereqs": [
+     "WarriorsTents"
+    ],
+    "creatures": [
+     "Orcs/Orc2",
+     "Orcs/3rd/OrcWarmonger"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_3",
+    "tier": 3,
+    "effect": {
+     "dwelling": 3,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "HouseOfSpirits",
+    "name": "HouseOfSpirits",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 3200,
+     "wood": 5,
+     "ore": 0,
+     "mercury": 9,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "WarriorsTents"
+    ],
+    "creatures": [
+     "Orcs/Shaman1"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_4",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "HouseOfBones",
+    "name": "HouseOfBones",
+    "desc": "",
+    "type": "TB_DWELLING_4",
+    "upgrade": 2,
+    "level": 9,
+    "cost": {
+     "gold": 4400,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 7,
+     "gem": 7
+    },
+    "prereqs": [
+     "HouseOfSpirits"
+    ],
+    "creatures": [
+     "Orcs/Shaman2",
+     "Orcs/3rd/ShamanHag"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_4",
+    "tier": 4,
+    "effect": {
+     "dwelling": 4,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "ChamberOfWrath",
+    "name": "ChamberOfWrath",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 4500,
+     "wood": 5,
+     "ore": 10,
+     "mercury": 5,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "HouseOfSpirits"
+    ],
+    "creatures": [
+     "Orcs/OrcChief1"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_5",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "ChamberOfRage",
+    "name": "ChamberOfRage",
+    "desc": "",
+    "type": "TB_DWELLING_5",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 6000,
+     "wood": 5,
+     "ore": 15,
+     "mercury": 0,
+     "crystal": 5,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [
+     "ChamberOfWrath"
+    ],
+    "creatures": [
+     "Orcs/OrcChief2",
+     "Orcs/3rd/OrcchiefChieftain"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_5",
+    "tier": 5,
+    "effect": {
+     "dwelling": 5,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "WyvernCliff",
+    "name": "WyvernCliff",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 7000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 5,
+     "gem": 0
+    },
+    "prereqs": [
+     "TravellersShelter"
+    ],
+    "creatures": [
+     "Orcs/Wyvern1"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_6",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "WyvernTower",
+    "name": "WyvernTower",
+    "desc": "",
+    "type": "TB_DWELLING_6",
+    "upgrade": 2,
+    "level": 12,
+    "cost": {
+     "gold": 9500,
+     "wood": 15,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 10,
+     "gem": 0
+    },
+    "prereqs": [
+     "WyvernCliff"
+    ],
+    "creatures": [
+     "Orcs/Wyvern2",
+     "Orcs/3rd/WyvernPaokai"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_6",
+    "tier": 6,
+    "effect": {
+     "dwelling": 6,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "CyclopChasm",
+    "name": "CyclopChasm",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 1,
+    "level": 15,
+    "cost": {
+     "gold": 10000,
+     "wood": 0,
+     "ore": 15,
+     "mercury": 7,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 5
+    },
+    "prereqs": [],
+    "creatures": [
+     "Orcs/Cyclop1"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_7",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": false
+    }
+   },
+   {
+    "id": "CyclopAbyss",
+    "name": "CyclopAbyss",
+    "desc": "",
+    "type": "TB_DWELLING_7",
+    "upgrade": 2,
+    "level": 15,
+    "cost": {
+     "gold": 11000,
+     "wood": 0,
+     "ore": 20,
+     "mercury": 10,
+     "crystal": 10,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [
+     "CyclopChasm"
+    ],
+    "creatures": [
+     "Orcs/Cyclop2",
+     "Orcs/3rd/CyclopBloodeyed"
+    ],
+    "kind": "dwelling",
+    "arena": "Dwelling_7",
+    "tier": 7,
+    "effect": {
+     "dwelling": 7,
+     "upgraded": true
+    }
+   },
+   {
+    "id": "HallOfTrial",
+    "name": "HallOfTrial",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 2000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_1",
+    "effect": {}
+   },
+   {
+    "id": "HallOfMastership",
+    "name": "HallOfMastership",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 2,
+    "level": 3,
+    "cost": {
+     "gold": 3000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 2,
+     "crystal": 2,
+     "sulfur": 2,
+     "gem": 2
+    },
+    "prereqs": [
+     "HallOfTrial"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_1",
+    "effect": {}
+   },
+   {
+    "id": "HallOfMight",
+    "name": "HallOfMight",
+    "desc": "",
+    "type": "TB_SPECIAL_1",
+    "upgrade": 3,
+    "level": 3,
+    "cost": {
+     "gold": 4000,
+     "wood": 5,
+     "ore": 5,
+     "mercury": 4,
+     "crystal": 4,
+     "sulfur": 4,
+     "gem": 4
+    },
+    "prereqs": [
+     "HallOfMastership"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_1",
+    "effect": {}
+   },
+   {
+    "id": "GarbagePile",
+    "name": "GarbagePile",
+    "desc": "",
+    "type": "TB_SPECIAL_2",
+    "upgrade": 1,
+    "level": 3,
+    "cost": {
+     "gold": 100,
+     "wood": 1,
+     "ore": 1,
+     "mercury": 1,
+     "crystal": 0,
+     "sulfur": 1,
+     "gem": 0
+    },
+    "prereqs": [
+     "GoblinSlum"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_2",
+    "effect": {
+     "growth_flat_tier": 1,
+     "growth_flat": 6
+    }
+   },
+   {
+    "id": "TravellersShelter",
+    "name": "TravellersShelter",
+    "desc": "",
+    "type": "TB_SPECIAL_3",
+    "upgrade": 1,
+    "level": 6,
+    "cost": {
+     "gold": 1500,
+     "wood": 4,
+     "ore": 4,
+     "mercury": 1,
+     "crystal": 1,
+     "sulfur": 1,
+     "gem": 1
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_3",
+    "effect": {}
+   },
+   {
+    "id": "PileOfOurFoes",
+    "name": "PileOfOurFoes",
+    "desc": "",
+    "type": "TB_SPECIAL_4",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2000,
+     "wood": 0,
+     "ore": 5,
+     "mercury": 4,
+     "crystal": 0,
+     "sulfur": 4,
+     "gem": 0
+    },
+    "prereqs": [
+     "Citadel"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_4",
+    "effect": {}
+   },
+   {
+    "id": "SlaveMarket",
+    "name": "SlaveMarket",
+    "desc": "",
+    "type": "TB_SPECIAL_5",
+    "upgrade": 1,
+    "level": 12,
+    "cost": {
+     "gold": 3500,
+     "wood": 10,
+     "ore": 10,
+     "mercury": 4,
+     "crystal": 0,
+     "sulfur": 2,
+     "gem": 4
+    },
+    "prereqs": [
+     "CityHall"
+    ],
+    "creatures": [],
+    "kind": "special",
+    "arena": "Special_5",
+    "effect": {}
+   },
+   {
+    "id": "Shipyard",
+    "name": "Shipyard",
+    "desc": "",
+    "type": "TB_SHIPYARD",
+    "upgrade": 1,
+    "level": 9,
+    "cost": {
+     "gold": 2000,
+     "wood": 20,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "shipyard",
+    "arena": "Shipyard",
+    "effect": {}
+   },
+   {
+    "id": "TowerOfHeroes",
+    "name": "TowerOfHeroes",
+    "desc": "",
+    "type": "TB_GRAIL",
+    "upgrade": 1,
+    "level": 0,
+    "cost": {
+     "gold": 0,
+     "wood": 0,
+     "ore": 0,
+     "mercury": 0,
+     "crystal": 0,
+     "sulfur": 0,
+     "gem": 0
+    },
+    "prereqs": [],
+    "creatures": [],
+    "kind": "grail",
+    "arena": "Grail",
+    "effect": {
+     "growth_pct": 0.5,
+     "gold": 5000
+    }
+   }
+  ],
+  "dwellings": {
+   "1": {
+    "base": "GoblinSlum",
+    "upgraded": "GoblinHuts"
+   },
+   "2": {
+    "base": "CentaurOutpost",
+    "upgraded": "CentaurCamp"
+   },
+   "3": {
+    "base": "WarriorsTents",
+    "upgraded": "WarPavillion"
+   },
+   "4": {
+    "base": "HouseOfSpirits",
+    "upgraded": "HouseOfBones"
+   },
+   "5": {
+    "base": "ChamberOfWrath",
+    "upgraded": "ChamberOfRage"
+   },
+   "6": {
+    "base": "WyvernCliff",
+    "upgraded": "WyvernTower"
+   },
+   "7": {
+    "base": "CyclopChasm",
+    "upgraded": "CyclopAbyss"
+   }
+  }
+ }
+}

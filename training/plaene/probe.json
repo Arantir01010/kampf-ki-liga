@@ -1,0 +1,41 @@
+{
+ "_zweck": "Trockenlauf des ganzen Ablaufs in wenigen Minuten: alle Stufen, winzige Mengen, weite Schranken. Er zeigt, dass Werkzeug und Umgebung gesund sind – seine Zahlen sagen nichts über die Spielstärke und gehen in keinen Bericht.",
+ "_aendern": "wie standard.json",
+ "nur_probe": true,
+ "umgebung": {"pytest": false},
+ "sammeln": {"proben": 8000, "prozesse": 4, "epsilon": 0.1},
+ "vortraining": {"epochen": 4, "lernrate_vor": 0.001},
+ "ppo": {"schritte": 8192, "envs": 4, "gegner": "wert", "lernrate": 0.0001, "n_schritte": 256, "stapel": 256,
+         "epochen_ppo": 2, "entropie": 0.003, "clip": 0.2, "ziel_kl": 0.03, "bewerten_alle": 4096,
+         "pruef_seeds": [1]},
+ "abnahme": {"gegner": ["wert"], "seeds_je_paar": 1, "lagen_nachrechnen": 200,
+             "mengen": ["training", "rueckhalt", "rueckhalt_gross"], "freigabe_mengen": ["training", "rueckhalt_gross"]},
+ "latte": {"siegquote": 0.6, "besser_als_lehrer": "2sigma", "quelle": "wie standard.json – im Trockenlauf ohne Bedeutung"},
+ "schranken": {
+  "gegenprobe": {
+   "lehrer_siegquote": {"art": "bereich", "grenze": [0.25, 0.75], "quelle": "Trockenlauf: 48 Kämpfe, Standardabweichung 7 Punkte", "bedeutung": "wie standard.json"},
+   "zufall_siegquote": {"art": "max", "grenze": 0.25, "quelle": "Trockenlauf", "bedeutung": "wie standard.json"},
+   "ungueltig": {"art": "max", "grenze": 0, "quelle": "L-030", "bedeutung": "wie standard.json"}
+  },
+  "sammeln": {
+   "zuege_anteil": {"art": "min", "grenze": 0.99, "quelle": "Plan: proben", "bedeutung": "wie standard.json"},
+   "haenger_je_million": {"art": "max", "grenze": 500, "quelle": "Trockenlauf: ein einzelner Hänger in 8000 Zügen wären schon 125 je Million", "bedeutung": "wie standard.json"}
+  },
+  "vortraining": {
+   "uebereinstimmung": {"art": "min", "grenze": 0.4, "quelle": "[Messung 21.09.2026] 47,0 % nach 2 Epochen auf 4000 Zügen", "bedeutung": "wie standard.json"},
+   "nachahmer_siegquote": {"art": "min", "grenze": 0.15, "quelle": "Trockenlauf: 48 Kämpfe", "bedeutung": "wie standard.json"}
+  },
+  "ppo": {
+   "schritte_anteil": {"art": "min", "grenze": 1.0, "quelle": "Plan: schritte", "bedeutung": "wie standard.json"},
+   "haenger_je_million": {"art": "max", "grenze": 500, "quelle": "Trockenlauf", "bedeutung": "wie standard.json"},
+   "abbrueche_anteil": {"art": "max", "grenze": 0.25, "quelle": "Trockenlauf", "bedeutung": "wie standard.json"}
+  },
+  "abnahme": {
+   "kaempfe_je_menge": {"art": "min", "grenze": 16, "quelle": "Trockenlauf: 8 Rückhaltpaare × 1 Seed × 2 Seiten", "bedeutung": "wie standard.json"},
+   "ungueltig": {"art": "max", "grenze": 0, "quelle": "L-030", "bedeutung": "wie standard.json"},
+   "nachgerechnet_anteil": {"art": "min", "grenze": 0.999, "quelle": "wie standard.json", "bedeutung": "wie standard.json"},
+   "gewichte": {"art": "max", "grenze": 99999, "quelle": "L-080", "bedeutung": "wie standard.json"},
+   "plan_unveraendert": {"art": "min", "grenze": 1, "quelle": "Prüfsumme", "bedeutung": "wie standard.json"}
+  }
+ }
+}

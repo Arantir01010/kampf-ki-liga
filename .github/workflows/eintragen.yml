@@ -1,0 +1,54 @@
+name: Liga eintragen
+
+# Nach dem Merge: jede Einreichung ohne ergebnis.json wird gegen den dann aktuellen Champion gemessen und eingetragen.
+# Gewinnt sie, wird sie Champion (kern/data/kampfnetz.json, netze/champion.json). Danach wird RANGLISTE.md erneuert.
+on:
+  push:
+    branches: [main]
+    paths: ["einreichungen/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: liga
+  cancel-in-progress: false
+
+jobs:
+  eintragen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy gymnasium
+      - name: Godot 4.7.2
+        run: |
+          curl -sSL -o godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q godot.zip -d "$RUNNER_TEMP/godot"
+          echo "KAMPFKERN_GODOT=$RUNNER_TEMP/godot/Godot_v4.7.2-stable_linux.x86_64" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/godot/Godot_v4.7.2-stable_linux.x86_64" --headless --path kern --import > /dev/null 2>&1
+      - name: Offene Einreichungen messen
+        env:
+          LIGA_GEHEIM: ${{ secrets.LIGA_GEHEIM }}
+        run: |
+          if [ -z "$LIGA_GEHEIM" ]; then echo "Secret LIGA_GEHEIM fehlt (Settings > Secrets and variables > Actions)"; exit 1; fi
+          for d in $(git log --reverse --format= --name-only -- einreichungen | grep '/kampfnetz.json$' | xargs -n1 dirname | awk '!s[$0]++'); do
+            [ -f "$d/kampfnetz.json" ] || continue
+            [ -f "$d/ergebnis.json" ] && continue
+            echo "== $d"
+            python liga/liga.py "$d" --schreiben || true
+          done
+      - name: Eintragen
+        run: |
+          git config user.name "liga-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A einreichungen kern/data/kampfnetz.json netze RANGLISTE.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Liga: Ergebnisse eingetragen"
+          git push

@@ -1,0 +1,2611 @@
+{
+ "Curse": {
+  "id": "Curse",
+  "name_de": "Curse",
+  "desc_de": "",
+  "level": 1,
+  "school": "DARK",
+  "cost": 4,
+  "damage": [
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.35,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Curse"
+ },
+ "Mass_Curse": {
+  "id": "Mass_Curse",
+  "name_de": "Mass_Curse",
+  "desc_de": "",
+  "level": 1,
+  "school": "DARK",
+  "cost": 8,
+  "damage": [
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.35,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": true,
+  "base": "Curse"
+ },
+ "Mass_Slow": {
+  "id": "Mass_Slow",
+  "name_de": "Mass_Slow",
+  "desc_de": "",
+  "level": 1,
+  "school": "DARK",
+  "cost": 8,
+  "damage": [
+   [
+    0.25,
+    0.0
+   ],
+   [
+    0.3,
+    0.0
+   ],
+   [
+    0.35,
+    0.0
+   ],
+   [
+    0.4,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": true,
+  "base": "Slow"
+ },
+ "Slow": {
+  "id": "Slow",
+  "name_de": "Slow",
+  "desc_de": "",
+  "level": 1,
+  "school": "DARK",
+  "cost": 4,
+  "damage": [
+   [
+    0.25,
+    0.0
+   ],
+   [
+    0.3,
+    0.0
+   ],
+   [
+    0.35,
+    0.0
+   ],
+   [
+    0.4,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Slow"
+ },
+ "Sorrow": {
+  "id": "Sorrow",
+  "name_de": "Sorrow",
+  "desc_de": "",
+  "level": 1,
+  "school": "DARK",
+  "cost": 5,
+  "damage": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    2.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Sorrow"
+ },
+ "Disrupting_Ray": {
+  "id": "Disrupting_Ray",
+  "name_de": "Disrupting_Ray",
+  "desc_de": "",
+  "level": 2,
+  "school": "DARK",
+  "cost": 5,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ],
+   [
+    5.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "AIR",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Disrupting_Ray"
+ },
+ "Mass_Disrupting_Ray": {
+  "id": "Mass_Disrupting_Ray",
+  "name_de": "Mass_Disrupting_Ray",
+  "desc_de": "",
+  "level": 2,
+  "school": "DARK",
+  "cost": 10,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ],
+   [
+    5.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "AIR",
+  "area": "",
+  "kind": "debuff",
+  "mass": true,
+  "base": "Disrupting_Ray"
+ },
+ "Mass_Plague": {
+  "id": "Mass_Plague",
+  "name_de": "Mass_Plague",
+  "desc_de": "",
+  "level": 2,
+  "school": "DARK",
+  "cost": 12,
+  "damage": [
+   [
+    32.0,
+    8.0
+   ],
+   [
+    32.0,
+    8.0
+   ],
+   [
+    32.0,
+    8.0
+   ],
+   [
+    32.0,
+    8.0
+   ]
+  ],
+  "duration": [
+   [
+    2.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ],
+   [
+    5.0,
+    0.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "EARTH",
+  "area": "",
+  "kind": "debuff",
+  "mass": true,
+  "base": "Plague"
+ },
+ "Plague": {
+  "id": "Plague",
+  "name_de": "Plague",
+  "desc_de": "",
+  "level": 2,
+  "school": "DARK",
+  "cost": 6,
+  "damage": [
+   [
+    32.0,
+    8.0
+   ],
+   [
+    32.0,
+    8.0
+   ],
+   [
+    32.0,
+    8.0
+   ],
+   [
+    32.0,
+    8.0
+   ]
+  ],
+  "duration": [
+   [
+    2.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ],
+   [
+    5.0,
+    0.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "EARTH",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Plague"
+ },
+ "Forgetfulness": {
+  "id": "Forgetfulness",
+  "name_de": "Forgetfulness",
+  "desc_de": "",
+  "level": 3,
+  "school": "DARK",
+  "cost": 9,
+  "damage": [
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.7,
+    0.0
+   ],
+   [
+    0.9,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Forgetfulness"
+ },
+ "Mass_Forgetfulness": {
+  "id": "Mass_Forgetfulness",
+  "name_de": "Mass_Forgetfulness",
+  "desc_de": "",
+  "level": 3,
+  "school": "DARK",
+  "cost": 18,
+  "damage": [
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.7,
+    0.0
+   ],
+   [
+    0.9,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": true,
+  "base": "Forgetfulness"
+ },
+ "Mass_Weakness": {
+  "id": "Mass_Weakness",
+  "name_de": "Mass_Weakness",
+  "desc_de": "",
+  "level": 3,
+  "school": "DARK",
+  "cost": 14,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    9.0,
+    0.0
+   ],
+   [
+    12.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": true,
+  "base": "Weakness"
+ },
+ "Weakness": {
+  "id": "Weakness",
+  "name_de": "Weakness",
+  "desc_de": "",
+  "level": 3,
+  "school": "DARK",
+  "cost": 5,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    9.0,
+    0.0
+   ],
+   [
+    12.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Weakness"
+ },
+ "Berserk": {
+  "id": "Berserk",
+  "name_de": "Berserk",
+  "desc_de": "",
+  "level": 4,
+  "school": "DARK",
+  "cost": 15,
+  "damage": [
+   [
+    0.0,
+    0.01
+   ],
+   [
+    0.0,
+    0.02
+   ],
+   [
+    0.0,
+    0.03
+   ],
+   [
+    0.0,
+    0.03
+   ]
+  ],
+  "duration": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    2.0,
+    0.0
+   ]
+  ],
+  "target": "NEUTRAL",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Berserk"
+ },
+ "Blind": {
+  "id": "Blind",
+  "name_de": "Blind",
+  "desc_de": "",
+  "level": 4,
+  "school": "DARK",
+  "cost": 10,
+  "damage": null,
+  "duration": [
+   [
+    0.0,
+    0.15
+   ],
+   [
+    0.0,
+    0.2
+   ],
+   [
+    0.0,
+    0.25
+   ],
+   [
+    0.0,
+    0.25
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Blind"
+ },
+ "Hypnotize": {
+  "id": "Hypnotize",
+  "name_de": "Hypnotize",
+  "desc_de": "",
+  "level": 5,
+  "school": "DARK",
+  "cost": 18,
+  "damage": [
+   [
+    0.0,
+    0.01
+   ],
+   [
+    0.0,
+    0.03
+   ],
+   [
+    0.0,
+    0.03
+   ],
+   [
+    0.0,
+    0.03
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    0.15
+   ],
+   [
+    0.0,
+    0.2
+   ],
+   [
+    0.0,
+    0.25
+   ],
+   [
+    0.0,
+    0.25
+   ]
+  ],
+  "target": "NEUTRAL",
+  "element": "NONE",
+  "area": "",
+  "kind": "debuff",
+  "mass": false,
+  "base": "Hypnotize"
+ },
+ "Unholy_Word": {
+  "id": "Unholy_Word",
+  "name_de": "Unholy_Word",
+  "desc_de": "",
+  "level": 5,
+  "school": "DARK",
+  "cost": 15,
+  "damage": [
+   [
+    8.0,
+    2.0
+   ],
+   [
+    12.0,
+    3.0
+   ],
+   [
+    30.0,
+    6.0
+   ],
+   [
+    144.0,
+    12.0
+   ]
+  ],
+  "duration": null,
+  "target": "NEUTRAL",
+  "element": "WATER",
+  "area": "all",
+  "kind": "damage",
+  "mass": false,
+  "base": "Unholy_Word"
+ },
+ "Vampirism": {
+  "id": "Vampirism",
+  "name_de": "Vampirism",
+  "desc_de": "",
+  "level": 5,
+  "school": "DARK",
+  "cost": 10,
+  "damage": [
+   [
+    10.0,
+    2.0
+   ],
+   [
+    20.0,
+    2.0
+   ],
+   [
+    30.0,
+    2.0
+   ],
+   [
+    50.0,
+    2.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "Vampirism"
+ },
+ "Magic_Arrow": {
+  "id": "Magic_Arrow",
+  "name_de": "Magic_Arrow",
+  "desc_de": "",
+  "level": 1,
+  "school": "DESTRUCTIVE",
+  "cost": 4,
+  "damage": [
+   [
+    48.0,
+    8.0
+   ],
+   [
+    56.0,
+    8.0
+   ],
+   [
+    64.0,
+    8.0
+   ],
+   [
+    72.0,
+    8.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "FIRE",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "Magic_Arrow"
+ },
+ "StoneSpikes": {
+  "id": "StoneSpikes",
+  "name_de": "StoneSpikes",
+  "desc_de": "",
+  "level": 1,
+  "school": "DESTRUCTIVE",
+  "cost": 5,
+  "damage": [
+   [
+    24.0,
+    8.0
+   ],
+   [
+    32.0,
+    8.0
+   ],
+   [
+    40.0,
+    8.0
+   ],
+   [
+    48.0,
+    8.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "EARTH",
+  "area": "cross",
+  "kind": "damage",
+  "mass": false,
+  "base": "StoneSpikes"
+ },
+ "Ice_Bolt": {
+  "id": "Ice_Bolt",
+  "name_de": "Ice_Bolt",
+  "desc_de": "",
+  "level": 2,
+  "school": "DESTRUCTIVE",
+  "cost": 6,
+  "damage": [
+   [
+    60.0,
+    12.0
+   ],
+   [
+    72.0,
+    12.0
+   ],
+   [
+    84.0,
+    12.0
+   ],
+   [
+    96.0,
+    12.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "WATER",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "Ice_Bolt"
+ },
+ "Lightning_Bolt": {
+  "id": "Lightning_Bolt",
+  "name_de": "Lightning_Bolt",
+  "desc_de": "",
+  "level": 2,
+  "school": "DESTRUCTIVE",
+  "cost": 5,
+  "damage": [
+   [
+    11.0,
+    11.0
+   ],
+   [
+    14.0,
+    14.0
+   ],
+   [
+    17.0,
+    17.0
+   ],
+   [
+    20.0,
+    20.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "AIR",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "Lightning_Bolt"
+ },
+ "Fireball": {
+  "id": "Fireball",
+  "name_de": "Fireball",
+  "desc_de": "",
+  "level": 3,
+  "school": "DESTRUCTIVE",
+  "cost": 10,
+  "damage": [
+   [
+    11.0,
+    11.0
+   ],
+   [
+    14.0,
+    14.0
+   ],
+   [
+    17.0,
+    17.0
+   ],
+   [
+    20.0,
+    20.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "FIRE",
+  "area": "3x3",
+  "kind": "damage",
+  "mass": false,
+  "base": "Fireball"
+ },
+ "Firewall": {
+  "id": "Firewall",
+  "name_de": "Firewall",
+  "desc_de": "",
+  "level": 3,
+  "school": "DESTRUCTIVE",
+  "cost": 16,
+  "damage": [
+   [
+    9.0,
+    9.0
+   ],
+   [
+    11.0,
+    11.0
+   ],
+   [
+    13.0,
+    13.0
+   ],
+   [
+    15.0,
+    15.0
+   ]
+  ],
+  "duration": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "FIRE",
+  "area": "line3",
+  "kind": "damage",
+  "mass": false,
+  "base": "Firewall"
+ },
+ "Frost_Ring": {
+  "id": "Frost_Ring",
+  "name_de": "Frost_Ring",
+  "desc_de": "",
+  "level": 3,
+  "school": "DESTRUCTIVE",
+  "cost": 9,
+  "damage": [
+   [
+    60.0,
+    12.0
+   ],
+   [
+    72.0,
+    12.0
+   ],
+   [
+    84.0,
+    12.0
+   ],
+   [
+    96.0,
+    12.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "WATER",
+  "area": "ring",
+  "kind": "damage",
+  "mass": false,
+  "base": "Frost_Ring"
+ },
+ "Chain_Lightning_Hit": {
+  "id": "Chain_Lightning_Hit",
+  "name_de": "Chain_Lightning_Hit",
+  "desc_de": "",
+  "level": 4,
+  "school": "DESTRUCTIVE",
+  "cost": 16,
+  "damage": [
+   [
+    10.0,
+    10.0
+   ],
+   [
+    15.0,
+    15.0
+   ],
+   [
+    20.0,
+    20.0
+   ],
+   [
+    25.0,
+    25.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "AIR",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "Chain_Lightning_Hit"
+ },
+ "Meteor_Shower": {
+  "id": "Meteor_Shower",
+  "name_de": "Meteor_Shower",
+  "desc_de": "",
+  "level": 4,
+  "school": "DESTRUCTIVE",
+  "cost": 19,
+  "damage": [
+   [
+    9.0,
+    9.0
+   ],
+   [
+    12.0,
+    12.0
+   ],
+   [
+    15.0,
+    15.0
+   ],
+   [
+    20.0,
+    20.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "EARTH",
+  "area": "5x5",
+  "kind": "damage",
+  "mass": false,
+  "base": "Meteor_Shower"
+ },
+ "Armageddon": {
+  "id": "Armageddon",
+  "name_de": "Armageddon",
+  "desc_de": "",
+  "level": 5,
+  "school": "DESTRUCTIVE",
+  "cost": 20,
+  "damage": [
+   [
+    9.0,
+    9.0
+   ],
+   [
+    12.0,
+    12.0
+   ],
+   [
+    15.0,
+    15.0
+   ],
+   [
+    30.0,
+    30.0
+   ]
+  ],
+  "duration": [
+   [
+    5.0,
+    5.0
+   ],
+   [
+    10.0,
+    10.0
+   ],
+   [
+    15.0,
+    15.0
+   ],
+   [
+    20.0,
+    20.0
+   ]
+  ],
+  "target": "NEUTRAL",
+  "element": "FIRE",
+  "area": "all",
+  "kind": "damage",
+  "mass": false,
+  "base": "Armageddon"
+ },
+ "DeepFreeze": {
+  "id": "DeepFreeze",
+  "name_de": "DeepFreeze",
+  "desc_de": "",
+  "level": 5,
+  "school": "DESTRUCTIVE",
+  "cost": 11,
+  "damage": [
+   [
+    10.0,
+    10.0
+   ],
+   [
+    14.0,
+    14.0
+   ],
+   [
+    15.0,
+    15.0
+   ],
+   [
+    30.0,
+    30.0
+   ]
+  ],
+  "duration": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "WATER",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "DeepFreeze"
+ },
+ "Implosion": {
+  "id": "Implosion",
+  "name_de": "Implosion",
+  "desc_de": "",
+  "level": 5,
+  "school": "DESTRUCTIVE",
+  "cost": 18,
+  "damage": [
+   [
+    12.0,
+    12.0
+   ],
+   [
+    17.0,
+    17.0
+   ],
+   [
+    20.0,
+    20.0
+   ],
+   [
+    40.0,
+    40.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "EARTH",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "Implosion"
+ },
+ "Bless": {
+  "id": "Bless",
+  "name_de": "Bless",
+  "desc_de": "",
+  "level": 1,
+  "school": "LIGHT",
+  "cost": 4,
+  "damage": [
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.65,
+    0.0
+   ],
+   [
+    0.8,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "Bless"
+ },
+ "Haste": {
+  "id": "Haste",
+  "name_de": "Haste",
+  "desc_de": "",
+  "level": 1,
+  "school": "LIGHT",
+  "cost": 4,
+  "damage": [
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.3,
+    0.0
+   ],
+   [
+    0.4,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "Haste"
+ },
+ "Mass_Bless": {
+  "id": "Mass_Bless",
+  "name_de": "Mass_Bless",
+  "desc_de": "",
+  "level": 1,
+  "school": "LIGHT",
+  "cost": 8,
+  "damage": [
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.65,
+    0.0
+   ],
+   [
+    0.8,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": true,
+  "base": "Bless"
+ },
+ "Mass_Haste": {
+  "id": "Mass_Haste",
+  "name_de": "Mass_Haste",
+  "desc_de": "",
+  "level": 1,
+  "school": "LIGHT",
+  "cost": 8,
+  "damage": [
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.3,
+    0.0
+   ],
+   [
+    0.4,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": true,
+  "base": "Haste"
+ },
+ "Dispel": {
+  "id": "Dispel",
+  "name_de": "Dispel",
+  "desc_de": "",
+  "level": 2,
+  "school": "LIGHT",
+  "cost": 10,
+  "damage": [
+   [
+    0.4,
+    0.0
+   ],
+   [
+    0.6,
+    0.0
+   ],
+   [
+    0.8,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "duration": null,
+  "target": "NEUTRAL",
+  "element": "NONE",
+  "area": "",
+  "kind": "other",
+  "mass": false,
+  "base": "Dispel"
+ },
+ "Mass_Dispel": {
+  "id": "Mass_Dispel",
+  "name_de": "Mass_Dispel",
+  "desc_de": "",
+  "level": 2,
+  "school": "LIGHT",
+  "cost": 10,
+  "damage": [
+   [
+    0.4,
+    0.0
+   ],
+   [
+    0.6,
+    0.0
+   ],
+   [
+    0.8,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "duration": null,
+  "target": "NEUTRAL",
+  "element": "NONE",
+  "area": "",
+  "kind": "other",
+  "mass": true,
+  "base": "Dispel"
+ },
+ "Mass_Stoneskin": {
+  "id": "Mass_Stoneskin",
+  "name_de": "Mass_Stoneskin",
+  "desc_de": "",
+  "level": 2,
+  "school": "LIGHT",
+  "cost": 12,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    9.0,
+    0.0
+   ],
+   [
+    12.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": true,
+  "base": "StoneSkin"
+ },
+ "Regeneration": {
+  "id": "Regeneration",
+  "name_de": "Regeneration",
+  "desc_de": "",
+  "level": 2,
+  "school": "LIGHT",
+  "cost": 8,
+  "damage": [
+   [
+    75.0,
+    5.0
+   ],
+   [
+    75.0,
+    5.0
+   ],
+   [
+    75.0,
+    5.0
+   ],
+   [
+    75.0,
+    5.0
+   ]
+  ],
+  "duration": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    2.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "Regeneration"
+ },
+ "StoneSkin": {
+  "id": "StoneSkin",
+  "name_de": "StoneSkin",
+  "desc_de": "",
+  "level": 2,
+  "school": "LIGHT",
+  "cost": 6,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    9.0,
+    0.0
+   ],
+   [
+    12.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "StoneSkin"
+ },
+ "Bloodlust": {
+  "id": "Bloodlust",
+  "name_de": "Bloodlust",
+  "desc_de": "",
+  "level": 3,
+  "school": "LIGHT",
+  "cost": 6,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    9.0,
+    0.0
+   ],
+   [
+    12.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "Bloodlust"
+ },
+ "Deflect_Arrows": {
+  "id": "Deflect_Arrows",
+  "name_de": "Deflect_Arrows",
+  "desc_de": "",
+  "level": 3,
+  "school": "LIGHT",
+  "cost": 6,
+  "damage": [
+   [
+    0.25,
+    0.0
+   ],
+   [
+    0.4,
+    0.0
+   ],
+   [
+    0.55,
+    0.0
+   ],
+   [
+    0.7,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "Deflect_Arrows"
+ },
+ "Mass_Bloodlast": {
+  "id": "Mass_Bloodlast",
+  "name_de": "Mass_Bloodlast",
+  "desc_de": "",
+  "level": 3,
+  "school": "LIGHT",
+  "cost": 12,
+  "damage": [
+   [
+    3.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    9.0,
+    0.0
+   ],
+   [
+    12.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": true,
+  "base": "Bloodlust"
+ },
+ "Mass_Deflect_Arrows": {
+  "id": "Mass_Deflect_Arrows",
+  "name_de": "Mass_Deflect_Arrows",
+  "desc_de": "",
+  "level": 3,
+  "school": "LIGHT",
+  "cost": 12,
+  "damage": [
+   [
+    0.25,
+    0.0
+   ],
+   [
+    0.4,
+    0.0
+   ],
+   [
+    0.55,
+    0.0
+   ],
+   [
+    0.7,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": true,
+  "base": "Deflect_Arrows"
+ },
+ "AntiMagic": {
+  "id": "AntiMagic",
+  "name_de": "AntiMagic",
+  "desc_de": "",
+  "level": 4,
+  "school": "LIGHT",
+  "cost": 7,
+  "damage": [
+   [
+    2.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ],
+   [
+    5.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "AntiMagic"
+ },
+ "DivineVengeance": {
+  "id": "DivineVengeance",
+  "name_de": "DivineVengeance",
+  "desc_de": "",
+  "level": 4,
+  "school": "LIGHT",
+  "cost": 14,
+  "damage": [
+   [
+    10.0,
+    1.0
+   ],
+   [
+    30.0,
+    3.0
+   ],
+   [
+    40.0,
+    4.0
+   ],
+   [
+    60.0,
+    6.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "DivineVengeance"
+ },
+ "Teleport": {
+  "id": "Teleport",
+  "name_de": "Teleport",
+  "desc_de": "",
+  "level": 4,
+  "school": "LIGHT",
+  "cost": 8,
+  "damage": null,
+  "duration": null,
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "other",
+  "mass": false,
+  "base": "Teleport"
+ },
+ "Holy_Word": {
+  "id": "Holy_Word",
+  "name_de": "Holy_Word",
+  "desc_de": "",
+  "level": 5,
+  "school": "LIGHT",
+  "cost": 15,
+  "damage": [
+   [
+    8.0,
+    2.0
+   ],
+   [
+    12.0,
+    3.0
+   ],
+   [
+    30.0,
+    6.0
+   ],
+   [
+    144.0,
+    12.0
+   ]
+  ],
+  "duration": null,
+  "target": "NEUTRAL",
+  "element": "FIRE",
+  "area": "all",
+  "kind": "damage",
+  "mass": false,
+  "base": "Holy_Word"
+ },
+ "Resurrect": {
+  "id": "Resurrect",
+  "name_de": "Resurrect",
+  "desc_de": "",
+  "level": 5,
+  "school": "LIGHT",
+  "cost": 15,
+  "damage": [
+   [
+    20.0,
+    5.0
+   ],
+   [
+    40.0,
+    10.0
+   ],
+   [
+    60.0,
+    15.0
+   ],
+   [
+    240.0,
+    30.0
+   ]
+  ],
+  "duration": [
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.1,
+    0.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "heal",
+  "mass": false,
+  "base": "Resurrect"
+ },
+ "Land_Mine": {
+  "id": "Land_Mine",
+  "name_de": "Land_Mine",
+  "desc_de": "",
+  "level": 1,
+  "school": "SUMMONING",
+  "cost": 8,
+  "damage": [
+   [
+    50.0,
+    10.0
+   ],
+   [
+    50.0,
+    10.0
+   ],
+   [
+    50.0,
+    10.0
+   ],
+   [
+    50.0,
+    10.0
+   ]
+  ],
+  "duration": [
+   [
+    2.0,
+    0.0
+   ],
+   [
+    4.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    8.0,
+    0.0
+   ]
+  ],
+  "target": "NEUTRAL",
+  "element": "NONE",
+  "area": "5x5",
+  "kind": "summon",
+  "mass": false,
+  "base": "Land_Mine"
+ },
+ "MagicFist": {
+  "id": "MagicFist",
+  "name_de": "MagicFist",
+  "desc_de": "",
+  "level": 1,
+  "school": "SUMMONING",
+  "cost": 5,
+  "damage": [
+   [
+    20.0,
+    4.0
+   ],
+   [
+    30.0,
+    6.0
+   ],
+   [
+    40.0,
+    8.0
+   ],
+   [
+    50.0,
+    10.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "MagicFist"
+ },
+ "Animate_Dead": {
+  "id": "Animate_Dead",
+  "name_de": "Animate_Dead",
+  "desc_de": "",
+  "level": 2,
+  "school": "SUMMONING",
+  "cost": 9,
+  "damage": [
+   [
+    120.0,
+    15.0
+   ],
+   [
+    160.0,
+    20.0
+   ],
+   [
+    200.0,
+    25.0
+   ],
+   [
+    240.0,
+    30.0
+   ]
+  ],
+  "duration": [
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "heal",
+  "mass": false,
+  "base": "Animate_Dead"
+ },
+ "ArcaneCrystal": {
+  "id": "ArcaneCrystal",
+  "name_de": "ArcaneCrystal",
+  "desc_de": "",
+  "level": 2,
+  "school": "SUMMONING",
+  "cost": 8,
+  "damage": [
+   [
+    40.0,
+    8.0
+   ],
+   [
+    60.0,
+    12.0
+   ],
+   [
+    80.0,
+    16.0
+   ],
+   [
+    100.0,
+    20.0
+   ]
+  ],
+  "duration": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "summon",
+  "mass": false,
+  "base": "ArcaneCrystal"
+ },
+ "Wasp_Swarm": {
+  "id": "Wasp_Swarm",
+  "name_de": "Wasp_Swarm",
+  "desc_de": "",
+  "level": 2,
+  "school": "SUMMONING",
+  "cost": 5,
+  "damage": [
+   [
+    10.0,
+    2.0
+   ],
+   [
+    20.0,
+    4.0
+   ],
+   [
+    30.0,
+    6.0
+   ],
+   [
+    40.0,
+    8.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.4,
+    0.0
+   ],
+   [
+    0.6,
+    0.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "damage",
+  "mass": false,
+  "base": "Wasp_Swarm"
+ },
+ "BladeBarrier": {
+  "id": "BladeBarrier",
+  "name_de": "BladeBarrier",
+  "desc_de": "",
+  "level": 3,
+  "school": "SUMMONING",
+  "cost": 12,
+  "damage": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "summon",
+  "mass": false,
+  "base": "BladeBarrier"
+ },
+ "Earthquake": {
+  "id": "Earthquake",
+  "name_de": "Earthquake",
+  "desc_de": "",
+  "level": 3,
+  "school": "SUMMONING",
+  "cost": 7,
+  "damage": [
+   [
+    100.0,
+    0.0
+   ],
+   [
+    200.0,
+    0.0
+   ],
+   [
+    300.0,
+    0.0
+   ],
+   [
+    400.0,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    50.0,
+    0.0
+   ],
+   [
+    100.0,
+    0.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "other",
+  "mass": false,
+  "base": "Earthquake"
+ },
+ "Phantom": {
+  "id": "Phantom",
+  "name_de": "Phantom",
+  "desc_de": "",
+  "level": 3,
+  "school": "SUMMONING",
+  "cost": 18,
+  "damage": [
+   [
+    4.0,
+    0.0
+   ],
+   [
+    5.0,
+    0.0
+   ],
+   [
+    6.0,
+    0.0
+   ],
+   [
+    7.0,
+    0.0
+   ]
+  ],
+  "duration": null,
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "summon",
+  "mass": false,
+  "base": "Phantom"
+ },
+ "SummonHive": {
+  "id": "SummonHive",
+  "name_de": "SummonHive",
+  "desc_de": "",
+  "level": 4,
+  "school": "SUMMONING",
+  "cost": 15,
+  "damage": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ]
+  ],
+  "duration": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ]
+  ],
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "summon",
+  "mass": false,
+  "base": "SummonHive"
+ },
+ "Summon_Elementals": {
+  "id": "Summon_Elementals",
+  "name_de": "Summon_Elementals",
+  "desc_de": "",
+  "level": 4,
+  "school": "SUMMONING",
+  "cost": 17,
+  "damage": [
+   [
+    0.0,
+    0.5
+   ],
+   [
+    0.0,
+    0.75
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    2.0
+   ]
+  ],
+  "duration": null,
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "summon",
+  "mass": false,
+  "base": "Summon_Elementals"
+ },
+ "Celestial_Shield": {
+  "id": "Celestial_Shield",
+  "name_de": "Celestial_Shield",
+  "desc_de": "",
+  "level": 5,
+  "school": "SUMMONING",
+  "cost": 20,
+  "damage": [
+   [
+    0.25,
+    0.0
+   ],
+   [
+    0.25,
+    0.0
+   ],
+   [
+    0.25,
+    0.0
+   ],
+   [
+    0.5,
+    0.0
+   ]
+  ],
+  "duration": [
+   [
+    250.0,
+    250.0
+   ],
+   [
+    500.0,
+    50.0
+   ],
+   [
+    600.0,
+    60.0
+   ],
+   [
+    600.0,
+    60.0
+   ]
+  ],
+  "target": "FRIEND",
+  "element": "NONE",
+  "area": "",
+  "kind": "buff",
+  "mass": false,
+  "base": "Celestial_Shield"
+ },
+ "ConjurePhoenix": {
+  "id": "ConjurePhoenix",
+  "name_de": "ConjurePhoenix",
+  "desc_de": "",
+  "level": 5,
+  "school": "SUMMONING",
+  "cost": 35,
+  "damage": [
+   [
+    4.0,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    2.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "duration": null,
+  "target": "HOSTILE",
+  "element": "NONE",
+  "area": "",
+  "kind": "summon",
+  "mass": false,
+  "base": "ConjurePhoenix"
+ }
+}

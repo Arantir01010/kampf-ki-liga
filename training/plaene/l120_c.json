@@ -1,0 +1,172 @@
+{
+ "_zweck": "L-120, dritter Entwurf (23.09.2026): Selbstspiel-Liga. Wie l120_b (keine festen Trainingspaare, Auswahl auf gewuerfelten Paaren), dazu spielt je Kampf mit Anteil 0,5 ein eingefrorenes Netz statt 'wert': anfangs das Netz des Ports (lauf1), alle 500 000 Schritte kommt der jetzige Stand dazu, die letzten 8 bleiben. Grund: l120_a/b zeigten, dass mehr Schritte gegen denselben Gegner nicht ueber 52-57 % Rueckhalt tragen. Schranken, Messung (gegen 'wert'), Seeds und Latte wie im Standard.",
+ "_aendern": "Schranken, Messgrößen und Seeds ändert nur eine eigene Aufgabe mit staerke: stark – mit Begründung in ihrer Umsetzung und neuer Prüfsumme in tests/test_ablauf.py. Eine Schranke, die fällt, ist ein Befund (ABLAUF.md, Abschnitt 5), kein Hindernis.",
+ "umgebung": {
+  "pytest": true
+ },
+ "sammeln": {
+  "proben": 400000,
+  "prozesse": 8,
+  "epsilon": 0.1
+ },
+ "vortraining": {
+  "epochen": 40,
+  "lernrate_vor": 0.001
+ },
+ "ppo": {
+  "schritte": 6000000,
+  "envs": 32,
+  "gegner": "wert",
+  "lernrate": 0.0001,
+  "n_schritte": 128,
+  "stapel": 512,
+  "epochen_ppo": 4,
+  "entropie": 0.003,
+  "clip": 0.2,
+  "ziel_kl": 0.03,
+  "bewerten_alle": 250000,
+  "pruef_seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fest_anteil": 0.0,
+  "auswahl": "gewuerfelt",
+  "liga": {
+   "anteil_regel": 0.5,
+   "alle": 500000,
+   "max": 8,
+   "start": [
+    "../04_engine/godot/data/kampfnetz.json"
+   ]
+  }
+ },
+ "abnahme": {
+  "gegner": [
+   "wert",
+   "gierig"
+  ],
+  "seeds_je_paar": 0,
+  "lagen_nachrechnen": 2000,
+  "mengen": [
+   "training",
+   "rueckhalt",
+   "rueckhalt_gross"
+  ],
+  "freigabe_mengen": [
+   "training",
+   "rueckhalt_gross"
+  ]
+ },
+ "latte": {
+  "siegquote": 0.6,
+  "besser_als_lehrer": "2sigma",
+  "quelle": "0,60: Abnahme von L-040 (MMAI erreichte 72 % gegen die eingebaute KI von VCMI [Recherche 20.09.2026]); 2sigma: je zählender Menge 50 % plus zwei Standardabweichungen ihrer Kämpfezahl [Rechnung: 0,5 + 2·sqrt(0,25/N); training 528 Kämpfe → 54,4 %, rueckhalt_gross 1024 → 53,1 %; bis L-210 fest 0,545 bei 512 Kämpfen des alten Rückhalts]"
+ },
+ "schranken": {
+  "gegenprobe": {
+   "lehrer_siegquote": {
+    "art": "bereich",
+    "grenze": [
+     0.42,
+     0.58
+    ],
+    "quelle": "[Messung 21.09.2026] Lehrer über Nummern gegen wert: 48,3 % auf 528 Kämpfen (training), 52,9 % auf 512 (rueckhalt); Bereich = 50 % ± 8 Punkte",
+    "bedeutung": "Misst der Harness richtig, spielt 'wert über Nummern' gegen 'wert' etwa ausgeglichen. Liegt der Wert außerhalb, stimmt die Messung nicht – dann ist jede spätere Siegquote wertlos."
+   },
+   "zufall_siegquote": {
+    "art": "max",
+    "grenze": 0.12,
+    "quelle": "[Messung 21.09.2026] Zufall gegen wert: 5,1 % (training), 3,9 % (rueckhalt)",
+    "bedeutung": "Gewinnt der Zufall oft, prüft der Gegner nicht mehr oder die Maske lässt Unsinn zu."
+   },
+   "ungueltig": {
+    "art": "max",
+    "grenze": 0,
+    "quelle": "L-030: 1000 Zufallskämpfe, 0 ungültige Aktionen",
+    "bedeutung": "Die Maske ist exakt; eine ungültige Aktion heißt, Maske und Kern laufen auseinander."
+   }
+  },
+  "sammeln": {
+   "zuege_anteil": {
+    "art": "min",
+    "grenze": 0.99,
+    "quelle": "Plan: proben",
+    "bedeutung": "Die Lehrerdaten sind vollständig."
+   },
+   "haenger_je_million": {
+    "art": "max",
+    "grenze": 20,
+    "quelle": "[Messung 21.09.2026] 0 Hänger in 400 000 Zügen beim Sammeln und in 667 234 Zügen der Hängersuche; 1 Hänger in den ersten rund 100 000 Zügen des ersten PPO-Laufs",
+    "bedeutung": "Einzelne Hänger übersteht der Lauf (Fallakte, Neustart). Häufen sie sich, ist der Kern krank – dann erst den Kern heilen."
+   }
+  },
+  "vortraining": {
+   "uebereinstimmung": {
+    "art": "min",
+    "grenze": 0.7,
+    "quelle": "[Messung 21.09.2026] 77,0 % nach 40 Epochen auf 400 000 Zügen (74,8 % nach 15 Epochen ohne Abklingplan)",
+    "bedeutung": "Das Netz ahmt den Lehrer nach. Darunter hat es die Daten nicht gelernt (zu wenige Züge, falsches Netz, Fehler in Maske oder Nummern)."
+   },
+   "nachahmer_siegquote": {
+    "art": "min",
+    "grenze": 0.38,
+    "quelle": "[Messung 21.09.2026] 46,4 % auf 192 Kämpfen (Standardabweichung 3,6 Punkte); Lehrer über Nummern: 48,3 %",
+    "bedeutung": "Der Nachahmer spielt fast wie der Lehrer – von hier aus kann PPO verbessern statt erst kämpfen zu lernen."
+   }
+  },
+  "ppo": {
+   "schritte_anteil": {
+    "art": "min",
+    "grenze": 1.0,
+    "quelle": "Plan: schritte",
+    "bedeutung": "Der Lauf ist zu Ende gelaufen (sonst: denselben Befehl noch einmal, er setzt fort)."
+   },
+   "haenger_je_million": {
+    "art": "max",
+    "grenze": 20,
+    "quelle": "wie beim Sammeln",
+    "bedeutung": "wie beim Sammeln"
+   },
+   "abbrueche_anteil": {
+    "art": "max",
+    "grenze": 0.1,
+    "quelle": "[Messung 21.09.2026] Nachahmer: 0 Abbrüche in 192 Kämpfen; Zufall: 21 in 528",
+    "bedeutung": "Eine Politik, die Kämpfe bis zur Reißleine verschleppt, ist entartet – ihre Siegquote sagt nichts."
+   }
+  },
+  "abnahme": {
+   "kaempfe_je_menge": {
+    "art": "min",
+    "grenze": 500,
+    "quelle": "Abnahme von L-040: 500 Kämpfe",
+    "bedeutung": "Keine Siegquote ohne genug Kämpfe (INV-3)."
+   },
+   "ungueltig": {
+    "art": "max",
+    "grenze": 0,
+    "quelle": "wie bei der Gegenprobe",
+    "bedeutung": "wie bei der Gegenprobe"
+   },
+   "nachgerechnet_anteil": {
+    "art": "min",
+    "grenze": 0.999,
+    "quelle": "[Messung 21.09.2026] 1500 von 1500 Lagen gleich",
+    "bedeutung": "Die ausgeschriebene Datei spielt wie das Modell – sonst bekäme der Port ein anderes Netz als das gemessene."
+   },
+   "gewichte": {
+    "art": "max",
+    "grenze": 99999,
+    "quelle": "L-080: unter 100 000 Gewichte; [Messung 21.09.2026] 81 416 Gewichte = 1,6 ms je Entscheidung in GDScript",
+    "bedeutung": "Das Netz bleibt im Port schnell genug."
+   },
+   "plan_unveraendert": {
+    "art": "min",
+    "grenze": 1,
+    "quelle": "Prüfsumme der Plandatei je Stufe im Bericht",
+    "bedeutung": "Alle Stufen liefen mit demselben Plan; niemand hat zwischendurch eine Schranke verschoben."
+   }
+  }
+ }
+}

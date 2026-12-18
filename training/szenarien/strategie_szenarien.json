@@ -1,0 +1,455 @@
+{
+ "_quelle": "Strategie-Szenarien aus data/ki_strategiewissen.json (kampftaktik); Stückzahl = max(1, round(Budget * anteil / Power)) aus data/creatures.json wie scripts/build_pruefarmeen.py [Annahme: Community-Strategie]",
+ "_erzeugt": "2026-12-16",
+ "_budget": 12000,
+ "_lesart": "Format wie data/pruefarmeen.json (name, a, b, seeds), dazu 'idee', 'regeln' (Kennungen aus kampftaktik.regeln) und je Stapel 'anteil'. Gespielt wird beidseitig wie in kampfenv/bewertung.py; gemessen werden Siegquote, erhaltener Anteil und die 'mass'-Größen der genannten Regeln.",
+ "szenarien": [
+  {
+   "id": "schuetzen_decken",
+   "name": "Schützen hinter Blocker gegen schnelle Nahkämpfer",
+   "idee": "Seite a muss die Marksmen hinten halten und die Schwertkämpfer davorstellen; Inferno-Hunde rennen auf die Schützen.",
+   "regeln": [
+    "schuetzen_decken",
+    "fokusfeuer"
+   ],
+   "a": [
+    {
+     "key": "Haven/Marksman",
+     "count": 27,
+     "anteil": 0.45
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 23,
+     "anteil": 0.55
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Cerberius",
+     "count": 19,
+     "anteil": 0.6
+    },
+    {
+     "key": "Inferno/HornedDemon",
+     "count": 32,
+     "anteil": 0.4
+    }
+   ],
+   "seeds": [
+    1,
+    101
+   ]
+  },
+  {
+   "id": "abwarten_fernkampf",
+   "name": "Abwarten mit Fernkampfvorteil",
+   "idee": "a hat doppelt so viel Fernkampf; die Nahkämpfer von a sollen warten/verteidigen, bis b heran ist.",
+   "regeln": [
+    "abwarten_fernkampf",
+    "schuetzen_decken"
+   ],
+   "a": [
+    {
+     "key": "Preserve/Grand_Elf",
+     "count": 15,
+     "anteil": 0.55
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 3,
+     "anteil": 0.45
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 17,
+     "anteil": 0.6
+    },
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 28,
+     "anteil": 0.4
+    }
+   ],
+   "seeds": [
+    2,
+    102
+   ]
+  },
+  {
+   "id": "vorruecken_fernkampfnachteil",
+   "name": "Vorrücken bei Fernkampfnachteil",
+   "idee": "Gegenstück: a hat nur Nahkampf, b viele Schützen; a muss sofort vorrücken und die Schützen binden.",
+   "regeln": [
+    "schuetzen_binden"
+   ],
+   "a": [
+    {
+     "key": "Orcs/Orc2",
+     "count": 28,
+     "anteil": 0.6
+    },
+    {
+     "key": "Orcs/Wyvern1",
+     "count": 2,
+     "anteil": 0.4
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 71,
+     "anteil": 0.5
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 40,
+     "anteil": 0.5
+    }
+   ],
+   "seeds": [
+    3,
+    103
+   ]
+  },
+  {
+   "id": "fokusfeuer_schuetzen",
+   "name": "Fokusfeuer auf die gefährlichsten Stapel",
+   "idee": "Drei feindliche Stapel, einer davon Schützen mit hohem Schaden; a soll ihn zuerst vernichten statt Schaden zu streuen.",
+   "regeln": [
+    "fokusfeuer",
+    "stapel_toeten"
+   ],
+   "a": [
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 9,
+     "anteil": 0.5
+    },
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 17,
+     "anteil": 0.5
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Assassin",
+     "count": 14,
+     "anteil": 0.35
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 12,
+     "anteil": 0.35
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 6,
+     "anteil": 0.3
+    }
+   ],
+   "seeds": [
+    4,
+    104
+   ]
+  },
+  {
+   "id": "vergeltung_unbegrenzt",
+   "name": "Unbegrenzte Vergeltung meiden",
+   "idee": "b hat Königsgreife mit unbegrenzter Vergeltung; a soll sie mit Schützen/ohne Vergeltung angreifen, nicht mit allen Nahkämpfern.",
+   "regeln": [
+    "ohne_vergeltung_zuerst"
+   ],
+   "a": [
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 9,
+     "anteil": 0.35
+    },
+    {
+     "key": "Dungeon/Scout",
+     "count": 20,
+     "anteil": 0.3
+    },
+    {
+     "key": "Dungeon/Minotaur_King",
+     "count": 9,
+     "anteil": 0.35
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 10,
+     "anteil": 0.6
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 34,
+     "anteil": 0.4
+    }
+   ],
+   "seeds": [
+    5,
+    105
+   ]
+  },
+  {
+   "id": "vergeltung_abholen",
+   "name": "Billiger Stapel holt die Vergeltung ab",
+   "idee": "a hat Goblins und Zyklopen; erst Goblins (Vergeltung ziehen), dann Zyklop aufs selbe Ziel.",
+   "regeln": [
+    "vergeltung_abholen"
+   ],
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 26,
+     "anteil": 0.15
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 2,
+     "anteil": 0.85
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 52,
+     "anteil": 0.5
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 19,
+     "anteil": 0.5
+    }
+   ],
+   "seeds": [
+    6,
+    106
+   ]
+  },
+  {
+   "id": "koeder_gegen_flieger",
+   "name": "Köder gegen Flieger",
+   "idee": "b hat Flieger hoher Initiative; a darf 1er-Stapel als Köder abspalten (Zusatz koeder).",
+   "regeln": [
+    "koeder",
+    "schuetzen_decken"
+   ],
+   "a": [
+    {
+     "key": "Haven/Marksman",
+     "count": 30,
+     "anteil": 0.5
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 30,
+     "anteil": 0.5
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Sprite",
+     "count": 28,
+     "anteil": 0.4
+    },
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 10,
+     "anteil": 0.6
+    }
+   ],
+   "seeds": [
+    7,
+    107
+   ]
+  },
+  {
+   "id": "zyklop_haeuptling",
+   "name": "Synergie Zyklop mit Häuptling",
+   "idee": "a soll den Häuptling am Leben halten und die Zyklopen die Extrazüge nutzen lassen.",
+   "regeln": [
+    "fokusfeuer"
+   ],
+   "a": [
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 4,
+     "anteil": 0.3
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1,
+     "anteil": 0.7
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Titan",
+     "count": 1,
+     "anteil": 0.6
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 20,
+     "anteil": 0.4
+    }
+   ],
+   "seeds": [
+    8,
+    108
+   ]
+  },
+  {
+   "id": "flaeche_streuen",
+   "name": "Gegen Atemangriff streuen",
+   "idee": "b hat Drachen mit Atemangriff; a soll seine Stapel nicht in Reihe stellen.",
+   "regeln": [
+    "flaeche_streuen",
+    "verlust_hochwert"
+   ],
+   "a": [
+    {
+     "key": "Haven/Swordsman",
+     "count": 15,
+     "anteil": 0.35
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 4,
+     "anteil": 0.35
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 18,
+     "anteil": 0.3
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Black_Dragon",
+     "count": 2,
+     "anteil": 1.0
+    }
+   ],
+   "seeds": [
+    9,
+    109
+   ]
+  },
+  {
+   "id": "untote_ohne_geist",
+   "name": "Gegen Untote keine Geisteswirkung",
+   "idee": "Prüft die Konterregel: gegen Untote zählen Blindheit/Raserei nicht; gilt für Lagen mit Held und Zauberbuch.",
+   "regeln": [
+    "fokusfeuer"
+   ],
+   "a": [
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 4,
+     "anteil": 0.5
+    },
+    {
+     "key": "Preserve/Grand_Elf",
+     "count": 14,
+     "anteil": 0.5
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 8,
+     "anteil": 0.5
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 5,
+     "anteil": 0.5
+    }
+   ],
+   "seeds": [
+    10,
+    110
+   ]
+  },
+  {
+   "id": "ohne_vergeltung_furien",
+   "name": "Einheiten ohne Vergeltung nutzen",
+   "idee": "a hat Blutfurien und Hydren; sie sollen die vergeltungsstarken Ziele nehmen.",
+   "regeln": [
+    "ohne_vergeltung_zuerst"
+   ],
+   "a": [
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 12,
+     "anteil": 0.5
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 5,
+     "anteil": 0.5
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 42,
+     "anteil": 0.4
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 25,
+     "anteil": 0.6
+    }
+   ],
+   "seeds": [
+    11,
+    111
+   ]
+  },
+  {
+   "id": "hochwert_schonen",
+   "name": "Stufe 7 nicht verheizen",
+   "idee": "a hat einen Erzengel mit Begleitern gegen Masse; die KI soll den Engel nicht ohne Not in Vergeltung schicken.",
+   "regeln": [
+    "verlust_hochwert"
+   ],
+   "a": [
+    {
+     "key": "Haven/Archangel",
+     "count": 1,
+     "anteil": 0.6
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 24,
+     "anteil": 0.4
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 70,
+     "anteil": 0.4
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 28,
+     "anteil": 0.6
+    }
+   ],
+   "seeds": [
+    12,
+    112
+   ]
+  }
+ ]
+}

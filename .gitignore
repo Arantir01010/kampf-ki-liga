@@ -1,0 +1,14 @@
+# Godot
+kern/.godot/
+*.import
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Eigene Läufe bleiben lokal
+training/laeufe/
+training/berichte/
+liga/.champion_vorher.json
+# Godot-Programm, falls jemand es ins Repo legt
+werkzeuge/godot/

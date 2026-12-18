@@ -1,0 +1,12 @@
+; Kampfkern als eigenes, kopfloses Godot-Projekt (nur Regeln und Kampfserver, keine Grafik).
+config_version=5
+
+[application]
+config/name="Kampfkern"
+config/features=PackedStringArray("4.7")
+
+[autoload]
+GameData="*res://scripts/game_data.gd"
+
+[debug]
+gdscript/warnings/unsafe_property_access=2

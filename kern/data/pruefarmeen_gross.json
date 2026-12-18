@@ -1,0 +1,5949 @@
+{
+ "_quelle": "11_lernen/rueckhalt_bauen.py – kampfenv.armeen.Armeewuerfel (Budget 3000–30000, 1–7 Stapel, Spiegel 0,2, ungleich 0,15) über data/creatures.json [Daten]; L-210",
+ "_erzeugt": "2026-09-24",
+ "_keim": 240924,
+ "_regel": "gewürfelt wie im Training (kampfenv/armeen.py), wörtlich disjunkt zu training, rueckhalt und den Auswahlpaaren von lernen_ppo.auswahlpaare (Keim 777); gemessen mit Seeds ab 1001 auf beiden Seiten (bewerten.py), die Seeds am Paar sind nur der Rückfall",
+ "_zusammensetzung": {
+  "paare": 128,
+  "verworfen_doppelt_oder_tabu": 0,
+  "spiegelpaare": 23,
+  "stapel_je_armee_a": {
+   "1": 15,
+   "2": 15,
+   "3": 16,
+   "4": 18,
+   "5": 24,
+   "6": 20,
+   "7": 20
+  },
+  "fraktion_a": {
+   "Academy": 18,
+   "Dungeon": 16,
+   "Dwarf": 13,
+   "Haven": 19,
+   "Inferno": 11,
+   "Necropolis": 20,
+   "Orcs": 13,
+   "Preserve": 18
+  },
+  "disjunkt_zu": {
+   "training": 24,
+   "rueckhalt": 8,
+   "auswahl_777": 24
+  }
+ },
+ "rueckhalt_gross": [
+  {
+   "name": "Rückhalt groß 001",
+   "a": [
+    {
+     "key": "Academy/3rd/RakshasaKshatri",
+     "count": 4
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/3rd/BladeSinger",
+     "count": 6
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 7
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 1
+    },
+    {
+     "key": "Preserve/3rd/AngerTreant",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 002",
+   "a": [
+    {
+     "key": "Academy/3rd/GremlinSaboteur",
+     "count": 8
+    },
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 8
+    },
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 3
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 1
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 1
+    },
+    {
+     "key": "Academy/Rakshasa",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/3rd/MarbleGargoyle",
+     "count": 15
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 003",
+   "a": [
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 9
+    },
+    {
+     "key": "Necropolis/Demilich",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Peasant",
+     "count": 26
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 6
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 7
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 004",
+   "a": [
+    {
+     "key": "Preserve/Sprite",
+     "count": 30
+    },
+    {
+     "key": "Preserve/War_Dancer",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 17
+    },
+    {
+     "key": "Preserve/3rd/HighDruid",
+     "count": 9
+    },
+    {
+     "key": "Preserve/Unicorn",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Treant",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Gold_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/3rd/StoneDefender",
+     "count": 47
+    },
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 33
+    },
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 9
+    },
+    {
+     "key": "Dwarf/Berserker",
+     "count": 14
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 3
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 005",
+   "a": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/3rd/MinotaurCaptain",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/3rd/MarbleGargoyle",
+     "count": 21
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 2
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 006",
+   "a": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 30
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 6
+    },
+    {
+     "key": "Academy/3rd/CombatMage",
+     "count": 3
+    },
+    {
+     "key": "Academy/Master_Genie",
+     "count": 1
+    },
+    {
+     "key": "Academy/Titan",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Genie",
+     "count": 3
+    },
+    {
+     "key": "Academy/3rd/RakshasaKshatri",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 007",
+   "a": [
+    {
+     "key": "Haven/Footman",
+     "count": 14
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 4
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 2
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Cerberius",
+     "count": 15
+    },
+    {
+     "key": "Inferno/3rd/ArchDemon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 008",
+   "a": [
+    {
+     "key": "Dungeon/Witch",
+     "count": 20
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 16
+    },
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 14
+    },
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 2
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/RakshasaKshatri",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 009",
+   "a": [
+    {
+     "key": "Haven/Griffin",
+     "count": 13
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Ravager",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Hydra",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 010",
+   "a": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 9
+    },
+    {
+     "key": "Preserve/War_Dancer",
+     "count": 5
+    },
+    {
+     "key": "Preserve/3rd/SharpShooter",
+     "count": 1
+    },
+    {
+     "key": "Preserve/3rd/AngerTreant",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Footman",
+     "count": 7
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 2
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 011",
+   "a": [
+    {
+     "key": "Academy/3rd/ObsidianGolem",
+     "count": 22
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 12
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/3rd/RedDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 012",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 3
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 9
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 3
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/RakshasaKshatri",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 013",
+   "a": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 17
+    },
+    {
+     "key": "Dungeon/3rd/BloodWitch2",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Minotaur_King",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 6
+    },
+    {
+     "key": "Dungeon/3rd/AcidicHydra",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Matron",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 20
+    },
+    {
+     "key": "Academy/3rd/CombatMage",
+     "count": 4
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 014",
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 23
+    },
+    {
+     "key": "Orcs/3rd/CentaurMaradeur",
+     "count": 12
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 6
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 23
+    },
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 015",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 67
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 29
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 6
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 2
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Succubus",
+     "count": 24
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 11
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 016",
+   "a": [
+    {
+     "key": "Inferno/HornedDemon",
+     "count": 44
+    },
+    {
+     "key": "Inferno/3rd/Hellmare",
+     "count": 3
+    },
+    {
+     "key": "Inferno/Balor",
+     "count": 4
+    },
+    {
+     "key": "Inferno/3rd/ArchDemon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 22
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 51
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 017",
+   "a": [
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 21
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 21
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 018",
+   "a": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 11
+    },
+    {
+     "key": "Dungeon/3rd/BloodWitch2",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/3rd/MinotaurCaptain",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/3rd/BlackRider",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Black_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/3rd/BladeSinger",
+     "count": 9
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 13
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 2
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 019",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 10
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 3
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 2
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 1
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/3rd/Quasit",
+     "count": 2
+    },
+    {
+     "key": "Inferno/Cerberius",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Succubus",
+     "count": 2
+    },
+    {
+     "key": "Inferno/FrightfulNightmare",
+     "count": 1
+    },
+    {
+     "key": "Inferno/ArchDevil_",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 020",
+   "a": [
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 20
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 9
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/3rd/GoblinDefiler",
+     "count": 30
+    },
+    {
+     "key": "Orcs/Centaur2",
+     "count": 41
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 33
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 5
+    },
+    {
+     "key": "Orcs/3rd/WyvernPaokai",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 021",
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 25
+    },
+    {
+     "key": "Orcs/Centaur1",
+     "count": 5
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 2
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/3rd/OrcWarmonger",
+     "count": 19
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 022",
+   "a": [
+    {
+     "key": "Dungeon/Assassin",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 6
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 11
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 4
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Gold_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 023",
+   "a": [
+    {
+     "key": "Orcs/Orc1",
+     "count": 11
+    },
+    {
+     "key": "Orcs/3rd/ShamanHag",
+     "count": 2
+    },
+    {
+     "key": "Orcs/3rd/WyvernPaokai",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 50
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 12
+    },
+    {
+     "key": "Academy/3rd/ObsidianGolem",
+     "count": 2
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 1
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 024",
+   "a": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 32
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 13
+    },
+    {
+     "key": "Academy/3rd/ObsidianGolem",
+     "count": 3
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 10
+    },
+    {
+     "key": "Academy/Master_Genie",
+     "count": 4
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 60
+    },
+    {
+     "key": "Inferno/HornedDemon",
+     "count": 7
+    },
+    {
+     "key": "Inferno/HellHound",
+     "count": 9
+    },
+    {
+     "key": "Inferno/3rd/SuccubusSeducer",
+     "count": 5
+    },
+    {
+     "key": "Inferno/FrightfulNightmare",
+     "count": 5
+    },
+    {
+     "key": "Inferno/Balor",
+     "count": 1
+    },
+    {
+     "key": "Inferno/ArchDevil_",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 025",
+   "a": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 53
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/Master_Genie",
+     "count": 3
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Titan",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 21
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 026",
+   "a": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 26
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 5
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 26
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 5
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 027",
+   "a": [
+    {
+     "key": "Preserve/Sprite",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 12
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Treant",
+     "count": 2
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Sprite",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 12
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Treant",
+     "count": 2
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 028",
+   "a": [
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 71
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 5
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 3
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Imp",
+     "count": 47
+    },
+    {
+     "key": "Inferno/3rd/HornedLeaper",
+     "count": 17
+    },
+    {
+     "key": "Inferno/Succubus",
+     "count": 4
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 4
+    },
+    {
+     "key": "Inferno/3rd/PitSpawn",
+     "count": 1
+    },
+    {
+     "key": "Inferno/3rd/ArchDemon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 029",
+   "a": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/3rd/MinotaurCaptain",
+     "count": 15
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 6
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/3rd/ShadowMistress",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 31
+    },
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 61
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 10
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 030",
+   "a": [
+    {
+     "key": "Dungeon/Hydra",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Black_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 2
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 2
+    },
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 031",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 12
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 16
+    },
+    {
+     "key": "Necropolis/Ghosts",
+     "count": 4
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 12
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 16
+    },
+    {
+     "key": "Necropolis/Ghosts",
+     "count": 4
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 032",
+   "a": [
+    {
+     "key": "Academy/Rakshasa",
+     "count": 5
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 13
+    },
+    {
+     "key": "Dwarf/3rd/Harpooner",
+     "count": 23
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Warlord",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 033",
+   "a": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 15
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 21
+    },
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Ghosts",
+     "count": 10
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 034",
+   "a": [
+    {
+     "key": "Haven/Renegates/Vindicator",
+     "count": 5
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 7
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Angel",
+     "count": 2
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 035",
+   "a": [
+    {
+     "key": "Inferno/Imp",
+     "count": 3
+    },
+    {
+     "key": "Inferno/HellHound",
+     "count": 3
+    },
+    {
+     "key": "Inferno/InfernalSuccubus",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 1
+    },
+    {
+     "key": "Inferno/PitFiend",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Imp",
+     "count": 3
+    },
+    {
+     "key": "Inferno/HellHound",
+     "count": 3
+    },
+    {
+     "key": "Inferno/InfernalSuccubus",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 1
+    },
+    {
+     "key": "Inferno/PitFiend",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 036",
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 66
+    },
+    {
+     "key": "Orcs/3rd/OrcWarmonger",
+     "count": 13
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/3rd/Dryad",
+     "count": 42
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 037",
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 19
+    },
+    {
+     "key": "Orcs/Centaur1",
+     "count": 5
+    },
+    {
+     "key": "Orcs/3rd/OrcWarmonger",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Shaman2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Wyvern1",
+     "count": 1
+    },
+    {
+     "key": "Orcs/3rd/CyclopBloodeyed",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 19
+    },
+    {
+     "key": "Orcs/Centaur1",
+     "count": 5
+    },
+    {
+     "key": "Orcs/3rd/OrcWarmonger",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Shaman2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Wyvern1",
+     "count": 1
+    },
+    {
+     "key": "Orcs/3rd/CyclopBloodeyed",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 038",
+   "a": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 21
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 18
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 16
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 3
+    },
+    {
+     "key": "Haven/Cleric",
+     "count": 2
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 21
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 18
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 16
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 3
+    },
+    {
+     "key": "Haven/Cleric",
+     "count": 2
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 039",
+   "a": [
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Warlord",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 5
+    },
+    {
+     "key": "Academy/3rd/MarbleGargoyle",
+     "count": 1
+    },
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/CombatMage",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/DjinnVizier",
+     "count": 1
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 040",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 39
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 14
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 33
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 041",
+   "a": [
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 2
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 11
+    },
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 13
+    },
+    {
+     "key": "Academy/3rd/ObsidianGolem",
+     "count": 3
+    },
+    {
+     "key": "Academy/Rakshasa",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 042",
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 48
+    },
+    {
+     "key": "Orcs/Centaur2",
+     "count": 17
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/OrcChief2",
+     "count": 4
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 043",
+   "a": [
+    {
+     "key": "Preserve/War_Dancer",
+     "count": 27
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/HellHound",
+     "count": 11
+    },
+    {
+     "key": "Inferno/3rd/SuccubusSeducer",
+     "count": 1
+    },
+    {
+     "key": "Inferno/ArchDevil_",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 044",
+   "a": [
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Wraith",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 3
+    },
+    {
+     "key": "Dwarf/3rd/ThunderThane",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 045",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 54
+    },
+    {
+     "key": "Necropolis/3rd/DiseaseZombie",
+     "count": 25
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 4
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Balor",
+     "count": 10
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 046",
+   "a": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 34
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Demon",
+     "count": 25
+    },
+    {
+     "key": "Inferno/InfernalSuccubus",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Balor",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 047",
+   "a": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 191
+    },
+    {
+     "key": "Orcs/Centaur2",
+     "count": 9
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 21
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 9
+    },
+    {
+     "key": "Orcs/3rd/WyvernPaokai",
+     "count": 4
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 159
+    },
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 24
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 19
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 048",
+   "a": [
+    {
+     "key": "Haven/Marksman",
+     "count": 8
+    },
+    {
+     "key": "Haven/Griffin",
+     "count": 4
+    },
+    {
+     "key": "Haven/Paladin",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Berserker",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 2
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 049",
+   "a": [
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 25
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 9
+    },
+    {
+     "key": "Academy/Master_Genie",
+     "count": 4
+    },
+    {
+     "key": "Academy/3rd/RakshasaKshatri",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 65
+    },
+    {
+     "key": "Orcs/3rd/CentaurMaradeur",
+     "count": 5
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/3rd/ShamanHag",
+     "count": 1
+    },
+    {
+     "key": "Orcs/OrcChief2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Wyvern1",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 050",
+   "a": [
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 42
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 5
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Centaur1",
+     "count": 33
+    },
+    {
+     "key": "Orcs/3rd/OrcWarmonger",
+     "count": 10
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 051",
+   "a": [
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 12
+    },
+    {
+     "key": "Academy/3rd/CombatMage",
+     "count": 10
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/3rd/CentaurMaradeur",
+     "count": 20
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 5
+    },
+    {
+     "key": "Orcs/OrcChief2",
+     "count": 2
+    },
+    {
+     "key": "Orcs/Wyvern1",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 052",
+   "a": [
+    {
+     "key": "Inferno/Imp",
+     "count": 28
+    },
+    {
+     "key": "Inferno/3rd/HornedLeaper",
+     "count": 30
+    },
+    {
+     "key": "Inferno/3rd/FirebreatherHound",
+     "count": 18
+    },
+    {
+     "key": "Inferno/3rd/Hellmare",
+     "count": 2
+    },
+    {
+     "key": "Inferno/3rd/PitSpawn",
+     "count": 2
+    },
+    {
+     "key": "Inferno/ArchDevil_",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 42
+    },
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 18
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 13
+    },
+    {
+     "key": "Dwarf/3rd/FlameKeeper",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Warlord",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 053",
+   "a": [
+    {
+     "key": "Haven/Peasant",
+     "count": 89
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 6
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 2
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 13
+    },
+    {
+     "key": "Orcs/Centaur1",
+     "count": 16
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 7
+    },
+    {
+     "key": "Orcs/3rd/ShamanHag",
+     "count": 4
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 1
+    },
+    {
+     "key": "Orcs/3rd/CyclopBloodeyed",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 054",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 51
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 19
+    },
+    {
+     "key": "Necropolis/Ghosts",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 7
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 51
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 19
+    },
+    {
+     "key": "Necropolis/Ghosts",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 7
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 055",
+   "a": [
+    {
+     "key": "Dwarf/3rd/Harpooner",
+     "count": 20
+    },
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/3rd/LavaDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Centaur1",
+     "count": 11
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 5
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/3rd/WyvernPaokai",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 056",
+   "a": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 18
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 18
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 057",
+   "a": [
+    {
+     "key": "Preserve/3rd/Dryad",
+     "count": 30
+    },
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 28
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 13
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 6
+    },
+    {
+     "key": "Preserve/3rd/WhiteUnicorn",
+     "count": 3
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/3rd/Harpooner",
+     "count": 18
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 36
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 6
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 3
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 058",
+   "a": [
+    {
+     "key": "Preserve/3rd/Dryad",
+     "count": 20
+    },
+    {
+     "key": "Preserve/3rd/HighDruid",
+     "count": 3
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/3rd/CentaurMaradeur",
+     "count": 10
+    },
+    {
+     "key": "Orcs/3rd/ShamanHag",
+     "count": 1
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 2
+    },
+    {
+     "key": "Orcs/3rd/WyvernPaokai",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 059",
+   "a": [
+    {
+     "key": "Orcs/Centaur1",
+     "count": 29
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 10
+    },
+    {
+     "key": "Orcs/3rd/ShamanHag",
+     "count": 3
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 6
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/3rd/FirebreatherHound",
+     "count": 8
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 5
+    },
+    {
+     "key": "Inferno/PitFiend",
+     "count": 2
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 060",
+   "a": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 59
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 59
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 061",
+   "a": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 27
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 6
+    },
+    {
+     "key": "Dungeon/Minotaur_King",
+     "count": 10
+    },
+    {
+     "key": "Dungeon/3rd/BlackRider",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/3rd/AcidicHydra",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Ghosts",
+     "count": 92
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 062",
+   "a": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 7
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 8
+    },
+    {
+     "key": "Dungeon/Matron",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Peasant",
+     "count": 27
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 7
+    },
+    {
+     "key": "Haven/Griffin",
+     "count": 3
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 1
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 063",
+   "a": [
+    {
+     "key": "Inferno/3rd/Hellmare",
+     "count": 2
+    },
+    {
+     "key": "Inferno/3rd/ArchDemon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/3rd/Hellmare",
+     "count": 2
+    },
+    {
+     "key": "Inferno/3rd/ArchDemon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 064",
+   "a": [
+    {
+     "key": "Preserve/3rd/SharpShooter",
+     "count": 3
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Gold_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 75
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 065",
+   "a": [
+    {
+     "key": "Inferno/Balor",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/HornedDemon",
+     "count": 4
+    },
+    {
+     "key": "Inferno/InfernalSuccubus",
+     "count": 2
+    },
+    {
+     "key": "Inferno/PitFiend",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 066",
+   "a": [
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 11
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 4
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 1
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 19
+    },
+    {
+     "key": "Preserve/3rd/BladeSinger",
+     "count": 2
+    },
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 4
+    },
+    {
+     "key": "Preserve/3rd/AngerTreant",
+     "count": 1
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 067",
+   "a": [
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 30
+    },
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 12
+    },
+    {
+     "key": "Dwarf/Berserker",
+     "count": 10
+    },
+    {
+     "key": "Dwarf/3rd/FlameKeeper",
+     "count": 2
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 28
+    },
+    {
+     "key": "Haven/Renegates/Vindicator",
+     "count": 10
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 4
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 2
+    },
+    {
+     "key": "Haven/Paladin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 068",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 34
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 27
+    },
+    {
+     "key": "Necropolis/3rd/Nosferatu",
+     "count": 13
+    },
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 113
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 6
+    },
+    {
+     "key": "Haven/Cleric",
+     "count": 8
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 3
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 069",
+   "a": [
+    {
+     "key": "Dungeon/Assassin",
+     "count": 9
+    },
+    {
+     "key": "Dungeon/3rd/MinotaurCaptain",
+     "count": 8
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Hydra",
+     "count": 3
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/3rd/Dryad",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Grand_Elf",
+     "count": 5
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Treant",
+     "count": 4
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 070",
+   "a": [
+    {
+     "key": "Orcs/Shaman2",
+     "count": 11
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Shaman2",
+     "count": 11
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 071",
+   "a": [
+    {
+     "key": "Academy/3rd/GremlinSaboteur",
+     "count": 123
+    },
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 53
+    },
+    {
+     "key": "Academy/Titan",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 82
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 14
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 55
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 072",
+   "a": [
+    {
+     "key": "Dungeon/Assassin",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Minotaur_King",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/3rd/BlackRider",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/3rd/AcidicHydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/3rd/RedDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Assassin",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Minotaur_King",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/3rd/BlackRider",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/3rd/AcidicHydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/3rd/RedDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 073",
+   "a": [
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 51
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 6
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 12
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 2
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 51
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 6
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 12
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 2
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 074",
+   "a": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 8
+    },
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Demilich",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/AcidicHydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matron",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 075",
+   "a": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 10
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 16
+    },
+    {
+     "key": "Academy/3rd/ObsidianGolem",
+     "count": 6
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 2
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 10
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 16
+    },
+    {
+     "key": "Academy/3rd/ObsidianGolem",
+     "count": 6
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 2
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 076",
+   "a": [
+    {
+     "key": "Necropolis/Manes",
+     "count": 12
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Manes",
+     "count": 12
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 077",
+   "a": [
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 20
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 20
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 078",
+   "a": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 8
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 2
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/Master_Genie",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/RakshasaKshatri",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Witch",
+     "count": 7
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 079",
+   "a": [
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 3
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Peasant",
+     "count": 19
+    },
+    {
+     "key": "Haven/Renegates/Longbowman",
+     "count": 5
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 4
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 1
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 1
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 080",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 43
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 11
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 19
+    },
+    {
+     "key": "Haven/Griffin",
+     "count": 3
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 3
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 3
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 179
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 8
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 081",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 38
+    },
+    {
+     "key": "Necropolis/3rd/DiseaseZombie",
+     "count": 35
+    },
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 8
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 8
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 20
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 12
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 6
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 082",
+   "a": [
+    {
+     "key": "Orcs/Orc2",
+     "count": 13
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/3rd/GremlinSaboteur",
+     "count": 10
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 7
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/DjinnVizier",
+     "count": 1
+    },
+    {
+     "key": "Academy/3rd/RakshasaKshatri",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 083",
+   "a": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 55
+    },
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 14
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 7
+    },
+    {
+     "key": "Dwarf/3rd/BattleRager",
+     "count": 10
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/3rd/LavaDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 6
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 084",
+   "a": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 4
+    },
+    {
+     "key": "Academy/3rd/MarbleGargoyle",
+     "count": 6
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 3
+    },
+    {
+     "key": "Academy/3rd/DjinnVizier",
+     "count": 1
+    },
+    {
+     "key": "Academy/Rakshasa",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 5
+    },
+    {
+     "key": "Inferno/Demon",
+     "count": 8
+    },
+    {
+     "key": "Inferno/3rd/FirebreatherHound",
+     "count": 1
+    },
+    {
+     "key": "Inferno/3rd/SuccubusSeducer",
+     "count": 1
+    },
+    {
+     "key": "Inferno/3rd/Hellmare",
+     "count": 1
+    },
+    {
+     "key": "Inferno/PitFiend",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 085",
+   "a": [
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 29
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 8
+    },
+    {
+     "key": "Dwarf/3rd/FlameKeeper",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/3rd/ThunderThane",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/3rd/Nosferatu",
+     "count": 16
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 086",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 10
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 2
+    },
+    {
+     "key": "Haven/Renegates/Vindicator",
+     "count": 3
+    },
+    {
+     "key": "Haven/Griffin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Cleric",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/3rd/Harpooner",
+     "count": 11
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 4
+    },
+    {
+     "key": "Dwarf/3rd/BattleRager",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 087",
+   "a": [
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 7
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 34
+    },
+    {
+     "key": "Necropolis/3rd/Nosferatu",
+     "count": 6
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 6
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 088",
+   "a": [
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 48
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 19
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/DjinnVizier",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/War_Dancer",
+     "count": 6
+    },
+    {
+     "key": "Preserve/3rd/SharpShooter",
+     "count": 8
+    },
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 2
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 2
+    },
+    {
+     "key": "Preserve/3rd/AngerTreant",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Gold_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 089",
+   "a": [
+    {
+     "key": "Academy/Master_Genie",
+     "count": 4
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 6
+    },
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 10
+    },
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Berserker",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Warlord",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/3rd/LavaDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 090",
+   "a": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 28
+    },
+    {
+     "key": "Dwarf/3rd/Harpooner",
+     "count": 8
+    },
+    {
+     "key": "Dwarf/3rd/BattleRager",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/3rd/ThunderThane",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/BlackRider",
+     "count": 10
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 091",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 8
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 2
+    },
+    {
+     "key": "Haven/Cleric",
+     "count": 1
+    },
+    {
+     "key": "Haven/Paladin",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Sprite",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 6
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 2
+    },
+    {
+     "key": "Preserve/3rd/HighDruid",
+     "count": 1
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Treant",
+     "count": 1
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 092",
+   "a": [
+    {
+     "key": "Orcs/Orc2",
+     "count": 24
+    },
+    {
+     "key": "Orcs/Shaman2",
+     "count": 13
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 11
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/BlackRider",
+     "count": 11
+    },
+    {
+     "key": "Dungeon/Hydra",
+     "count": 20
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 093",
+   "a": [
+    {
+     "key": "Inferno/Imp",
+     "count": 22
+    },
+    {
+     "key": "Inferno/Demon",
+     "count": 10
+    },
+    {
+     "key": "Inferno/Cerberius",
+     "count": 13
+    },
+    {
+     "key": "Inferno/InfernalSuccubus",
+     "count": 3
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 3
+    },
+    {
+     "key": "Inferno/3rd/ArchDemon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/3rd/GremlinSaboteur",
+     "count": 31
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 24
+    },
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 5
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 6
+    },
+    {
+     "key": "Academy/3rd/DjinnVizier",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/StormLord",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 094",
+   "a": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 14
+    },
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 9
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/3rd/BattleRager",
+     "count": 7
+    },
+    {
+     "key": "Dwarf/3rd/FlameKeeper",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/3rd/LavaDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Nightmare",
+     "count": 14
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 095",
+   "a": [
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 13
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 7
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 17
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/3rd/LavaDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 13
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 7
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 17
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/3rd/LavaDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 096",
+   "a": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 24
+    },
+    {
+     "key": "Inferno/Demon",
+     "count": 69
+    },
+    {
+     "key": "Inferno/3rd/FirebreatherHound",
+     "count": 9
+    },
+    {
+     "key": "Inferno/3rd/SuccubusSeducer",
+     "count": 3
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 2
+    },
+    {
+     "key": "Inferno/3rd/PitSpawn",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 41
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 21
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 6
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 7
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 2
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 097",
+   "a": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 36
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 7
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 10
+    },
+    {
+     "key": "Dungeon/3rd/BlackRider",
+     "count": 8
+    },
+    {
+     "key": "Dungeon/3rd/AcidicHydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/3rd/CentaurMaradeur",
+     "count": 76
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 30
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 098",
+   "a": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Wraith",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Wraith",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 099",
+   "a": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 139
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 32
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 48
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 31
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 28
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 5
+    },
+    {
+     "key": "Haven/Paladin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 100",
+   "a": [
+    {
+     "key": "Inferno/HellHound",
+     "count": 16
+    },
+    {
+     "key": "Inferno/3rd/PitSpawn",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Centaur1",
+     "count": 22
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/3rd/CyclopBloodeyed",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 101",
+   "a": [
+    {
+     "key": "Inferno/Imp",
+     "count": 25
+    },
+    {
+     "key": "Inferno/Demon",
+     "count": 39
+    },
+    {
+     "key": "Inferno/HellHound",
+     "count": 22
+    },
+    {
+     "key": "Inferno/3rd/SuccubusSeducer",
+     "count": 3
+    },
+    {
+     "key": "Inferno/Balor",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 42
+    },
+    {
+     "key": "Haven/Swordsman",
+     "count": 7
+    },
+    {
+     "key": "Haven/Cleric",
+     "count": 5
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 2
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 102",
+   "a": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 50
+    },
+    {
+     "key": "Orcs/3rd/OrcWarmonger",
+     "count": 9
+    },
+    {
+     "key": "Orcs/3rd/ShamanHag",
+     "count": 2
+    },
+    {
+     "key": "Orcs/OrcChief2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Cyclop2",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/3rd/HornedLeaper",
+     "count": 9
+    },
+    {
+     "key": "Inferno/3rd/Hellmare",
+     "count": 3
+    },
+    {
+     "key": "Inferno/3rd/PitSpawn",
+     "count": 1
+    },
+    {
+     "key": "Inferno/ArchDevil_",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 103",
+   "a": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/3rd/ShadowMistress",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/3rd/RedDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 104",
+   "a": [
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 3
+    },
+    {
+     "key": "Preserve/3rd/AngerTreant",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 6
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 5
+    },
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 1
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 105",
+   "a": [
+    {
+     "key": "Preserve/3rd/SharpShooter",
+     "count": 3
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 5
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 2
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Centaur2",
+     "count": 62
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 106",
+   "a": [
+    {
+     "key": "Inferno/Imp",
+     "count": 11
+    },
+    {
+     "key": "Inferno/Cerberius",
+     "count": 8
+    },
+    {
+     "key": "Inferno/3rd/SuccubusSeducer",
+     "count": 2
+    },
+    {
+     "key": "Inferno/PitFiend",
+     "count": 1
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/3rd/CentaurMaradeur",
+     "count": 11
+    },
+    {
+     "key": "Orcs/Shaman2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 2
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 107",
+   "a": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 13
+    },
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 12
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 5
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 4
+    },
+    {
+     "key": "Academy/Rakshasa",
+     "count": 1
+    },
+    {
+     "key": "Academy/Titan",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 9
+    },
+    {
+     "key": "Dungeon/3rd/BloodWitch2",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 7
+    },
+    {
+     "key": "Dungeon/Ravager",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 108",
+   "a": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 69
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 7
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 30
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 16
+    },
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 7
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 109",
+   "a": [
+    {
+     "key": "Preserve/3rd/SharpShooter",
+     "count": 30
+    },
+    {
+     "key": "Preserve/3rd/HighDruid",
+     "count": 12
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 31
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 12
+    },
+    {
+     "key": "Dungeon/Ravager",
+     "count": 7
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 110",
+   "a": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 6
+    },
+    {
+     "key": "Haven/Renegates/Longbowman",
+     "count": 4
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 3
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Magi",
+     "count": 4
+    },
+    {
+     "key": "Academy/Titan",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 111",
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 27
+    },
+    {
+     "key": "Orcs/Orc2",
+     "count": 6
+    },
+    {
+     "key": "Orcs/Shaman2",
+     "count": 4
+    },
+    {
+     "key": "Orcs/OrcChief2",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 31
+    },
+    {
+     "key": "Dwarf/3rd/Harpooner",
+     "count": 25
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 8
+    },
+    {
+     "key": "Dwarf/3rd/FlameKeeper",
+     "count": 5
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 112",
+   "a": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Zombie",
+     "count": 9
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Demilich",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 28
+    },
+    {
+     "key": "Orcs/Centaur1",
+     "count": 9
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 1
+    },
+    {
+     "key": "Orcs/3rd/CyclopBloodeyed",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 113",
+   "a": [
+    {
+     "key": "Dungeon/Black_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Minotaur_King",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 114",
+   "a": [
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 3
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 95
+    },
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 26
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 115",
+   "a": [
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 4
+    },
+    {
+     "key": "Preserve/Treant",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 40
+    },
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 3
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 116",
+   "a": [
+    {
+     "key": "Necropolis/Manes",
+     "count": 14
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Manes",
+     "count": 14
+    },
+    {
+     "key": "Necropolis/3rd/LichMaster",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 117",
+   "a": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 25
+    },
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 16
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/3rd/LavaDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Renegates/Landlord",
+     "count": 80
+    },
+    {
+     "key": "Haven/Renegates/Vindicator",
+     "count": 14
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 9
+    },
+    {
+     "key": "Haven/Renegates/Zealot",
+     "count": 2
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 118",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 22
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 4
+    },
+    {
+     "key": "Haven/Renegates/Vindicator",
+     "count": 3
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 22
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 4
+    },
+    {
+     "key": "Haven/Renegates/Vindicator",
+     "count": 3
+    },
+    {
+     "key": "Haven/Renegates/BattleGriffin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 1
+    },
+    {
+     "key": "Haven/Renegates/Seraph",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 119",
+   "a": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 13
+    },
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Berserker",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Warlord",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 13
+    },
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/3rd/WhiteBearRider",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Berserker",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Warlord",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 120",
+   "a": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 27
+    },
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 45
+    },
+    {
+     "key": "Preserve/Grand_Elf",
+     "count": 9
+    },
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 5
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 2
+    },
+    {
+     "key": "Preserve/3rd/RainbowDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 66
+    },
+    {
+     "key": "Orcs/Centaur1",
+     "count": 55
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 47
+    },
+    {
+     "key": "Orcs/3rd/OrcchiefChieftain",
+     "count": 3
+    },
+    {
+     "key": "Orcs/3rd/WyvernPaokai",
+     "count": 2
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 121",
+   "a": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 7
+    },
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 18
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 122",
+   "a": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 44
+    },
+    {
+     "key": "Necropolis/3rd/Poltergeist",
+     "count": 16
+    },
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 7
+    },
+    {
+     "key": "Necropolis/Demilich",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/3rd/Stalker",
+     "count": 17
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 9
+    },
+    {
+     "key": "Dungeon/3rd/MinotaurCaptain",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Ravager",
+     "count": 6
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 123",
+   "a": [
+    {
+     "key": "Haven/Swordsman",
+     "count": 11
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/3rd/MarbleGargoyle",
+     "count": 7
+    },
+    {
+     "key": "Academy/3rd/ObsidianGolem",
+     "count": 3
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 2
+    },
+    {
+     "key": "Academy/3rd/DjinnVizier",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 124",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 67
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 22
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 11
+    },
+    {
+     "key": "Haven/Renegates/Champion",
+     "count": 3
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/3rd/SkeletonWarrior",
+     "count": 296
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 125",
+   "a": [
+    {
+     "key": "Preserve/3rd/BladeSinger",
+     "count": 34
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 8
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 4
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/3rd/Banshee",
+     "count": 4
+    },
+    {
+     "key": "Necropolis/3rd/HorrorDragon",
+     "count": 3
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 126",
+   "a": [
+    {
+     "key": "Haven/Footman",
+     "count": 36
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 3
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 2
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Archer",
+     "count": 44
+    },
+    {
+     "key": "Haven/Cleric",
+     "count": 10
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 127",
+   "a": [
+    {
+     "key": "Dungeon/Witch",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Ravager",
+     "count": 6
+    },
+    {
+     "key": "Dungeon/3rd/RedDragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Witch",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Ravager",
+     "count": 6
+    },
+    {
+     "key": "Dungeon/3rd/RedDragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  },
+  {
+   "name": "Rückhalt groß 128",
+   "a": [
+    {
+     "key": "Inferno/Imp",
+     "count": 10
+    },
+    {
+     "key": "Inferno/HornedDemon",
+     "count": 14
+    },
+    {
+     "key": "Inferno/Cerberius",
+     "count": 3
+    },
+    {
+     "key": "Inferno/InfernalSuccubus",
+     "count": 1
+    },
+    {
+     "key": "Inferno/3rd/Hellmare",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Priest",
+     "count": 6
+    }
+   ],
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004
+   ]
+  }
+ ]
+}

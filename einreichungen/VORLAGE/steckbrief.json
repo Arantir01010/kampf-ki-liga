@@ -1,0 +1,10 @@
+{
+ "name": "mein-netz-1",
+ "autor": "dein-github-name",
+ "ausgangspunkt": "Startnetz | einreichungen/<autor>/<netz> | von Grund auf",
+ "kurzbeschreibung": "Ein Satz: was ist anders als beim Ausgangspunkt?",
+ "spielstil": "optional, z. B. aggressiv, Fernkampf, defensiv",
+ "trainingsdauer_stunden": 0,
+ "hardware": "z. B. Ryzen 7 9800X3D, nur CPU",
+ "lizenz_zugestimmt": true
+}

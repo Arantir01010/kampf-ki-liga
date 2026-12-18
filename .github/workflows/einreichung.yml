@@ -1,0 +1,28 @@
+name: Einreichung prüfen
+
+on:
+  pull_request:
+    paths: ["einreichungen/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: Einreichungsordner bestimmen
+        id: ordner
+        env:
+          BASIS: ${{ github.event.pull_request.base.sha }}
+          AUTOR: ${{ github.event.pull_request.user.login }}
+        run: git diff --name-only "$BASIS"...HEAD | python liga/pr_ordner.py "$AUTOR" >> "$GITHUB_OUTPUT"
+      - name: Form, Steckbrief, Rezept, Beinahe-Kopie
+        run: python liga/einreichung_pruefen.py "${{ steps.ordner.outputs.ordner }}"

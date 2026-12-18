@@ -1,0 +1,31 @@
+[project]
+name = "kampf-ki-liga-training"
+version = "0.1.0"
+description = "Training der Kampf-KI: Verstaerkungslernen ueber den kopflosen Regelkern (kern/)"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.9",
+    "numpy>=2.0",
+    "gymnasium>=1.0",
+    "pettingzoo>=1.24",
+    "stable-baselines3>=2.6",
+    "sb3-contrib>=2.6",
+    "tensorboard>=2.17",
+    "tqdm>=4.66",
+    "pytest>=8",
+]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

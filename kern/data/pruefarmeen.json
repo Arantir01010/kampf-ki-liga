@@ -1,0 +1,1497 @@
+{
+ "_quelle": "scripts/build_pruefarmeen.py aus data/creatures.json (Power, CreatureTier, Upgrade) [Daten]; L-090",
+ "_erzeugt": "2026-09-20",
+ "_regel": "count = max(1, round(Budget / Stapel / Power)); training: Grundkreaturen, Budget 12000 (Übermacht 13000/11000); rueckhalt: erste Aufwertungen, Budget 15000; Seeds fest je Paar",
+ "training": [
+  {
+   "name": "Haven Spiegel, 1 Stapel",
+   "a": [
+    {
+     "key": "Haven/Griffin",
+     "count": 23
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Griffin",
+     "count": 23
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Inferno Spiegel, 2 Stapel",
+   "a": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 80
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 80
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Necropolis Spiegel, 3 Stapel",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 74
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 8
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 74
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 8
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Preserve Spiegel, 4 Stapel",
+   "a": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 30
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Unicorn",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 30
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Unicorn",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Dungeon Spiegel, 5 Stapel",
+   "a": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 13
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 7
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Matron",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 13
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 7
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Matron",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Academy Spiegel, 6 Stapel",
+   "a": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 32
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 18
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 8
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 2
+    },
+    {
+     "key": "Academy/Rakshasa",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 32
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 18
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 8
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 2
+    },
+    {
+     "key": "Academy/Rakshasa",
+     "count": 1
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Dwarf Spiegel, 7 Stapel",
+   "a": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 24
+    },
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 15
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 6
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 24
+    },
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 15
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 6
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Orcs Spiegel, 4 Stapel",
+   "a": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 71
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 16
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 71
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 16
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Haven gegen Preserve, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Haven/Peasant",
+     "count": 73
+    },
+    {
+     "key": "Haven/Archer",
+     "count": 21
+    },
+    {
+     "key": "Haven/Griffin",
+     "count": 6
+    },
+    {
+     "key": "Haven/Cavalier",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 16
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Unicorn",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Inferno gegen Dungeon, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 40
+    },
+    {
+     "key": "Inferno/Demon",
+     "count": 30
+    },
+    {
+     "key": "Inferno/Succubus",
+     "count": 6
+    },
+    {
+     "key": "Inferno/PitFiend",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Witch",
+     "count": 9
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 9
+    },
+    {
+     "key": "Dungeon/Hydra",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Necropolis gegen Academy, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 56
+    },
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 29
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 6
+    },
+    {
+     "key": "Necropolis/Wight",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 27
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 12
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 4
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Preserve gegen Dwarf, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 30
+    },
+    {
+     "key": "Preserve/Blade_Juggler",
+     "count": 16
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 5
+    },
+    {
+     "key": "Preserve/Treant",
+     "count": 2
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 26
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 10
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 3
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Dungeon gegen Orcs, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 17
+    },
+    {
+     "key": "Dungeon/Witch",
+     "count": 9
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Matron",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Centaur1",
+     "count": 25
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 16
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Academy gegen Haven, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 48
+    },
+    {
+     "key": "Academy/Stone_Gargoyle",
+     "count": 27
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 6
+    },
+    {
+     "key": "Academy/Rakshasa",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Archer",
+     "count": 21
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 15
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 3
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Dwarf gegen Inferno, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 43
+    },
+    {
+     "key": "Dwarf/Axe_Fighter",
+     "count": 26
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 9
+    },
+    {
+     "key": "Dwarf/Thane",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Demon",
+     "count": 30
+    },
+    {
+     "key": "Inferno/HellHound",
+     "count": 12
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 3
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Orcs gegen Necropolis, 4 Stapel, andere Zusammensetzung",
+   "a": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 71
+    },
+    {
+     "key": "Orcs/Centaur1",
+     "count": 25
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 6
+    },
+    {
+     "key": "Orcs/Wyvern1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Walking_Dead",
+     "count": 29
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 13
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 3
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Haven 13000 gegen Academy 11000, 5 Stapel",
+   "a": [
+    {
+     "key": "Haven/Peasant",
+     "count": 63
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 13
+    },
+    {
+     "key": "Haven/Griffin",
+     "count": 5
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 2
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 35
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 9
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 4
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 3
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Inferno 11000 gegen Dwarf 13000, 5 Stapel",
+   "a": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 29
+    },
+    {
+     "key": "Inferno/HellHound",
+     "count": 8
+    },
+    {
+     "key": "Inferno/Succubus",
+     "count": 4
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 2
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 37
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 9
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 8
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 3
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Necropolis 13000 gegen Orcs 11000, 5 Stapel",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 48
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 52
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 12
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Preserve 11000 gegen Haven 13000, 5 Stapel",
+   "a": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 22
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 7
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Unicorn",
+     "count": 2
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Peasant",
+     "count": 63
+    },
+    {
+     "key": "Haven/Footman",
+     "count": 13
+    },
+    {
+     "key": "Haven/Griffin",
+     "count": 5
+    },
+    {
+     "key": "Haven/Priest",
+     "count": 2
+    },
+    {
+     "key": "Haven/Angel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Dungeon 13000 gegen Inferno 11000, 5 Stapel",
+   "a": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 14
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 8
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Hydra",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Familiar",
+     "count": 29
+    },
+    {
+     "key": "Inferno/HellHound",
+     "count": 8
+    },
+    {
+     "key": "Inferno/Succubus",
+     "count": 4
+    },
+    {
+     "key": "Inferno/Nightmare",
+     "count": 2
+    },
+    {
+     "key": "Inferno/Devil",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Academy 11000 gegen Necropolis 13000, 5 Stapel",
+   "a": [
+    {
+     "key": "Academy/Gremlin",
+     "count": 35
+    },
+    {
+     "key": "Academy/Iron_Golem",
+     "count": 9
+    },
+    {
+     "key": "Academy/Magi",
+     "count": 4
+    },
+    {
+     "key": "Academy/Genie",
+     "count": 3
+    },
+    {
+     "key": "Academy/Giant",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton",
+     "count": 48
+    },
+    {
+     "key": "Necropolis/Manes",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Vampire",
+     "count": 5
+    },
+    {
+     "key": "Necropolis/Lich",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Bone_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Dwarf 13000 gegen Preserve 11000, 5 Stapel",
+   "a": [
+    {
+     "key": "Dwarf/Defender",
+     "count": 37
+    },
+    {
+     "key": "Dwarf/Bear_Raider",
+     "count": 9
+    },
+    {
+     "key": "Dwarf/Brawler",
+     "count": 8
+    },
+    {
+     "key": "Dwarf/Rune_Mage",
+     "count": 3
+    },
+    {
+     "key": "Dwarf/Fire_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Pixie",
+     "count": 22
+    },
+    {
+     "key": "Preserve/Wood_Elf",
+     "count": 7
+    },
+    {
+     "key": "Preserve/Druid",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Unicorn",
+     "count": 2
+    },
+    {
+     "key": "Preserve/Green_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Orcs 11000 gegen Dungeon 13000, 5 Stapel",
+   "a": [
+    {
+     "key": "Orcs/Goblin1",
+     "count": 52
+    },
+    {
+     "key": "Orcs/Orc1",
+     "count": 12
+    },
+    {
+     "key": "Orcs/Shaman1",
+     "count": 4
+    },
+    {
+     "key": "Orcs/OrcChief1",
+     "count": 3
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Scout",
+     "count": 14
+    },
+    {
+     "key": "Dungeon/Minotaur",
+     "count": 8
+    },
+    {
+     "key": "Dungeon/Rider",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Hydra",
+     "count": 3
+    },
+    {
+     "key": "Dungeon/Deep_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ ],
+ "rueckhalt": [
+  {
+   "name": "Rückhalt: Haven+ gegen Inferno+, 2 Stapel",
+   "a": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 104
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Inferno/Imp",
+     "count": 60
+    },
+    {
+     "key": "Inferno/ArchDevil_",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "name": "Rückhalt: Inferno+ gegen Necropolis+, 3 Stapel",
+   "a": [
+    {
+     "key": "Inferno/Imp",
+     "count": 40
+    },
+    {
+     "key": "Inferno/InfernalSuccubus",
+     "count": 7
+    },
+    {
+     "key": "Inferno/ArchDevil_",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 60
+    },
+    {
+     "key": "Necropolis/Vampire_Lord",
+     "count": 7
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "name": "Rückhalt: Necropolis+ gegen Preserve+, 4 Stapel",
+   "a": [
+    {
+     "key": "Necropolis/Skeleton_Archer",
+     "count": 45
+    },
+    {
+     "key": "Necropolis/Ghosts",
+     "count": 11
+    },
+    {
+     "key": "Necropolis/Demilich",
+     "count": 2
+    },
+    {
+     "key": "Necropolis/Shadow_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Preserve/Sprite",
+     "count": 22
+    },
+    {
+     "key": "Preserve/Grand_Elf",
+     "count": 9
+    },
+    {
+     "key": "Preserve/War_Unicorn",
+     "count": 3
+    },
+    {
+     "key": "Preserve/Gold_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "name": "Rückhalt: Preserve+ gegen Dungeon+, 5 Stapel",
+   "a": [
+    {
+     "key": "Preserve/Sprite",
+     "count": 18
+    },
+    {
+     "key": "Preserve/War_Dancer",
+     "count": 10
+    },
+    {
+     "key": "Preserve/Druid_Elder",
+     "count": 4
+    },
+    {
+     "key": "Preserve/Treant_Guardian",
+     "count": 2
+    },
+    {
+     "key": "Preserve/Gold_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dungeon/Assassin",
+     "count": 10
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 6
+    },
+    {
+     "key": "Dungeon/Ravager",
+     "count": 4
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Black_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "name": "Rückhalt: Dungeon+ gegen Academy+, 6 Stapel",
+   "a": [
+    {
+     "key": "Dungeon/Assassin",
+     "count": 8
+    },
+    {
+     "key": "Dungeon/Blood_Witch",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Minotaur_King",
+     "count": 5
+    },
+    {
+     "key": "Dungeon/Chaos_Hydra",
+     "count": 2
+    },
+    {
+     "key": "Dungeon/Matriarch",
+     "count": 1
+    },
+    {
+     "key": "Dungeon/Black_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 24
+    },
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 15
+    },
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 7
+    },
+    {
+     "key": "Academy/Master_Genie",
+     "count": 2
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Titan",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "name": "Rückhalt: Academy+ gegen Dwarf+, 7 Stapel",
+   "a": [
+    {
+     "key": "Academy/Master_Gremlin",
+     "count": 20
+    },
+    {
+     "key": "Academy/Obsidian_Gargoyle",
+     "count": 12
+    },
+    {
+     "key": "Academy/Steel_Golem",
+     "count": 6
+    },
+    {
+     "key": "Academy/Arch_Magi",
+     "count": 3
+    },
+    {
+     "key": "Academy/Master_Genie",
+     "count": 2
+    },
+    {
+     "key": "Academy/Rakshasa_Rukh",
+     "count": 1
+    },
+    {
+     "key": "Academy/Titan",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 19
+    },
+    {
+     "key": "Dwarf/Axe_Thrower",
+     "count": 13
+    },
+    {
+     "key": "Dwarf/Blackbear_Raider",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Berserker",
+     "count": 5
+    },
+    {
+     "key": "Dwarf/Flame_Mage",
+     "count": 2
+    },
+    {
+     "key": "Dwarf/Warlord",
+     "count": 1
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "name": "Rückhalt: Dwarf+ gegen Orcs+, 3 Stapel",
+   "a": [
+    {
+     "key": "Dwarf/Stout_Defender",
+     "count": 43
+    },
+    {
+     "key": "Dwarf/Berserker",
+     "count": 12
+    },
+    {
+     "key": "Dwarf/Magma_Dragon",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 72
+    },
+    {
+     "key": "Orcs/Shaman2",
+     "count": 7
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "name": "Rückhalt: Orcs+ gegen Haven+, 5 Stapel",
+   "a": [
+    {
+     "key": "Orcs/Goblin2",
+     "count": 43
+    },
+    {
+     "key": "Orcs/Centaur2",
+     "count": 17
+    },
+    {
+     "key": "Orcs/Shaman2",
+     "count": 4
+    },
+    {
+     "key": "Orcs/Wyvern2",
+     "count": 1
+    },
+    {
+     "key": "Orcs/Cyclop1",
+     "count": 1
+    }
+   ],
+   "b": [
+    {
+     "key": "Haven/Militiaman",
+     "count": 42
+    },
+    {
+     "key": "Haven/Marksman",
+     "count": 15
+    },
+    {
+     "key": "Haven/Royal_Griffin",
+     "count": 4
+    },
+    {
+     "key": "Haven/Paladin",
+     "count": 1
+    },
+    {
+     "key": "Haven/Archangel",
+     "count": 1
+    }
+   ],
+   "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+name: Liga-Messung im Pull Request
+
+# Startet, wenn ein Betreuer das Label "liga-test" setzt. Der Code kommt immer aus main; aus dem Pull Request wird nur
+# der Einreichungsordner (drei Datendateien) geholt. Darum darf hier pull_request_target mit dem Geheimnis laufen.
+on:
+  pull_request_target:
+    types: [labeled]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: liga
+  cancel-in-progress: false
+
+jobs:
+  liga:
+    if: github.event.label.name == 'liga-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy gymnasium
+      - name: Einreichungsordner bestimmen
+        id: ordner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NR: ${{ github.event.pull_request.number }}
+          AUTOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          gh api "repos/${{ github.repository }}/pulls/$NR/files?per_page=100" --jq '.[].filename' \
+            | python liga/pr_ordner.py "$AUTOR" >> "$GITHUB_OUTPUT"
+      - name: Nur die Datendateien aus dem Pull Request holen
+        env:
+          NR: ${{ github.event.pull_request.number }}
+          ORDNER: ${{ steps.ordner.outputs.ordner }}
+        run: |
+          git fetch --depth=1 origin "pull/$NR/head:einreichung"
+          git checkout einreichung -- "$ORDNER/kampfnetz.json" "$ORDNER/steckbrief.json" "$ORDNER/rezept.md"
+      - name: Godot 4.7.2
+        run: |
+          curl -sSL -o godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q godot.zip -d "$RUNNER_TEMP/godot"
+          echo "KAMPFKERN_GODOT=$RUNNER_TEMP/godot/Godot_v4.7.2-stable_linux.x86_64" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/godot/Godot_v4.7.2-stable_linux.x86_64" --headless --path kern --import > /dev/null 2>&1
+      - name: Liga
+        env:
+          LIGA_GEHEIM: ${{ secrets.LIGA_GEHEIM }}
+        run: python liga/liga.py "${{ steps.ordner.outputs.ordner }}" --markdown ergebnis.md || true
+      - name: Ergebnis in den Pull Request schreiben
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NR: ${{ github.event.pull_request.number }}
+        run: |
+          [ -f ergebnis.md ] || echo "Die Liga ist abgebrochen, bitte das Protokoll des Laufs ansehen." > ergebnis.md
+          gh api "repos/${{ github.repository }}/issues/$NR/comments" -F body=@ergebnis.md > /dev/null

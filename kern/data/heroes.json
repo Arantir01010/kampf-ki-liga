@@ -1,0 +1,1833 @@
+{
+ "heroes": [
+  {
+   "name": "Alaric",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Windrider",
+   "spec_de": "Windrider",
+   "spec_id": "Windrider",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 3
+   },
+   "perks": [
+    "HERO_SKILL_FRENZY"
+   ]
+  },
+  {
+   "name": "Andreas",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "SiegeEngineer",
+   "spec_de": "SiegeEngineer",
+   "spec_id": "SiegeEngineer",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_WAR_MACHINES": 1
+   },
+   "perks": [
+    "HERO_SKILL_BALLISTA"
+   ]
+  },
+  {
+   "name": "Benedikt",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Pathfinder",
+   "spec_de": "Pathfinder",
+   "spec_id": "Pathfinder",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LOGISTICS": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Bertrand",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "InfantryCommander",
+   "spec_de": "InfantryCommander",
+   "spec_id": "InfantryCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_EVASION"
+   ]
+  },
+  {
+   "name": "Dougal",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "ArcherCommander",
+   "spec_de": "ArcherCommander",
+   "spec_id": "ArcherCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_ARCHERY"
+   ]
+  },
+  {
+   "name": "Duncan",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Pathfinder",
+   "spec_de": "Pathfinder",
+   "spec_id": "Pathfinder",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Ellaine",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "BelovedofthePeople",
+   "spec_de": "BelovedofthePeople",
+   "spec_id": "BelovedofthePeople",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_RECRUITMENT"
+   ]
+  },
+  {
+   "name": "Freyda",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Windrider",
+   "spec_de": "Windrider",
+   "spec_id": "Windrider",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Freyda",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "VesselOfElrath",
+   "spec_de": "VesselOfElrath",
+   "spec_id": "VesselOfElrath",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LIGHT_MAGIC": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Gabrielle",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "GriffinTrainer",
+   "spec_de": "GriffinTrainer",
+   "spec_id": "GriffinTrainer",
+   "skills": {
+    "HERO_SKILL_TRAINING": 2,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Giar",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "CavalryCommander",
+   "spec_de": "CavalryCommander",
+   "spec_id": "CavalryCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_HOLY_CHARGE"
+   ]
+  },
+  {
+   "name": "Glen",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "SiegeEngineer",
+   "spec_de": "SiegeEngineer",
+   "spec_id": "SiegeEngineer",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_WAR_MACHINES": 1
+   },
+   "perks": [
+    "HERO_SKILL_BALLISTA"
+   ]
+  },
+  {
+   "name": "Godric",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "ParagonKnight",
+   "spec_de": "ParagonKnight",
+   "spec_id": "ParagonKnight",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LEADERSHIP": 1,
+    "HERO_SKILL_LIGHT_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_PRAYER"
+   ]
+  },
+  {
+   "name": "Irina",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "GriffinTrainer",
+   "spec_de": "GriffinTrainer",
+   "spec_id": "GriffinTrainer",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_RESISTANCE"
+   ]
+  },
+  {
+   "name": "Isabel",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Suzerain",
+   "spec_de": "Suzerain",
+   "spec_id": "Suzerain",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LEADERSHIP": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Isabel",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Dragonblessed",
+   "spec_de": "Dragonblessed",
+   "spec_id": "Dragonblessed",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Klaus",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "CavalryCommander",
+   "spec_de": "CavalryCommander",
+   "spec_id": "CavalryCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_HOLY_CHARGE"
+   ]
+  },
+  {
+   "name": "Laszlo",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "InfantryCommander",
+   "spec_de": "InfantryCommander",
+   "spec_id": "InfantryCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Laszlo",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "InfantryCommander",
+   "spec_de": "InfantryCommander",
+   "spec_id": "InfantryCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TOUGHNESS"
+   ]
+  },
+  {
+   "name": "Lorenzo",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "ArcherCommander",
+   "spec_de": "ArcherCommander",
+   "spec_id": "ArcherCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_ARCHERY"
+   ]
+  },
+  {
+   "name": "Maeve",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "Windrider",
+   "spec_de": "Windrider",
+   "spec_id": "Windrider",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LEADERSHIP": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Nicolai",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Suzerain",
+   "spec_de": "Suzerain",
+   "spec_id": "Suzerain",
+   "skills": {
+    "HERO_SKILL_TRAINING": 3,
+    "HERO_SKILL_LEADERSHIP": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Orlando",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "GriffinTrainer",
+   "spec_de": "GriffinTrainer",
+   "spec_id": "GriffinTrainer",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Ornella",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "Pathfinder",
+   "spec_de": "Pathfinder",
+   "spec_id": "Pathfinder",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_RECRUITMENT"
+   ]
+  },
+  {
+   "name": "Rutger",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "Pathfinder",
+   "spec_de": "Pathfinder",
+   "spec_id": "Pathfinder",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_LOGISTICS": 1
+   },
+   "perks": [
+    "HERO_SKILL_PATHFINDING"
+   ]
+  },
+  {
+   "name": "Valeria",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": true,
+   "spec_en": "CavalryCommander",
+   "spec_de": "CavalryCommander",
+   "spec_id": "CavalryCommander",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_HOLY_CHARGE"
+   ]
+  },
+  {
+   "name": "Vittorio",
+   "class": "Knight",
+   "faction": "Haven",
+   "campaign": false,
+   "spec_en": "SiegeEngineer",
+   "spec_de": "SiegeEngineer",
+   "spec_id": "SiegeEngineer",
+   "skills": {
+    "HERO_SKILL_TRAINING": 1,
+    "HERO_SKILL_WAR_MACHINES": 1
+   },
+   "perks": [
+    "HERO_SKILL_BALLISTA"
+   ]
+  },
+  {
+   "name": "Alaron",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": true,
+   "spec_en": "ElvenFury",
+   "spec_de": "ElvenFury",
+   "spec_id": "ElvenFury",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_RECRUITMENT"
+   ]
+  },
+  {
+   "name": "Anwen",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "SwordofSylanna",
+   "spec_de": "SwordofSylanna",
+   "spec_id": "SwordofSylanna",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_PROTECTION"
+   ]
+  },
+  {
+   "name": "Dirael",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "SwarmQueen",
+   "spec_de": "SwarmQueen",
+   "spec_id": "SwarmQueen",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_SUMMONING_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_CREATURES"
+   ]
+  },
+  {
+   "name": "Findan",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": true,
+   "spec_en": "StormofArrows",
+   "spec_de": "StormofArrows",
+   "spec_id": "StormofArrows",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Gilraen",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "BladeMaster",
+   "spec_de": "BladeMaster",
+   "spec_id": "BladeMaster",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_PROTECTION"
+   ]
+  },
+  {
+   "name": "Ossir",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "MasteroftheHunt",
+   "spec_de": "MasteroftheHunt",
+   "spec_id": "MasteroftheHunt",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_RESISTANCE"
+   ]
+  },
+  {
+   "name": "Talanar",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "ElvenFury",
+   "spec_de": "ElvenFury",
+   "spec_id": "ElvenFury",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_RECRUITMENT"
+   ]
+  },
+  {
+   "name": "Tieru",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": true,
+   "spec_en": "SwiftStriker",
+   "spec_de": "SwiftStriker",
+   "spec_id": "SwiftStriker",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Vinrael",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "BattleHardened",
+   "spec_de": "BattleHardened",
+   "spec_id": "BattleHardened",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_LEARNING": 1
+   },
+   "perks": [
+    "HERO_SKILL_INTELLIGENCE"
+   ]
+  },
+  {
+   "name": "Wyngaal",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "SwiftStriker",
+   "spec_de": "SwiftStriker",
+   "spec_id": "SwiftStriker",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Ylthin",
+   "class": "Ranger",
+   "faction": "Preserve",
+   "campaign": false,
+   "spec_en": "UnicornMaiden",
+   "spec_de": "UnicornMaiden",
+   "spec_id": "UnicornMaiden",
+   "skills": {
+    "HERO_SKILL_AVENGER": 1,
+    "HERO_SKILL_LIGHT_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_BLESSING"
+   ]
+  },
+  {
+   "name": "Cyrus",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": true,
+   "spec_en": "SpellTwister",
+   "spec_de": "SpellTwister",
+   "spec_id": "SpellTwister",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_MAGIC_MIRROR"
+   ]
+  },
+  {
+   "name": "Faiz",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "Disrupter",
+   "spec_de": "Disrupter",
+   "spec_id": "Disrupter",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_SICKNESS"
+   ]
+  },
+  {
+   "name": "Galib",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "SpellTwister",
+   "spec_de": "SpellTwister",
+   "spec_id": "SpellTwister",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_MAGIC_MIRROR"
+   ]
+  },
+  {
+   "name": "Havez",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "GremlinMaster",
+   "spec_de": "GremlinMaster",
+   "spec_id": "GremlinMaster",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_WAR_MACHINES": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Jhora",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "Windspeaker",
+   "spec_de": "Windspeaker",
+   "spec_id": "Windspeaker",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_SORCERY": 1
+   },
+   "perks": [
+    "HERO_SKILL_ARCANE_TRAINING"
+   ]
+  },
+  {
+   "name": "Maahir",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": true,
+   "spec_en": "Mystic",
+   "spec_de": "Mystic",
+   "spec_id": "Mystic",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_SORCERY": 1
+   },
+   "perks": [
+    "HERO_SKILL_MYSTICISM"
+   ]
+  },
+  {
+   "name": "Narxes",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "Mentor",
+   "spec_de": "Mentor",
+   "spec_id": "Mentor",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_LEARNING": 1
+   },
+   "perks": [
+    "HERO_SKILL_INTELLIGENCE"
+   ]
+  },
+  {
+   "name": "Nathir",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "FlameWielder",
+   "spec_de": "FlameWielder",
+   "spec_id": "FlameWielder",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_DESTRUCTIVE_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_FIRE"
+   ]
+  },
+  {
+   "name": "Nur",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "Mystic",
+   "spec_de": "Mystic",
+   "spec_id": "Mystic",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_SORCERY": 1
+   },
+   "perks": [
+    "HERO_SKILL_MYSTICISM"
+   ]
+  },
+  {
+   "name": "Razzak",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": false,
+   "spec_en": "GolemCrafter",
+   "spec_de": "GolemCrafter",
+   "spec_id": "GolemCrafter",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TOUGHNESS"
+   ]
+  },
+  {
+   "name": "Zehir",
+   "class": "Wizard",
+   "faction": "Academy",
+   "campaign": true,
+   "spec_en": "MasterofElements",
+   "spec_de": "MasterofElements",
+   "spec_id": "MasterofElements",
+   "skills": {
+    "HERO_SKILL_ARTIFICIER": 1,
+    "HERO_SKILL_SUMMONING_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_CREATURES"
+   ]
+  },
+  {
+   "name": "Agbeth",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "DarkMystic",
+   "spec_de": "DarkMystic",
+   "spec_id": "DarkMystic",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_DARK_RITUAL"
+   ]
+  },
+  {
+   "name": "Eruina",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "CovenMistress",
+   "spec_de": "CovenMistress",
+   "spec_id": "CovenMistress",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DESTRUCTIVE_MAGIC": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Kythra",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "SlaveDriver",
+   "spec_de": "SlaveDriver",
+   "spec_id": "SlaveDriver",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_ESTATES"
+   ]
+  },
+  {
+   "name": "Lethos",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "PoisonMaster",
+   "spec_de": "PoisonMaster",
+   "spec_id": "PoisonMaster",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Raelag",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "MasterofInitiative",
+   "spec_de": "MasterofInitiative",
+   "spec_id": "MasterofInitiative",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Raelag",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "Intimidate",
+   "spec_de": "Intimidate",
+   "spec_id": "Intimidate",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TOUGHNESS"
+   ]
+  },
+  {
+   "name": "Ranleth",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "LizardBreeder",
+   "spec_de": "LizardBreeder",
+   "spec_id": "LizardBreeder",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_FRENZY"
+   ]
+  },
+  {
+   "name": "Segref",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "DarkMystic",
+   "spec_de": "DarkMystic",
+   "spec_id": "DarkMystic",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_DARK_RITUAL"
+   ]
+  },
+  {
+   "name": "Shadya",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "ShadowDancer",
+   "spec_de": "ShadowDancer",
+   "spec_id": "ShadowDancer",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_EVASION"
+   ]
+  },
+  {
+   "name": "Sinitar",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "Catalyst",
+   "spec_de": "Catalyst",
+   "spec_id": "Catalyst",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DESTRUCTIVE_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_EMPOWERED_SPELLS"
+   ]
+  },
+  {
+   "name": "Sorgal",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "LizardBreeder",
+   "spec_de": "LizardBreeder",
+   "spec_id": "LizardBreeder",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_FRENZY"
+   ]
+  },
+  {
+   "name": "Thralsai",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "DarkMystic",
+   "spec_de": "DarkMystic",
+   "spec_id": "DarkMystic",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_DARK_RITUAL"
+   ]
+  },
+  {
+   "name": "Vayshan",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "BlackHand",
+   "spec_de": "BlackHand",
+   "spec_id": "BlackHand",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_LUCKY_STRIKE"
+   ]
+  },
+  {
+   "name": "Ylaya",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": true,
+   "spec_en": "DarkMystic",
+   "spec_de": "DarkMystic",
+   "spec_id": "DarkMystic",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_DARK_RITUAL"
+   ]
+  },
+  {
+   "name": "Yrbeth",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "DarkMystic",
+   "spec_de": "DarkMystic",
+   "spec_id": "DarkMystic",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_DARK_RITUAL"
+   ]
+  },
+  {
+   "name": "Yrwanna",
+   "class": "Warlock",
+   "faction": "Dungeon",
+   "campaign": false,
+   "spec_en": "BloodMistress",
+   "spec_de": "BloodMistress",
+   "spec_id": "BloodMistress",
+   "skills": {
+    "HERO_SKILL_INVOCATION": 1,
+    "HERO_SKILL_LEARNING": 1
+   },
+   "perks": [
+    "HERO_SKILL_INTELLIGENCE"
+   ]
+  },
+  {
+   "name": "Arantir",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": true,
+   "spec_en": "AvatarOfDeath",
+   "spec_de": "AvatarOfDeath",
+   "spec_id": "AvatarOfDeath",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_SUMMONING_MAGIC": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Deirdre",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "Banshee",
+   "spec_de": "Banshee",
+   "spec_id": "Banshee",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_DEATH_SCREAM"
+   ]
+  },
+  {
+   "name": "Giovanni",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": true,
+   "spec_en": "Soulhunter",
+   "spec_de": "Soulhunter",
+   "spec_id": "Soulhunter",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_SUMMONING_MAGIC": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Kaspar",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "Embalmer",
+   "spec_de": "Embalmer",
+   "spec_id": "Embalmer",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_WAR_MACHINES": 1
+   },
+   "perks": [
+    "HERO_SKILL_FIRST_AID"
+   ]
+  },
+  {
+   "name": "Lucretia",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "VampirePrincess",
+   "spec_de": "VampirePrincess",
+   "spec_id": "VampirePrincess",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_SORCERY": 1
+   },
+   "perks": [
+    "HERO_SKILL_MYSTICISM"
+   ]
+  },
+  {
+   "name": "Markal",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": true,
+   "spec_en": "DeathLord",
+   "spec_de": "DeathLord",
+   "spec_id": "DeathLord",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_DIPLOMACY"
+   ]
+  },
+  {
+   "name": "Naadir",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "Soulhunter",
+   "spec_de": "Soulhunter",
+   "spec_id": "Soulhunter",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_SUMMONING_MAGIC": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Nicolai",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": true,
+   "spec_en": "Reanimator",
+   "spec_de": "Reanimator",
+   "spec_id": "Reanimator",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_SUMMONING_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_ANIMATION"
+   ]
+  },
+  {
+   "name": "Ornella",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": true,
+   "spec_en": "VampirePrincess",
+   "spec_de": "VampirePrincess",
+   "spec_id": "VampirePrincess",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_PARIAH"
+   ]
+  },
+  {
+   "name": "Orson",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "ZombieLord",
+   "spec_de": "ZombieLord",
+   "spec_id": "ZombieLord",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TOUGHNESS"
+   ]
+  },
+  {
+   "name": "Raven",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "Souldrinker",
+   "spec_de": "Souldrinker",
+   "spec_id": "Souldrinker",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_DESTRUCTIVE_MAGIC": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Vladimir",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "Reanimator",
+   "spec_de": "Reanimator",
+   "spec_id": "Reanimator",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_SUMMONING_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_ANIMATION"
+   ]
+  },
+  {
+   "name": "Zoltan",
+   "class": "Necromancer",
+   "faction": "Necromancy",
+   "campaign": false,
+   "spec_en": "Spellwringer",
+   "spec_de": "Spellwringer",
+   "spec_id": "Spellwringer",
+   "skills": {
+    "HERO_SKILL_NECROMANCY": 1,
+    "HERO_SKILL_LEARNING": 1
+   },
+   "perks": [
+    "HERO_SKILL_EAGLE_EYE"
+   ]
+  },
+  {
+   "name": "Agrael",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": true,
+   "spec_en": "AuraofSwiftness",
+   "spec_de": "AuraofSwiftness",
+   "spec_id": "AuraofSwiftness",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_FRENZY"
+   ]
+  },
+  {
+   "name": "Alastor",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "Mindreaver",
+   "spec_de": "Mindreaver",
+   "spec_id": "Mindreaver",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_SORCERY": 1
+   },
+   "perks": [
+    "HERO_SKILL_MYSTICISM"
+   ]
+  },
+  {
+   "name": "Biara",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": true,
+   "spec_en": "GateKeeper",
+   "spec_de": "GateKeeper",
+   "spec_id": "GateKeeper",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_RESISTANCE"
+   ]
+  },
+  {
+   "name": "Deleb",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "IronMaiden",
+   "spec_de": "IronMaiden",
+   "spec_id": "IronMaiden",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_WAR_MACHINES": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Gamor",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": true,
+   "spec_en": "Rusher",
+   "spec_de": "Rusher",
+   "spec_id": "Rusher",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_LOGISTICS": 1
+   },
+   "perks": [
+    "HERO_SKILL_PATHFINDING"
+   ]
+  },
+  {
+   "name": "Grawl",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "HoundMaster",
+   "spec_de": "HoundMaster",
+   "spec_id": "HoundMaster",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_DESTRUCTIVE_MAGIC": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Grok",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "Rusher",
+   "spec_de": "Rusher",
+   "spec_id": "Rusher",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_LOGISTICS": 1
+   },
+   "perks": [
+    "HERO_SKILL_PATHFINDING"
+   ]
+  },
+  {
+   "name": "Guarg",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": true,
+   "spec_en": "Mindreaver",
+   "spec_de": "Mindreaver",
+   "spec_id": "Mindreaver",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_DARK_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_MIND"
+   ]
+  },
+  {
+   "name": "Jezebeth",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "Temptress",
+   "spec_de": "Temptress",
+   "spec_id": "Temptress",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_SORCERY": 1
+   },
+   "perks": [
+    "HERO_SKILL_WISDOM"
+   ]
+  },
+  {
+   "name": "Marbas",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "Spellbreaker",
+   "spec_de": "Spellbreaker",
+   "spec_id": "Spellbreaker",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_PROTECTION"
+   ]
+  },
+  {
+   "name": "Nebiros",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "ChosenofChaos",
+   "spec_de": "ChosenofChaos",
+   "spec_id": "ChosenofChaos",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Nymus",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": false,
+   "spec_en": "GateKeeper",
+   "spec_de": "GateKeeper",
+   "spec_id": "GateKeeper",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_RESISTANCE"
+   ]
+  },
+  {
+   "name": "Orlando",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": true,
+   "spec_en": "AuraofSwiftness",
+   "spec_de": "AuraofSwiftness",
+   "spec_id": "AuraofSwiftness",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_WAR_MACHINES": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Sovereign",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": true,
+   "spec_en": "AuraofSwiftness",
+   "spec_de": "AuraofSwiftness",
+   "spec_id": "AuraofSwiftness",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_FRENZY"
+   ]
+  },
+  {
+   "name": "Veyer",
+   "class": "DemonLord",
+   "faction": "Inferno",
+   "campaign": true,
+   "spec_en": "Spellbreaker",
+   "spec_de": "Spellbreaker",
+   "spec_id": "Spellbreaker",
+   "skills": {
+    "HERO_SKILL_GATING": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_PROTECTION"
+   ]
+  },
+  {
+   "name": "Brand",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "RuneArtist",
+   "spec_de": "RuneArtist",
+   "spec_id": "RuneArtist",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 2
+   },
+   "perks": [
+    "HERO_SKILL_FINE_RUNE"
+   ]
+  },
+  {
+   "name": "Ebba",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "Rider",
+   "spec_de": "Rider",
+   "spec_id": "Rider",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TACTICS"
+   ]
+  },
+  {
+   "name": "Erling",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "KeeperoftheFlame",
+   "spec_de": "KeeperoftheFlame",
+   "spec_id": "KeeperoftheFlame",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_SORCERY": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Hangvul",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": true,
+   "spec_en": "KeeperoftheFlame",
+   "spec_de": "KeeperoftheFlame",
+   "spec_id": "KeeperoftheFlame",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_LEARNING": 1
+   },
+   "perks": [
+    "HERO_SKILL_INTELLIGENCE"
+   ]
+  },
+  {
+   "name": "Helmar",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "SacredHammer",
+   "spec_de": "SacredHammer",
+   "spec_id": "SacredHammer",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_LIGHT_MAGIC": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Inga",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "MasteroftheRunes",
+   "spec_de": "MasteroftheRunes",
+   "spec_id": "MasteroftheRunes",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_LEARNING": 1
+   },
+   "perks": [
+    "HERO_SKILL_SCHOLAR"
+   ]
+  },
+  {
+   "name": "Ingvar",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "Protector",
+   "spec_de": "Protector",
+   "spec_id": "Protector",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TOUGHNESS"
+   ]
+  },
+  {
+   "name": "Karli",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "SharpBlade",
+   "spec_de": "SharpBlade",
+   "spec_id": "SharpBlade",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_LUCK": 1
+   },
+   "perks": [
+    "HERO_SKILL_LUCKY_STRIKE"
+   ]
+  },
+  {
+   "name": "King Tolghar",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": true,
+   "spec_en": "KingoftheStoneHalls",
+   "spec_de": "KingoftheStoneHalls",
+   "spec_id": "KingoftheStoneHalls",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 2
+   },
+   "perks": [
+    "HERO_SKILL_STRONG_RUNE"
+   ]
+  },
+  {
+   "name": "Rolf",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": true,
+   "spec_en": "GoldenTongue",
+   "spec_de": "GoldenTongue",
+   "spec_id": "GoldenTongue",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_DIPLOMACY"
+   ]
+  },
+  {
+   "name": "Svea",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": false,
+   "spec_en": "Stormcaller",
+   "spec_de": "Stormcaller",
+   "spec_id": "Stormcaller",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_DESTRUCTIVE_MAGIC": 1
+   },
+   "perks": [
+    "HERO_SKILL_MASTER_OF_LIGHTNINGS"
+   ]
+  },
+  {
+   "name": "Wulfstan",
+   "class": "Runemage",
+   "faction": "Dwarves",
+   "campaign": true,
+   "spec_en": "BorderGuard",
+   "spec_de": "BorderGuard",
+   "spec_id": "BorderGuard",
+   "skills": {
+    "HERO_SKILL_RUNELORE": 1,
+    "HERO_SKILL_LOGISTICS": 1
+   },
+   "perks": [
+    "HERO_SKILL_PATHFINDING"
+   ]
+  },
+  {
+   "name": "Garuna",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "BloodDrinker",
+   "spec_de": "BloodDrinker",
+   "spec_id": "BloodDrinker",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_ARCHERY"
+   ]
+  },
+  {
+   "name": "Gombath",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "BladeoftheKhan",
+   "spec_de": "BladeoftheKhan",
+   "spec_id": "BladeoftheKhan",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 2
+   },
+   "perks": [
+    "HERO_SKILL_POWERFULL_BLOW"
+   ],
+   "name_en": "BladeoftheKhan"
+  },
+  {
+   "name": "Gotai",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": true,
+   "spec_en": "Warchief",
+   "spec_de": "Warchief",
+   "spec_id": "Warchief",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 2,
+    "HERO_SKILL_VOICE": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Haggash",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "CentaurCommander",
+   "spec_de": "CentaurCommander",
+   "spec_id": "CentaurCommander",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_MEMORY_OF_OUR_BLOOD"
+   ]
+  },
+  {
+   "name": "Kilghan",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "GoblinKing",
+   "spec_de": "GoblinKing",
+   "spec_id": "GoblinKing",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_LEADERSHIP": 1
+   },
+   "perks": [
+    "HERO_SKILL_RECRUITMENT"
+   ]
+  },
+  {
+   "name": "Grumsh",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "Pounder",
+   "spec_de": "Pounder",
+   "spec_id": "Pounder",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_FRENZY"
+   ],
+   "name_en": "Pounder"
+  },
+  {
+   "name": "Kujin",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": true,
+   "spec_en": "DemonHunter",
+   "spec_de": "DemonHunter",
+   "spec_id": "DemonHunter",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_BARBARIAN_LEARNING": 1
+   },
+   "perks": [
+    "HERO_SKILL_MEMORY_OF_OUR_BLOOD"
+   ]
+  },
+  {
+   "name": "Kunyak",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": true,
+   "spec_en": "BladeoftheKhan",
+   "spec_de": "BladeoftheKhan",
+   "spec_id": "BladeoftheKhan",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 2
+   },
+   "perks": []
+  },
+  {
+   "name": "Quroq",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": true,
+   "spec_en": "BloodDrinker",
+   "spec_de": "BloodDrinker",
+   "spec_id": "BloodDrinker",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_LEADERSHIP": 1,
+    "HERO_SKILL_OFFENCE": 1
+   },
+   "perks": []
+  },
+  {
+   "name": "Shah'Kuruhat",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "WyvernTamer",
+   "spec_de": "WyvernTamer",
+   "spec_id": "WyvernTamer",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_DEFENCE": 1
+   },
+   "perks": [
+    "HERO_SKILL_TOUGHNESS"
+   ],
+   "name_en": "WyvernTamer"
+  },
+  {
+   "name": "Telsek",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "FistoftheKhan",
+   "spec_de": "FistoftheKhan",
+   "spec_id": "FistoftheKhan",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_WAR_MACHINES": 1
+   },
+   "perks": [
+    "HERO_SKILL_MIGHT_OVER_MAGIC"
+   ]
+  },
+  {
+   "name": "Urghat",
+   "class": "Barbarian",
+   "faction": "Stronghold",
+   "campaign": false,
+   "spec_en": "Tracker",
+   "spec_de": "Tracker",
+   "spec_id": "Tracker",
+   "skills": {
+    "HERO_SKILL_DEMONIC_RAGE": 1,
+    "HERO_SKILL_LOGISTICS": 1
+   },
+   "perks": [
+    "HERO_SKILL_PATHFINDING"
+   ]
+  }
+ ]
+}

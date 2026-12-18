@@ -1,0 +1,10771 @@
+{
+ "skills": {
+  "HERO_SKILL_LOGISTICS": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_PATHFINDING",
+    "HERO_SKILL_SCOUTING",
+    "HERO_SKILL_NAVIGATION",
+    "HERO_SKILL_ROAD_HOME",
+    "HERO_SKILL_QUICK_GATING",
+    "HERO_SKILL_DEATH_TREAD",
+    "HERO_SKILL_DISGUISE_AND_RECKON",
+    "HERO_SKILL_MARCH_OF_THE_MACHINES",
+    "HERO_SKILL_TELEPORT_ASSAULT",
+    "HERO_SKILL_QUICKNESS_OF_MIND",
+    "HERO_SKILL_SNATCH",
+    "HERO_SKILL_PATH_OF_WAR"
+   ]
+  },
+  "HERO_SKILL_WAR_MACHINES": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_FIRST_AID",
+    "HERO_SKILL_BALLISTA",
+    "HERO_SKILL_CATAPULT",
+    "HERO_SKILL_TRIPLE_BALLISTA",
+    "HERO_SKILL_TRIPLE_CATAPULT",
+    "HERO_SKILL_LAST_AID",
+    "HERO_SKILL_IMBUE_BALLISTA",
+    "HERO_SKILL_REMOTE_CONTROL",
+    "HERO_SKILL_SHAKE_GROUND",
+    "HERO_SKILL_RUNIC_MACHINES",
+    "HERO_SKILL_GOBLIN_SUPPORT"
+   ]
+  },
+  "HERO_SKILL_LEARNING": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_INTELLIGENCE",
+    "HERO_SKILL_SCHOLAR",
+    "HERO_SKILL_EAGLE_EYE",
+    "HERO_SKILL_STUDENT_AWARD",
+    "HERO_SKILL_MASTER_OF_SECRETS",
+    "HERO_SKILL_LORD_OF_UNDEAD",
+    "HERO_SKILL_CUNNING_OF_THE_WOODS",
+    "HERO_SKILL_ACADEMY_AWARD",
+    "HERO_SKILL_DARK_REVELATION",
+    "HERO_SKILL_TAP_RUNES",
+    "HERO_SKILL_MENTORING"
+   ]
+  },
+  "HERO_SKILL_LEADERSHIP": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_RECRUITMENT",
+    "HERO_SKILL_ESTATES",
+    "HERO_SKILL_DIPLOMACY",
+    "HERO_SKILL_ENCOURAGE",
+    "HERO_SKILL_GATING_MASTERY",
+    "HERO_SKILL_HERALD_OF_DEATH",
+    "HERO_SKILL_FOREST_GUARD_EMBLEM",
+    "HERO_SKILL_ARTIFICIAL_GLORY",
+    "HERO_SKILL_FAST_AND_FURIOUS",
+    "HERO_SKILL_RUNIC_ATTUNEMENT",
+    "HERO_SKILL_EMPATHY",
+    "HERO_SKILL_BATTLE_ELATION"
+   ]
+  },
+  "HERO_SKILL_LUCK": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_RESISTANCE",
+    "HERO_SKILL_LUCKY_STRIKE",
+    "HERO_SKILL_FORTUNATE_ADVENTURER",
+    "HERO_SKILL_GRAIL_VISION",
+    "HERO_SKILL_CRITICAL_GATING",
+    "HERO_SKILL_DEAD_LUCK",
+    "HERO_SKILL_ELVEN_LUCK",
+    "HERO_SKILL_SPOILS_OF_WAR",
+    "HERO_SKILL_LUCKY_SPELLS",
+    "HERO_SKILL_DWARVEN_LUCK",
+    "HERO_SKILL_LUCK_OF_THE_BARBARIAN"
+   ]
+  },
+  "HERO_SKILL_OFFENCE": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_TACTICS",
+    "HERO_SKILL_ARCHERY",
+    "HERO_SKILL_FRENZY",
+    "HERO_SKILL_RETRIBUTION",
+    "HERO_SKILL_CRITICAL_STRIKE",
+    "HERO_SKILL_CHILLING_STEEL",
+    "HERO_SKILL_FOREST_RAGE",
+    "HERO_SKILL_WILDFIRE",
+    "HERO_SKILL_POWER_OF_HASTE",
+    "HERO_SKILL_OFFENSIVE_FORMATION",
+    "HERO_SKILL_STUNNING_BLOW"
+   ]
+  },
+  "HERO_SKILL_DEFENCE": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_PROTECTION",
+    "HERO_SKILL_EVASION",
+    "HERO_SKILL_TOUGHNESS",
+    "HERO_SKILL_HOLD_GROUND",
+    "HERO_SKILL_DEMONIC_RETALIATION",
+    "HERO_SKILL_CHILLING_BONES",
+    "HERO_SKILL_LAST_STAND",
+    "HERO_SKILL_SEAL_OF_PROTECTION",
+    "HERO_SKILL_POWER_OF_STONE",
+    "HERO_SKILL_DEFENSIVE_FORMATION",
+    "HERO_SKILL_PREPARATION",
+    "HERO_SKILL_DEFEND_US_ALL"
+   ]
+  },
+  "HERO_SKILL_SORCERY": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_MYSTICISM",
+    "HERO_SKILL_WISDOM",
+    "HERO_SKILL_ARCANE_TRAINING",
+    "HERO_SKILL_CASTER_CERTIFICATE",
+    "HERO_SKILL_EXPLODING_CORPSES",
+    "HERO_SKILL_SPELLPROOF_BONES",
+    "HERO_SKILL_INSIGHTS",
+    "HERO_SKILL_COUNTERSPELL",
+    "HERO_SKILL_CHAOTIC_SPELLS",
+    "HERO_SKILL_DISTRACT"
+   ]
+  },
+  "HERO_SKILL_DESTRUCTIVE_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_MASTER_OF_ICE",
+    "HERO_SKILL_MASTER_OF_FIRE",
+    "HERO_SKILL_MASTER_OF_LIGHTNINGS",
+    "HERO_SKILL_ANCIENT_SMITHY",
+    "HERO_SKILL_DEMONIC_FLAME",
+    "HERO_SKILL_DEADLY_COLD",
+    "HERO_SKILL_SUN_FIRE",
+    "HERO_SKILL_MAGIC_CUSHION",
+    "HERO_SKILL_SECRETS_OF_DESTRUCTION",
+    "HERO_SKILL_SET_AFIRE"
+   ]
+  },
+  "HERO_SKILL_DARK_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_MASTER_OF_CURSES",
+    "HERO_SKILL_MASTER_OF_MIND",
+    "HERO_SKILL_MASTER_OF_SICKNESS",
+    "HERO_SKILL_PARIAH",
+    "HERO_SKILL_WEAKENING_STRIKE",
+    "HERO_SKILL_SOIL_BURN",
+    "HERO_SKILL_SUPRESS_DARK",
+    "HERO_SKILL_PAYBACK",
+    "HERO_SKILL_SHRUG_DARKNESS"
+   ]
+  },
+  "HERO_SKILL_LIGHT_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_MASTER_OF_BLESSING",
+    "HERO_SKILL_MASTER_OF_ABJURATION",
+    "HERO_SKILL_MASTER_OF_WRATH",
+    "HERO_SKILL_GUARDIAN_ANGEL",
+    "HERO_SKILL_FIRE_PROTECTION",
+    "HERO_SKILL_TWILIGHT",
+    "HERO_SKILL_STORM_WIND",
+    "HERO_SKILL_SUPRESS_LIGHT",
+    "HERO_SKILL_ELITE_CASTERS",
+    "HERO_SKILL_ETERNAL_LIGHT"
+   ]
+  },
+  "HERO_SKILL_SUMMONING_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_MASTER_OF_QUAKES",
+    "HERO_SKILL_MASTER_OF_CREATURES",
+    "HERO_SKILL_MASTER_OF_ANIMATION",
+    "HERO_SKILL_ELEMENTAL_BALANCE",
+    "HERO_SKILL_FIRE_AFFINITY",
+    "HERO_SKILL_HAUNT_MINE",
+    "HERO_SKILL_FOG_VEIL",
+    "HERO_SKILL_UNSUMMON",
+    "HERO_SKILL_ELEMENTAL_OVERKILL",
+    "HERO_SKILL_RUNIC_ARMOR"
+   ]
+  },
+  "HERO_SKILL_TRAINING": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "Knight",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_HOLY_CHARGE",
+    "HERO_SKILL_PRAYER",
+    "HERO_SKILL_EXPERT_TRAINER",
+    "HERO_SKILL_ABSOLUTE_CHARGE"
+   ]
+  },
+  "HERO_SKILL_GATING": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "DemonLord",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_CONSUME_CORPSE",
+    "HERO_SKILL_DEMONIC_FIRE",
+    "HERO_SKILL_DEMONIC_STRIKE",
+    "HERO_SKILL_ABSOLUTE_GATING"
+   ]
+  },
+  "HERO_SKILL_NECROMANCY": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "Necromancer",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_RAISE_ARCHERS",
+    "HERO_SKILL_NO_REST_FOR_THE_WICKED",
+    "HERO_SKILL_DEATH_SCREAM",
+    "HERO_SKILL_SPIRIT_LINK",
+    "HERO_SKILL_ABSOLUTE_FEAR"
+   ]
+  },
+  "HERO_SKILL_AVENGER": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "Ranger",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_MULTISHOT",
+    "HERO_SKILL_SNIPE_DEAD",
+    "HERO_SKILL_IMBUE_ARROW",
+    "HERO_SKILL_ABSOLUTE_LUCK"
+   ]
+  },
+  "HERO_SKILL_ARTIFICIER": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "Wizard",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_MAGIC_BOND",
+    "HERO_SKILL_MELT_ARTIFACT",
+    "HERO_SKILL_MAGIC_MIRROR",
+    "HERO_SKILL_ABSOLUTE_WIZARDY"
+   ]
+  },
+  "HERO_SKILL_INVOCATION": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "Warlock",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_EMPOWERED_SPELLS",
+    "HERO_SKILL_DARK_RITUAL",
+    "HERO_SKILL_ELEMENTAL_VISION",
+    "HERO_SKILL_ABSOLUTE_CHAINS"
+   ]
+  },
+  "HERO_SKILL_RUNELORE": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "Runemage",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_REFRESH_RUNE",
+    "HERO_SKILL_STRONG_RUNE",
+    "HERO_SKILL_FINE_RUNE",
+    "HERO_SKILL_ABSOLUTE_PROTECTION"
+   ]
+  },
+  "HERO_SKILL_DEMONIC_RAGE": {
+   "name_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "class": "Barbarian",
+   "racial": true,
+   "perks": [
+    "HERO_SKILL_MIGHT_OVER_MAGIC",
+    "HERO_SKILL_MEMORY_OF_OUR_BLOOD",
+    "HERO_SKILL_POWERFULL_BLOW",
+    "HERO_SKILL_ABSOLUTE_RAGE"
+   ]
+  },
+  "HERO_SKILL_BARBARIAN_LEARNING": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_POWER_OF_BLOOD",
+    "HERO_SKILL_WARCRY_LEARNING",
+    "HERO_SKILL_BODYBUILDING",
+    "HERO_SKILL_BARBARIAN_INTELLIGENCE",
+    "HERO_SKILL_BARBARIAN_DARK_REVELATION",
+    "HERO_SKILL_BARBARIAN_MENTORING"
+   ]
+  },
+  "HERO_SKILL_VOICE": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_VOICE_TRAINING",
+    "HERO_SKILL_MIGHTY_VOICE",
+    "HERO_SKILL_VOICE_OF_RAGE",
+    "HERO_SKILL_BARBARIAN_MYSTICISM",
+    "HERO_SKILL_BARBARIAN_DISTRACT"
+   ]
+  },
+  "HERO_SKILL_SHATTER_DESTRUCTIVE_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_CORRUPT_DESTRUCTIVE",
+    "HERO_SKILL_WEAKEN_DESTRUCTIVE",
+    "HERO_SKILL_DETAIN_DESTRUCTIVE",
+    "HERO_SKILL_BARBARIAN_ANCIENT_SMITHY",
+    "HERO_SKILL_BARBARIAN_SUN_FIRE"
+   ]
+  },
+  "HERO_SKILL_SHATTER_DARK_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_CORRUPT_DARK",
+    "HERO_SKILL_WEAKEN_DARK",
+    "HERO_SKILL_DETAIN_DARK",
+    "HERO_SKILL_BARBARIAN_WEAKENING_STRIKE",
+    "HERO_SKILL_BARBARIAN_SOIL_BURN"
+   ]
+  },
+  "HERO_SKILL_SHATTER_LIGHT_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_CORRUPT_LIGHT",
+    "HERO_SKILL_WEAKEN_LIGHT",
+    "HERO_SKILL_DETAIN_LIGHT",
+    "HERO_SKILL_BARBARIAN_ELITE_CASTERS",
+    "HERO_SKILL_BARBARIAN_STORM_WIND",
+    "HERO_SKILL_BARBARIAN_FIRE_PROTECTION"
+   ]
+  },
+  "HERO_SKILL_SHATTER_SUMMONING_MAGIC": {
+   "name_de": [
+    "",
+    "",
+    ""
+   ],
+   "desc_de": [
+    "",
+    "",
+    ""
+   ],
+   "class": null,
+   "racial": false,
+   "perks": [
+    "HERO_SKILL_CORRUPT_SUMMONING",
+    "HERO_SKILL_WEAKEN_SUMMONING",
+    "HERO_SKILL_DETAIN_SUMMONING",
+    "HERO_SKILL_DEATH_TO_NONEXISTENT",
+    "HERO_SKILL_BARBARIAN_FOG_VEIL"
+   ]
+  }
+ },
+ "perks": {
+  "HERO_SKILL_PATHFINDING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_SCOUTING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_NAVIGATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_FIRST_AID": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_BALLISTA": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_CATAPULT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_INTELLIGENCE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_SCHOLAR": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_EAGLE_EYE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_RECRUITMENT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_ESTATES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_DIPLOMACY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_RESISTANCE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_LUCKY_STRIKE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_FORTUNATE_ADVENTURER": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_TACTICS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_ARCHERY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_FRENZY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_PROTECTION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_EVASION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_TOUGHNESS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MYSTICISM": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_WISDOM": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_ARCANE_TRAINING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_ICE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_FIRE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_LIGHTNINGS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_CURSES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_MIND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_SICKNESS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_BLESSING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_ABJURATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_WRATH": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_QUAKES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_CREATURES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MASTER_OF_ANIMATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_HOLY_CHARGE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_TRAINING",
+   "class": "Knight",
+   "prereqs": {}
+  },
+  "HERO_SKILL_PRAYER": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_TRAINING",
+   "class": "Knight",
+   "prereqs": {}
+  },
+  "HERO_SKILL_EXPERT_TRAINER": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_TRAINING",
+   "class": "Knight",
+   "prereqs": {}
+  },
+  "HERO_SKILL_CONSUME_CORPSE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_GATING",
+   "class": "DemonLord",
+   "prereqs": {}
+  },
+  "HERO_SKILL_DEMONIC_FIRE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_GATING",
+   "class": "DemonLord",
+   "prereqs": {}
+  },
+  "HERO_SKILL_DEMONIC_STRIKE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_GATING",
+   "class": "DemonLord",
+   "prereqs": {}
+  },
+  "HERO_SKILL_RAISE_ARCHERS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_NECROMANCY",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_NO_REST_FOR_THE_WICKED": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_NECROMANCY",
+   "class": "Necromancer",
+   "prereqs": {}
+  },
+  "HERO_SKILL_DEATH_SCREAM": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_NECROMANCY",
+   "class": "Necromancer",
+   "prereqs": {}
+  },
+  "HERO_SKILL_MULTISHOT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_AVENGER",
+   "class": "Ranger",
+   "prereqs": {}
+  },
+  "HERO_SKILL_SNIPE_DEAD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_AVENGER",
+   "class": "Ranger",
+   "prereqs": {}
+  },
+  "HERO_SKILL_IMBUE_ARROW": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_AVENGER",
+   "class": "Ranger",
+   "prereqs": {}
+  },
+  "HERO_SKILL_MAGIC_BOND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_ARTIFICIER",
+   "class": "Wizard",
+   "prereqs": {}
+  },
+  "HERO_SKILL_MELT_ARTIFACT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_ARTIFICIER",
+   "class": "Wizard",
+   "prereqs": {}
+  },
+  "HERO_SKILL_MAGIC_MIRROR": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_ARTIFICIER",
+   "class": "Wizard",
+   "prereqs": {}
+  },
+  "HERO_SKILL_EMPOWERED_SPELLS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_INVOCATION",
+   "class": "Warlock",
+   "prereqs": {}
+  },
+  "HERO_SKILL_DARK_RITUAL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_INVOCATION",
+   "class": "Warlock",
+   "prereqs": {}
+  },
+  "HERO_SKILL_ELEMENTAL_VISION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_INVOCATION",
+   "class": "Warlock",
+   "prereqs": {}
+  },
+  "HERO_SKILL_ROAD_HOME": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Ranger": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_DISGUISE_AND_RECKON"
+    ]
+   }
+  },
+  "HERO_SKILL_TRIPLE_BALLISTA": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_BALLISTA"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_BALLISTA",
+     "HERO_SKILL_DEMONIC_FIRE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_BALLISTA"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_BALLISTA"
+    ],
+    "Wizard": [
+     "HERO_SKILL_BALLISTA"
+    ],
+    "Warlock": [
+     "HERO_SKILL_BALLISTA"
+    ],
+    "Runemage": [
+     "HERO_SKILL_BALLISTA"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_BALLISTA"
+    ]
+   }
+  },
+  "HERO_SKILL_ENCOURAGE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_RECRUITMENT",
+     "HERO_SKILL_HOLY_CHARGE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_RECRUITMENT",
+     "HERO_SKILL_DIPLOMACY",
+     "HERO_SKILL_DARK_REVELATION"
+    ],
+    "Ranger": [
+     "HERO_SKILL_FOREST_GUARD_EMBLEM"
+    ],
+    "Wizard": [
+     "HERO_SKILL_ARTIFICIAL_GLORY",
+     "HERO_SKILL_MARCH_OF_THE_MACHINES"
+    ],
+    "Warlock": [
+     "HERO_SKILL_RECRUITMENT",
+     "HERO_SKILL_DIPLOMACY",
+     "HERO_SKILL_DARK_REVELATION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_RECRUITMENT",
+     "HERO_SKILL_RUNIC_ATTUNEMENT"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_BATTLE_ELATION",
+     "HERO_SKILL_STUNNING_BLOW"
+    ]
+   }
+  },
+  "HERO_SKILL_RETRIBUTION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_FRENZY",
+     "HERO_SKILL_EXPERT_TRAINER"
+    ],
+    "Ranger": [
+     "HERO_SKILL_FRENZY",
+     "HERO_SKILL_FOREST_GUARD_EMBLEM",
+     "HERO_SKILL_MULTISHOT"
+    ],
+    "Wizard": [
+     "HERO_SKILL_FRENZY",
+     "HERO_SKILL_ARTIFICIAL_GLORY",
+     "HERO_SKILL_MELT_ARTIFACT"
+    ],
+    "Warlock": [
+     "HERO_SKILL_FRENZY",
+     "HERO_SKILL_FAST_AND_FURIOUS",
+     "HERO_SKILL_DARK_RITUAL"
+    ],
+    "Runemage": [
+     "HERO_SKILL_OFFENSIVE_FORMATION",
+     "HERO_SKILL_RUNIC_ATTUNEMENT"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_FRENZY",
+     "HERO_SKILL_BATTLE_ELATION"
+    ]
+   }
+  },
+  "HERO_SKILL_HOLD_GROUND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Ranger": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Warlock": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_TOUGHNESS"
+    ]
+   }
+  },
+  "HERO_SKILL_GUARDIAN_ANGEL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_ABJURATION",
+     "HERO_SKILL_PRAYER",
+     "HERO_SKILL_MASTER_OF_BLESSING"
+    ]
+   }
+  },
+  "HERO_SKILL_STUDENT_AWARD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Wizard": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_INTELLIGENCE"
+    ]
+   }
+  },
+  "HERO_SKILL_GRAIL_VISION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Ranger": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Wizard": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Warlock": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Runemage": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ]
+   }
+  },
+  "HERO_SKILL_CASTER_CERTIFICATE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_ARCANE_TRAINING"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_ARCANE_TRAINING"
+    ],
+    "Ranger": [
+     "HERO_SKILL_ARCANE_TRAINING"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_ARCANE_TRAINING"
+    ],
+    "Wizard": [
+     "HERO_SKILL_COUNTERSPELL",
+     "HERO_SKILL_MELT_ARTIFACT"
+    ],
+    "Warlock": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_CHAOTIC_SPELLS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_ARCANE_TRAINING"
+    ]
+   }
+  },
+  "HERO_SKILL_ANCIENT_SMITHY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_EXPERT_TRAINER",
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Ranger": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Warlock": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ]
+   }
+  },
+  "HERO_SKILL_PARIAH": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_HOLY_CHARGE"
+    ]
+   }
+  },
+  "HERO_SKILL_ELEMENTAL_BALANCE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ]
+   }
+  },
+  "HERO_SKILL_ABSOLUTE_CHARGE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_TRAINING",
+   "class": "Knight",
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_GUARDIAN_ANGEL",
+     "HERO_SKILL_LAST_STAND",
+     "HERO_SKILL_EMPATHY"
+    ]
+   }
+  },
+  "HERO_SKILL_QUICK_GATING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_CONSUME_CORPSE"
+    ]
+   }
+  },
+  "HERO_SKILL_MASTER_OF_SECRETS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Ranger": [
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Wizard": [
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Warlock": [
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Runemage": [
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_SCHOLAR"
+    ]
+   }
+  },
+  "HERO_SKILL_TRIPLE_CATAPULT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_CATAPULT"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_CATAPULT",
+     "HERO_SKILL_DEMONIC_FIRE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_CATAPULT"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_CATAPULT"
+    ],
+    "Wizard": [
+     "HERO_SKILL_CATAPULT"
+    ],
+    "Warlock": [
+     "HERO_SKILL_CATAPULT"
+    ],
+    "Runemage": [
+     "HERO_SKILL_CATAPULT"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_GOBLIN_SUPPORT",
+     "HERO_SKILL_MIGHT_OVER_MAGIC"
+    ]
+   }
+  },
+  "HERO_SKILL_GATING_MASTERY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_RECRUITMENT"
+    ]
+   }
+  },
+  "HERO_SKILL_CRITICAL_GATING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_LUCKY_STRIKE"
+    ]
+   }
+  },
+  "HERO_SKILL_CRITICAL_STRIKE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_DEMONIC_STRIKE"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_STUNNING_BLOW"
+    ]
+   }
+  },
+  "HERO_SKILL_DEMONIC_RETALIATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_PROTECTION",
+     "HERO_SKILL_DEMONIC_FIRE"
+    ]
+   }
+  },
+  "HERO_SKILL_EXPLODING_CORPSES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_CONSUME_CORPSE"
+    ]
+   }
+  },
+  "HERO_SKILL_DEMONIC_FLAME": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_FIRE",
+     "HERO_SKILL_DEMONIC_FIRE"
+    ]
+   }
+  },
+  "HERO_SKILL_WEAKENING_STRIKE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_PARIAH"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_DEMONIC_STRIKE"
+    ]
+   }
+  },
+  "HERO_SKILL_FIRE_PROTECTION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_DEMONIC_FIRE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ]
+   }
+  },
+  "HERO_SKILL_FIRE_AFFINITY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_DEMONIC_FIRE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ]
+   }
+  },
+  "HERO_SKILL_ABSOLUTE_GATING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_GATING",
+   "class": "DemonLord",
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_WILDFIRE",
+     "HERO_SKILL_TELEPORT_ASSAULT",
+     "HERO_SKILL_SOIL_BURN"
+    ]
+   }
+  },
+  "HERO_SKILL_DEATH_TREAD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Ranger": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Wizard": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Warlock": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Runemage": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_PATHFINDING"
+    ]
+   }
+  },
+  "HERO_SKILL_LAST_AID": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_FIRST_AID"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_FIRST_AID"
+    ],
+    "Warlock": [
+     "HERO_SKILL_FIRST_AID"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_FIRST_AID"
+    ]
+   }
+  },
+  "HERO_SKILL_LORD_OF_UNDEAD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_SECRETS",
+     "HERO_SKILL_NO_REST_FOR_THE_WICKED"
+    ]
+   }
+  },
+  "HERO_SKILL_HERALD_OF_DEATH": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "Necromancer": [
+     "HERO_SKILL_NO_REST_FOR_THE_WICKED"
+    ]
+   }
+  },
+  "HERO_SKILL_DEAD_LUCK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_LUCKY_STRIKE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_LUCKY_STRIKE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_DEATH_SCREAM"
+    ],
+    "Wizard": [
+     "HERO_SKILL_LUCKY_STRIKE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_LUCKY_STRIKE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_LUCKY_STRIKE"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_LUCKY_STRIKE"
+    ]
+   }
+  },
+  "HERO_SKILL_CHILLING_STEEL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ]
+   }
+  },
+  "HERO_SKILL_CHILLING_BONES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Necromancer": [
+     "HERO_SKILL_PROTECTION"
+    ]
+   }
+  },
+  "HERO_SKILL_SPELLPROOF_BONES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {
+    "Necromancer": [
+     "HERO_SKILL_ARCANE_TRAINING"
+    ]
+   }
+  },
+  "HERO_SKILL_DEADLY_COLD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_ICE"
+    ]
+   }
+  },
+  "HERO_SKILL_SPIRIT_LINK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_NECROMANCY",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_TWILIGHT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_PARIAH"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_DEATH_SCREAM"
+    ],
+    "Warlock": [
+     "HERO_SKILL_DARK_RITUAL"
+    ]
+   }
+  },
+  "HERO_SKILL_HAUNT_MINE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_ANIMATION",
+     "HERO_SKILL_HERALD_OF_DEATH"
+    ]
+   }
+  },
+  "HERO_SKILL_ABSOLUTE_FEAR": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_NECROMANCY",
+   "class": "Necromancer",
+   "prereqs": {
+    "Necromancer": [
+     "HERO_SKILL_PAYBACK",
+     "HERO_SKILL_UNSUMMON",
+     "HERO_SKILL_LORD_OF_UNDEAD"
+    ]
+   }
+  },
+  "HERO_SKILL_DISGUISE_AND_RECKON": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Ranger": [
+     "HERO_SKILL_SNIPE_DEAD"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Wizard": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Warlock": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Runemage": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_SCOUTING"
+    ]
+   }
+  },
+  "HERO_SKILL_IMBUE_BALLISTA": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "Ranger": [
+     "HERO_SKILL_BALLISTA",
+     "HERO_SKILL_IMBUE_ARROW"
+    ]
+   }
+  },
+  "HERO_SKILL_CUNNING_OF_THE_WOODS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Ranger": [
+     "HERO_SKILL_EAGLE_EYE"
+    ]
+   }
+  },
+  "HERO_SKILL_FOREST_GUARD_EMBLEM": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "Ranger": [
+     "HERO_SKILL_RECRUITMENT"
+    ]
+   }
+  },
+  "HERO_SKILL_ELVEN_LUCK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "Ranger": [
+     "HERO_SKILL_LUCKY_STRIKE",
+     "HERO_SKILL_FORTUNATE_ADVENTURER",
+     "HERO_SKILL_MULTISHOT"
+    ]
+   }
+  },
+  "HERO_SKILL_FOREST_RAGE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "Ranger": [
+     "HERO_SKILL_FRENZY"
+    ]
+   }
+  },
+  "HERO_SKILL_LAST_STAND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_EXPERT_TRAINER",
+     "HERO_SKILL_HOLD_GROUND"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_EVASION"
+    ],
+    "Ranger": [
+     "HERO_SKILL_EVASION"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_EVASION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_EVASION"
+    ],
+    "Warlock": [
+     "HERO_SKILL_EVASION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_EVASION"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_EVASION"
+    ]
+   }
+  },
+  "HERO_SKILL_INSIGHTS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_WISDOM"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_WISDOM"
+    ],
+    "Ranger": [
+     "HERO_SKILL_WISDOM"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_WISDOM"
+    ],
+    "Wizard": [
+     "HERO_SKILL_WISDOM"
+    ],
+    "Warlock": [
+     "HERO_SKILL_WISDOM"
+    ],
+    "Runemage": [
+     "HERO_SKILL_WISDOM"
+    ]
+   }
+  },
+  "HERO_SKILL_SUN_FIRE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ]
+   }
+  },
+  "HERO_SKILL_SOIL_BURN": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_SICKNESS"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_SICKNESS",
+     "HERO_SKILL_WEAKENING_STRIKE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_SICKNESS"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_SICKNESS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_SICKNESS"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_SICKNESS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_SICKNESS"
+    ]
+   }
+  },
+  "HERO_SKILL_STORM_WIND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ]
+   }
+  },
+  "HERO_SKILL_FOG_VEIL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_QUAKES"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_QUAKES"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_QUAKES"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_QUAKES"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_QUAKES"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_QUAKES"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_QUAKES"
+    ]
+   }
+  },
+  "HERO_SKILL_ABSOLUTE_LUCK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_AVENGER",
+   "class": "Ranger",
+   "prereqs": {
+    "Ranger": [
+     "HERO_SKILL_ELVEN_LUCK",
+     "HERO_SKILL_ROAD_HOME",
+     "HERO_SKILL_ELITE_CASTERS"
+    ]
+   }
+  },
+  "HERO_SKILL_MARCH_OF_THE_MACHINES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "Wizard": [
+     "HERO_SKILL_PATHFINDING"
+    ]
+   }
+  },
+  "HERO_SKILL_REMOTE_CONTROL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "Wizard": [
+     "HERO_SKILL_CATAPULT",
+     "HERO_SKILL_MAGIC_BOND"
+    ]
+   }
+  },
+  "HERO_SKILL_ACADEMY_AWARD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Wizard": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_BARBARIAN_INTELLIGENCE"
+    ]
+   }
+  },
+  "HERO_SKILL_ARTIFICIAL_GLORY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "Wizard": [
+     "HERO_SKILL_DIPLOMACY"
+    ]
+   }
+  },
+  "HERO_SKILL_SPOILS_OF_WAR": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Ranger": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Wizard": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Warlock": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Runemage": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_FORTUNATE_ADVENTURER"
+    ]
+   }
+  },
+  "HERO_SKILL_WILDFIRE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_ARCHERY"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_FRENZY",
+     "HERO_SKILL_DEMONIC_FIRE",
+     "HERO_SKILL_CRITICAL_STRIKE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_ARCHERY"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_ARCHERY"
+    ],
+    "Wizard": [
+     "HERO_SKILL_ARCHERY"
+    ],
+    "Warlock": [
+     "HERO_SKILL_ARCHERY"
+    ],
+    "Runemage": [
+     "HERO_SKILL_ARCHERY"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_ARCHERY"
+    ]
+   }
+  },
+  "HERO_SKILL_SEAL_OF_PROTECTION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_PROTECTION"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_PROTECTION"
+    ],
+    "Ranger": [
+     "HERO_SKILL_PROTECTION"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_PROTECTION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_PROTECTION"
+    ],
+    "Warlock": [
+     "HERO_SKILL_PROTECTION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_PROTECTION"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_PROTECTION"
+    ]
+   }
+  },
+  "HERO_SKILL_COUNTERSPELL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Ranger": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Wizard": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_MAGIC_MIRROR"
+    ],
+    "Warlock": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Runemage": [
+     "HERO_SKILL_ARCANE_TRAINING",
+     "HERO_SKILL_MYSTICISM"
+    ]
+   }
+  },
+  "HERO_SKILL_MAGIC_CUSHION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_LIGHTNINGS"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_LIGHTNINGS"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_LIGHTNINGS"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_LIGHTNINGS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MAGIC_MIRROR"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_LIGHTNINGS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_SET_AFIRE",
+     "HERO_SKILL_REFRESH_RUNE"
+    ]
+   }
+  },
+  "HERO_SKILL_SUPRESS_DARK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MAGIC_MIRROR"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ]
+   }
+  },
+  "HERO_SKILL_SUPRESS_LIGHT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MAGIC_MIRROR"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ]
+   }
+  },
+  "HERO_SKILL_UNSUMMON": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_CREATURES",
+     "HERO_SKILL_DEATH_SCREAM",
+     "HERO_SKILL_MASTER_OF_ANIMATION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MAGIC_MIRROR"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_CREATURES"
+    ]
+   }
+  },
+  "HERO_SKILL_ABSOLUTE_WIZARDY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_ARTIFICIER",
+   "class": "Wizard",
+   "prereqs": {
+    "Wizard": [
+     "HERO_SKILL_MENTORING",
+     "HERO_SKILL_CASTER_CERTIFICATE",
+     "HERO_SKILL_SHAKE_GROUND"
+    ]
+   }
+  },
+  "HERO_SKILL_TELEPORT_ASSAULT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_QUICK_GATING"
+    ],
+    "Wizard": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Warlock": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Runemage": [
+     "HERO_SKILL_PATHFINDING"
+    ]
+   }
+  },
+  "HERO_SKILL_SHAKE_GROUND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_DEMONIC_STRIKE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_DEATH_SCREAM"
+    ],
+    "Wizard": [
+     "HERO_SKILL_REMOTE_CONTROL"
+    ],
+    "Warlock": [
+     "HERO_SKILL_EMPOWERED_SPELLS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_REFRESH_RUNE"
+    ]
+   }
+  },
+  "HERO_SKILL_DARK_REVELATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_INTELLIGENCE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_INTELLIGENCE"
+    ]
+   }
+  },
+  "HERO_SKILL_FAST_AND_FURIOUS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_RECRUITMENT"
+    ],
+    "Ranger": [
+     "HERO_SKILL_RECRUITMENT"
+    ],
+    "Wizard": [
+     "HERO_SKILL_ARTIFICIAL_GLORY",
+     "HERO_SKILL_MARCH_OF_THE_MACHINES"
+    ],
+    "Warlock": [
+     "HERO_SKILL_RECRUITMENT"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_RECRUITMENT"
+    ]
+   }
+  },
+  "HERO_SKILL_LUCKY_SPELLS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_LUCKY_STRIKE",
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Ranger": [
+     "HERO_SKILL_LUCKY_STRIKE",
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_LUCKY_STRIKE",
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Warlock": [
+     "HERO_SKILL_LUCKY_STRIKE",
+     "HERO_SKILL_RESISTANCE",
+     "HERO_SKILL_DARK_RITUAL"
+    ],
+    "Runemage": [
+     "HERO_SKILL_LUCKY_STRIKE",
+     "HERO_SKILL_INSIGHTS"
+    ]
+   }
+  },
+  "HERO_SKILL_POWER_OF_HASTE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_FRENZY"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_FRENZY"
+    ],
+    "Ranger": [
+     "HERO_SKILL_FRENZY"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_FRENZY"
+    ],
+    "Wizard": [
+     "HERO_SKILL_FRENZY"
+    ],
+    "Warlock": [
+     "HERO_SKILL_FRENZY"
+    ],
+    "Runemage": [
+     "HERO_SKILL_FRENZY"
+    ]
+   }
+  },
+  "HERO_SKILL_POWER_OF_STONE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Ranger": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Warlock": [
+     "HERO_SKILL_TOUGHNESS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_TOUGHNESS"
+    ]
+   }
+  },
+  "HERO_SKILL_CHAOTIC_SPELLS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MYSTICISM"
+    ],
+    "Warlock": [
+     "HERO_SKILL_EMPOWERED_SPELLS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MYSTICISM"
+    ]
+   }
+  },
+  "HERO_SKILL_SECRETS_OF_DESTRUCTION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ]
+   }
+  },
+  "HERO_SKILL_PAYBACK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_CURSES"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_CURSES"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_CURSES"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_CURSES",
+     "HERO_SKILL_MASTER_OF_SICKNESS",
+     "HERO_SKILL_SPIRIT_LINK"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_CURSES"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_CURSES"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_CURSES"
+    ]
+   }
+  },
+  "HERO_SKILL_ELITE_CASTERS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Ranger": [
+     "HERO_SKILL_STORM_WIND",
+     "HERO_SKILL_IMBUE_ARROW"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_WRATH"
+    ]
+   }
+  },
+  "HERO_SKILL_ELEMENTAL_OVERKILL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "DemonLord": [
+     "HERO_SKILL_DEMONIC_STRIKE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_IMBUE_ARROW"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MAGIC_BOND"
+    ],
+    "Warlock": [
+     "HERO_SKILL_EMPOWERED_SPELLS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_FINE_RUNE"
+    ]
+   }
+  },
+  "HERO_SKILL_ABSOLUTE_CHAINS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_INVOCATION",
+   "class": "Warlock",
+   "prereqs": {
+    "Warlock": [
+     "HERO_SKILL_LUCKY_SPELLS",
+     "HERO_SKILL_CASTER_CERTIFICATE",
+     "HERO_SKILL_MASTER_OF_ICE",
+     "HERO_SKILL_MASTER_OF_LIGHTNINGS",
+     "HERO_SKILL_MASTER_OF_FIRE",
+     "HERO_SKILL_ELEMENTAL_VISION"
+    ]
+   }
+  },
+  "HERO_SKILL_REFRESH_RUNE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_RUNELORE",
+   "class": "Runemage",
+   "prereqs": {
+    "Runemage": []
+   }
+  },
+  "HERO_SKILL_STRONG_RUNE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_RUNELORE",
+   "class": "Runemage",
+   "prereqs": {
+    "Runemage": []
+   }
+  },
+  "HERO_SKILL_FINE_RUNE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_RUNELORE",
+   "class": "Runemage",
+   "prereqs": {
+    "Runemage": []
+   }
+  },
+  "HERO_SKILL_QUICKNESS_OF_MIND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Ranger": [
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_SCOUTING",
+     "HERO_SKILL_EAGLE_EYE"
+    ],
+    "Wizard": [
+     "HERO_SKILL_SCOUTING",
+     "HERO_SKILL_EAGLE_EYE"
+    ],
+    "Warlock": [
+     "HERO_SKILL_SCOUTING",
+     "HERO_SKILL_EAGLE_EYE"
+    ],
+    "Runemage": [
+     "HERO_SKILL_SCOUTING",
+     "HERO_SKILL_EAGLE_EYE"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_SCOUTING"
+    ]
+   }
+  },
+  "HERO_SKILL_RUNIC_MACHINES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_FINE_RUNE"
+    ]
+   }
+  },
+  "HERO_SKILL_TAP_RUNES": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_EAGLE_EYE"
+    ]
+   }
+  },
+  "HERO_SKILL_RUNIC_ATTUNEMENT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_STRONG_RUNE"
+    ]
+   }
+  },
+  "HERO_SKILL_DWARVEN_LUCK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_RESISTANCE"
+    ]
+   }
+  },
+  "HERO_SKILL_OFFENSIVE_FORMATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_TACTICS"
+    ]
+   }
+  },
+  "HERO_SKILL_DEFENSIVE_FORMATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_TOUGHNESS"
+    ]
+   }
+  },
+  "HERO_SKILL_DISTRACT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SORCERY",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Ranger": [
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Warlock": [
+     "HERO_SKILL_INSIGHTS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_INSIGHTS"
+    ]
+   }
+  },
+  "HERO_SKILL_SET_AFIRE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Ranger": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Warlock": [
+     "HERO_SKILL_SECRETS_OF_DESTRUCTION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_FIRE"
+    ]
+   }
+  },
+  "HERO_SKILL_SHRUG_DARKNESS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_MIND"
+    ]
+   }
+  },
+  "HERO_SKILL_ETERNAL_LIGHT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Ranger": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Wizard": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Warlock": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ],
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_ABJURATION"
+    ]
+   }
+  },
+  "HERO_SKILL_RUNIC_ARMOR": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_MASTER_OF_QUAKES",
+     "HERO_SKILL_ELEMENTAL_OVERKILL"
+    ]
+   }
+  },
+  "HERO_SKILL_ABSOLUTE_PROTECTION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_RUNELORE",
+   "class": "Runemage",
+   "prereqs": {
+    "Runemage": [
+     "HERO_SKILL_PREPARATION",
+     "HERO_SKILL_RUNIC_ARMOR",
+     "HERO_SKILL_MAGIC_CUSHION"
+    ]
+   }
+  },
+  "HERO_SKILL_SNATCH": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_SCOUTING"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_DEMONIC_FIRE"
+    ],
+    "Ranger": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_DISGUISE_AND_RECKON"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Wizard": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Warlock": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Runemage": [
+     "HERO_SKILL_PATHFINDING",
+     "HERO_SKILL_SCOUTING"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_PATH_OF_WAR"
+    ]
+   }
+  },
+  "HERO_SKILL_MENTORING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_INTELLIGENCE",
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_INTELLIGENCE",
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Ranger": [
+     "HERO_SKILL_INTELLIGENCE",
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_INTELLIGENCE",
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Wizard": [
+     "HERO_SKILL_ACADEMY_AWARD"
+    ],
+    "Warlock": [
+     "HERO_SKILL_INTELLIGENCE",
+     "HERO_SKILL_SCHOLAR"
+    ],
+    "Runemage": [
+     "HERO_SKILL_INTELLIGENCE",
+     "HERO_SKILL_SCHOLAR"
+    ]
+   }
+  },
+  "HERO_SKILL_EMPATHY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_ENCOURAGE"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_DIPLOMACY",
+     "HERO_SKILL_MASTER_OF_SECRETS"
+    ],
+    "Ranger": [
+     "HERO_SKILL_DIPLOMACY"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_DIPLOMACY",
+     "HERO_SKILL_MASTER_OF_SECRETS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_DIPLOMACY",
+     "HERO_SKILL_MASTER_OF_SECRETS"
+    ],
+    "Warlock": [
+     "HERO_SKILL_DIPLOMACY",
+     "HERO_SKILL_MASTER_OF_SECRETS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_DIPLOMACY",
+     "HERO_SKILL_MASTER_OF_SECRETS"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_DIPLOMACY"
+    ]
+   }
+  },
+  "HERO_SKILL_PREPARATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_HOLD_GROUND",
+     "HERO_SKILL_TACTICS"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_HOLD_GROUND",
+     "HERO_SKILL_TACTICS"
+    ],
+    "Ranger": [
+     "HERO_SKILL_HOLD_GROUND",
+     "HERO_SKILL_TACTICS"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_HOLD_GROUND",
+     "HERO_SKILL_TACTICS"
+    ],
+    "Wizard": [
+     "HERO_SKILL_HOLD_GROUND",
+     "HERO_SKILL_TACTICS"
+    ],
+    "Warlock": [
+     "HERO_SKILL_HOLD_GROUND",
+     "HERO_SKILL_TACTICS"
+    ],
+    "Runemage": [
+     "HERO_SKILL_DEFENSIVE_FORMATION",
+     "HERO_SKILL_STRONG_RUNE"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_DEFEND_US_ALL",
+     "HERO_SKILL_TACTICS"
+    ]
+   }
+  },
+  "HERO_SKILL_MIGHT_OVER_MAGIC": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_DEMONIC_RAGE",
+   "class": "Barbarian",
+   "prereqs": {}
+  },
+  "HERO_SKILL_MEMORY_OF_OUR_BLOOD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_DEMONIC_RAGE",
+   "class": "Barbarian",
+   "prereqs": {}
+  },
+  "HERO_SKILL_POWERFULL_BLOW": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "class",
+   "skill": "HERO_SKILL_DEMONIC_RAGE",
+   "class": "Barbarian",
+   "prereqs": {}
+  },
+  "HERO_SKILL_ABSOLUTE_RAGE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "ultimate",
+   "skill": "HERO_SKILL_DEMONIC_RAGE",
+   "class": "Barbarian",
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_ENCOURAGE",
+     "HERO_SKILL_CRITICAL_STRIKE",
+     "HERO_SKILL_TRIPLE_CATAPULT"
+    ]
+   }
+  },
+  "HERO_SKILL_PATH_OF_WAR": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LOGISTICS",
+   "class": null,
+   "prereqs": {
+    "Knight": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "DemonLord": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Ranger": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Necromancer": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Wizard": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Warlock": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Runemage": [
+     "HERO_SKILL_PATHFINDING"
+    ],
+    "Barbarian": [
+     "HERO_SKILL_PATHFINDING"
+    ]
+   }
+  },
+  "HERO_SKILL_BATTLE_ELATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LEADERSHIP",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_RECRUITMENT",
+     "HERO_SKILL_MEMORY_OF_OUR_BLOOD"
+    ]
+   }
+  },
+  "HERO_SKILL_LUCK_OF_THE_BARBARIAN": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_LUCK",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_RESISTANCE"
+    ]
+   }
+  },
+  "HERO_SKILL_STUNNING_BLOW": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_OFFENCE",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_FRENZY",
+     "HERO_SKILL_POWERFULL_BLOW"
+    ]
+   }
+  },
+  "HERO_SKILL_DEFEND_US_ALL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_DEFENCE",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_TOUGHNESS"
+    ]
+   }
+  },
+  "HERO_SKILL_GOBLIN_SUPPORT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_WAR_MACHINES",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_CATAPULT"
+    ]
+   }
+  },
+  "HERO_SKILL_POWER_OF_BLOOD": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_BARBARIAN_LEARNING",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_WARCRY_LEARNING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_BARBARIAN_LEARNING",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_BODYBUILDING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_BARBARIAN_LEARNING",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_VOICE_TRAINING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_VOICE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_MIGHTY_VOICE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_VOICE",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_VOICE_TRAINING"
+    ]
+   }
+  },
+  "HERO_SKILL_VOICE_OF_RAGE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_VOICE",
+   "class": null,
+   "prereqs": {
+    "Barbarian": []
+   }
+  },
+  "HERO_SKILL_CORRUPT_DESTRUCTIVE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_WEAKEN_DESTRUCTIVE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_DETAIN_DESTRUCTIVE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_CORRUPT_DARK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_DARK_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_WEAKEN_DARK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_DARK_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_DETAIN_DARK": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_DARK_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_CORRUPT_LIGHT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_WEAKEN_LIGHT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_DETAIN_LIGHT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_CORRUPT_SUMMONING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_WEAKEN_SUMMONING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_DETAIN_SUMMONING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_SHATTER_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_DEATH_TO_NONEXISTENT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_MIGHT_OVER_MAGIC"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_ANCIENT_SMITHY": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_CORRUPT_DESTRUCTIVE",
+     "HERO_SKILL_MIGHT_OVER_MAGIC",
+     "HERO_SKILL_POWERFULL_BLOW"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_WEAKENING_STRIKE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_CORRUPT_DARK",
+     "HERO_SKILL_POWERFULL_BLOW"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_SOIL_BURN": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_DARK_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_CORRUPT_DARK"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_FOG_VEIL": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_SUMMONING_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_WEAKEN_SUMMONING"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_INTELLIGENCE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_BARBARIAN_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_WARCRY_LEARNING"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_MYSTICISM": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "standard",
+   "skill": "HERO_SKILL_VOICE",
+   "class": null,
+   "prereqs": {}
+  },
+  "HERO_SKILL_BARBARIAN_ELITE_CASTERS": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_CORRUPT_LIGHT"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_STORM_WIND": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_DETAIN_LIGHT"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_FIRE_PROTECTION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_LIGHT_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_MIGHT_OVER_MAGIC"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_SUN_FIRE": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_SHATTER_DESTRUCTIVE_MAGIC",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_CORRUPT_DESTRUCTIVE"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_DISTRACT": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_VOICE",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_MIGHTY_VOICE"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_DARK_REVELATION": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_BARBARIAN_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_BODYBUILDING"
+    ]
+   }
+  },
+  "HERO_SKILL_BARBARIAN_MENTORING": {
+   "name_de": "",
+   "desc_de": "",
+   "type": "special",
+   "skill": "HERO_SKILL_BARBARIAN_LEARNING",
+   "class": null,
+   "prereqs": {
+    "Barbarian": [
+     "HERO_SKILL_BARBARIAN_INTELLIGENCE"
+    ]
+   }
+  }
+ },
+ "class_probs": {
+  "Knight": {
+   "HERO_SKILL_LEADERSHIP": 15,
+   "HERO_SKILL_DEFENCE": 15,
+   "HERO_SKILL_TRAINING": 10,
+   "HERO_SKILL_WAR_MACHINES": 10,
+   "HERO_SKILL_OFFENCE": 10,
+   "HERO_SKILL_LOGISTICS": 8,
+   "HERO_SKILL_LIGHT_MAGIC": 8,
+   "HERO_SKILL_LUCK": 8,
+   "HERO_SKILL_DARK_MAGIC": 8,
+   "HERO_SKILL_SORCERY": 2,
+   "HERO_SKILL_DESTRUCTIVE_MAGIC": 2,
+   "HERO_SKILL_SUMMONING_MAGIC": 2,
+   "HERO_SKILL_LEARNING": 2
+  },
+  "Ranger": {
+   "HERO_SKILL_LOGISTICS": 15,
+   "HERO_SKILL_LUCK": 15,
+   "HERO_SKILL_AVENGER": 10,
+   "HERO_SKILL_LEARNING": 10,
+   "HERO_SKILL_DEFENCE": 10,
+   "HERO_SKILL_LEADERSHIP": 8,
+   "HERO_SKILL_SORCERY": 4,
+   "HERO_SKILL_LIGHT_MAGIC": 8,
+   "HERO_SKILL_DESTRUCTIVE_MAGIC": 8,
+   "HERO_SKILL_OFFENCE": 6,
+   "HERO_SKILL_WAR_MACHINES": 2,
+   "HERO_SKILL_DARK_MAGIC": 2,
+   "HERO_SKILL_SUMMONING_MAGIC": 2
+  },
+  "Wizard": {
+   "HERO_SKILL_LEARNING": 15,
+   "HERO_SKILL_SUMMONING_MAGIC": 15,
+   "HERO_SKILL_ARTIFICIER": 10,
+   "HERO_SKILL_SORCERY": 10,
+   "HERO_SKILL_LIGHT_MAGIC": 10,
+   "HERO_SKILL_WAR_MACHINES": 8,
+   "HERO_SKILL_LUCK": 8,
+   "HERO_SKILL_DESTRUCTIVE_MAGIC": 8,
+   "HERO_SKILL_DARK_MAGIC": 8,
+   "HERO_SKILL_LOGISTICS": 2,
+   "HERO_SKILL_LEADERSHIP": 2,
+   "HERO_SKILL_DEFENCE": 2,
+   "HERO_SKILL_OFFENCE": 2
+  },
+  "DemonLord": {
+   "HERO_SKILL_LOGISTICS": 15,
+   "HERO_SKILL_OFFENCE": 15,
+   "HERO_SKILL_GATING": 10,
+   "HERO_SKILL_WAR_MACHINES": 10,
+   "HERO_SKILL_DESTRUCTIVE_MAGIC": 10,
+   "HERO_SKILL_LUCK": 8,
+   "HERO_SKILL_DEFENCE": 8,
+   "HERO_SKILL_SORCERY": 8,
+   "HERO_SKILL_DARK_MAGIC": 8,
+   "HERO_SKILL_LEADERSHIP": 2,
+   "HERO_SKILL_LEARNING": 2,
+   "HERO_SKILL_LIGHT_MAGIC": 2,
+   "HERO_SKILL_SUMMONING_MAGIC": 2
+  },
+  "Necromancer": {
+   "HERO_SKILL_NECROMANCY": 15,
+   "HERO_SKILL_DARK_MAGIC": 15,
+   "HERO_SKILL_DEFENCE": 10,
+   "HERO_SKILL_SORCERY": 10,
+   "HERO_SKILL_SUMMONING_MAGIC": 10,
+   "HERO_SKILL_LOGISTICS": 8,
+   "HERO_SKILL_LEARNING": 8,
+   "HERO_SKILL_OFFENCE": 8,
+   "HERO_SKILL_DESTRUCTIVE_MAGIC": 8,
+   "HERO_SKILL_WAR_MACHINES": 2,
+   "HERO_SKILL_LEADERSHIP": 2,
+   "HERO_SKILL_LUCK": 2,
+   "HERO_SKILL_LIGHT_MAGIC": 2
+  },
+  "Warlock": {
+   "HERO_SKILL_OFFENCE": 15,
+   "HERO_SKILL_DESTRUCTIVE_MAGIC": 15,
+   "HERO_SKILL_INVOCATION": 10,
+   "HERO_SKILL_SORCERY": 10,
+   "HERO_SKILL_SUMMONING_MAGIC": 10,
+   "HERO_SKILL_LOGISTICS": 8,
+   "HERO_SKILL_WAR_MACHINES": 8,
+   "HERO_SKILL_LEARNING": 8,
+   "HERO_SKILL_LUCK": 8,
+   "HERO_SKILL_LEADERSHIP": 2,
+   "HERO_SKILL_DEFENCE": 2,
+   "HERO_SKILL_LIGHT_MAGIC": 2,
+   "HERO_SKILL_DARK_MAGIC": 2
+  },
+  "Runemage": {
+   "HERO_SKILL_WAR_MACHINES": 15,
+   "HERO_SKILL_DEFENCE": 15,
+   "HERO_SKILL_RUNELORE": 10,
+   "HERO_SKILL_DESTRUCTIVE_MAGIC": 10,
+   "HERO_SKILL_LEARNING": 8,
+   "HERO_SKILL_OFFENCE": 8,
+   "HERO_SKILL_LIGHT_MAGIC": 8,
+   "HERO_SKILL_LUCK": 8,
+   "HERO_SKILL_LEADERSHIP": 8,
+   "HERO_SKILL_SUMMONING_MAGIC": 4,
+   "HERO_SKILL_LOGISTICS": 2,
+   "HERO_SKILL_SORCERY": 2,
+   "HERO_SKILL_DARK_MAGIC": 2
+  },
+  "Barbarian": {
+   "HERO_SKILL_WAR_MACHINES": 8,
+   "HERO_SKILL_DEFENCE": 10,
+   "HERO_SKILL_DEMONIC_RAGE": 10,
+   "HERO_SKILL_SHATTER_DESTRUCTIVE_MAGIC": 5,
+   "HERO_SKILL_BARBARIAN_LEARNING": 2,
+   "HERO_SKILL_OFFENCE": 15,
+   "HERO_SKILL_SHATTER_LIGHT_MAGIC": 5,
+   "HERO_SKILL_LUCK": 8,
+   "HERO_SKILL_LEADERSHIP": 10,
+   "HERO_SKILL_SHATTER_SUMMONING_MAGIC": 5,
+   "HERO_SKILL_LOGISTICS": 15,
+   "HERO_SKILL_VOICE": 2,
+   "HERO_SKILL_SHATTER_DARK_MAGIC": 5
+  }
+ },
+ "attr_probs": {
+  "Knight": [
+   30,
+   45,
+   10,
+   15
+  ],
+  "Ranger": [
+   15,
+   45,
+   10,
+   30
+  ],
+  "Wizard": [
+   10,
+   15,
+   30,
+   45
+  ],
+  "DemonLord": [
+   45,
+   10,
+   15,
+   30
+  ],
+  "Necromancer": [
+   10,
+   30,
+   45,
+   15
+  ],
+  "Warlock": [
+   30,
+   10,
+   45,
+   15
+  ],
+  "Runemage": [
+   20,
+   30,
+   30,
+   20
+  ],
+  "Barbarian": [
+   45,
+   35,
+   5,
+   15
+  ]
+ },
+ "racial": {
+  "Knight": "HERO_SKILL_TRAINING",
+  "DemonLord": "HERO_SKILL_GATING",
+  "Necromancer": "HERO_SKILL_NECROMANCY",
+  "Ranger": "HERO_SKILL_AVENGER",
+  "Wizard": "HERO_SKILL_ARTIFICIER",
+  "Warlock": "HERO_SKILL_INVOCATION",
+  "Runemage": "HERO_SKILL_RUNELORE",
+  "Barbarian": "HERO_SKILL_DEMONIC_RAGE"
+ },
+ "ki_werte": {
+  "HERO_SKILL_LOGISTICS": {
+   "Haven": [
+    1000,
+    4000,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    4000,
+    3000
+   ],
+   "Academy": [
+    1000,
+    4000,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    4000,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    4000,
+    1000
+   ],
+   "Inferno": [
+    3000,
+    4000,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    4000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_WAR_MACHINES": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LEARNING": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    100
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LEADERSHIP": {
+   "Haven": [
+    3000,
+    3000,
+    3000
+   ],
+   "Sylvan": [
+    1000,
+    3000,
+    1000
+   ],
+   "Academy": [
+    100,
+    3000,
+    100
+   ],
+   "Dungeon": [
+    1000,
+    3000,
+    100
+   ],
+   "Necropolis": [
+    -1000,
+    1000,
+    -1000
+   ],
+   "Inferno": [
+    100,
+    1000,
+    100
+   ],
+   "Fortress": [
+    1000,
+    3000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LUCK": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    3000,
+    3000
+   ],
+   "Academy": [
+    100,
+    1000,
+    100
+   ],
+   "Dungeon": [
+    1000,
+    1000,
+    1000
+   ],
+   "Necropolis": [
+    100,
+    1000,
+    100
+   ],
+   "Inferno": [
+    1000,
+    3000,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    3000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_OFFENCE": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    4000,
+    1000,
+    3000
+   ],
+   "Academy": [
+    1000,
+    1000,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    1000,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    1000,
+    1000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEFENCE": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    1000,
+    1000
+   ],
+   "Dungeon": [
+    100,
+    100,
+    100
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    100
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SORCERY": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    4000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    4000,
+    3000,
+    4000
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    1000
+   ],
+   "Inferno": [
+    100,
+    100,
+    100
+   ],
+   "Fortress": [
+    3000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DESTRUCTIVE_MAGIC": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    4000,
+    3000,
+    4000
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    3000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DARK_MAGIC": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LIGHT_MAGIC": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    3000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    3000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SUMMONING_MAGIC": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    4000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    4000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_TRAINING": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    3000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_GATING": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_NECROMANCY": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    4000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_AVENGER": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ARTIFICIER": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_INVOCATION": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_PATHFINDING": {
+   "Haven": [
+    100,
+    1000,
+    100
+   ],
+   "Sylvan": [
+    100,
+    1000,
+    100
+   ],
+   "Academy": [
+    100,
+    1000,
+    100
+   ],
+   "Dungeon": [
+    100,
+    1000,
+    100
+   ],
+   "Necropolis": [
+    100,
+    1000,
+    100
+   ],
+   "Inferno": [
+    100,
+    1000,
+    100
+   ],
+   "Fortress": [
+    100,
+    1000,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FIRST_AID": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    100
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_BALLISTA": {
+   "Haven": [
+    3000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    0,
+    1000
+   ],
+   "Academy": [
+    3000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    3000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_INTELLIGENCE": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SCHOLAR": {
+   "Haven": [
+    0,
+    1000,
+    0
+   ],
+   "Sylvan": [
+    0,
+    1000,
+    0
+   ],
+   "Academy": [
+    0,
+    1000,
+    0
+   ],
+   "Dungeon": [
+    0,
+    1000,
+    0
+   ],
+   "Necropolis": [
+    0,
+    1000,
+    0
+   ],
+   "Inferno": [
+    0,
+    1000,
+    0
+   ],
+   "Fortress": [
+    0,
+    1000,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_EAGLE_EYE": {
+   "Haven": [
+    0,
+    100,
+    0
+   ],
+   "Sylvan": [
+    0,
+    100,
+    0
+   ],
+   "Academy": [
+    0,
+    100,
+    0
+   ],
+   "Dungeon": [
+    0,
+    100,
+    0
+   ],
+   "Necropolis": [
+    0,
+    100,
+    0
+   ],
+   "Inferno": [
+    0,
+    100,
+    0
+   ],
+   "Fortress": [
+    0,
+    100,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RECRUITMENT": {
+   "Haven": [
+    0,
+    3000,
+    0
+   ],
+   "Sylvan": [
+    0,
+    3000,
+    0
+   ],
+   "Academy": [
+    0,
+    3000,
+    0
+   ],
+   "Dungeon": [
+    0,
+    3000,
+    0
+   ],
+   "Necropolis": [
+    0,
+    3000,
+    0
+   ],
+   "Inferno": [
+    3000,
+    3000,
+    1000
+   ],
+   "Fortress": [
+    0,
+    3000,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ESTATES": {
+   "Haven": [
+    0,
+    4000,
+    0
+   ],
+   "Sylvan": [
+    0,
+    4000,
+    0
+   ],
+   "Academy": [
+    0,
+    4000,
+    0
+   ],
+   "Dungeon": [
+    0,
+    4000,
+    0
+   ],
+   "Necropolis": [
+    0,
+    4000,
+    0
+   ],
+   "Inferno": [
+    0,
+    4000,
+    0
+   ],
+   "Fortress": [
+    0,
+    4000,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DIPLOMACY": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RESISTANCE": {
+   "Haven": [
+    3000,
+    0,
+    100
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    100
+   ],
+   "Academy": [
+    1000,
+    0,
+    100
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    100
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    100
+   ],
+   "Inferno": [
+    3000,
+    0,
+    100
+   ],
+   "Fortress": [
+    1000,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LUCKY_STRIKE": {
+   "Haven": [
+    1000,
+    0,
+    100
+   ],
+   "Sylvan": [
+    4000,
+    1000,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    0,
+    100
+   ],
+   "Fortress": [
+    3000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FORTUNATE_ADVENTURER": {
+   "Haven": [
+    0,
+    3000,
+    1000
+   ],
+   "Sylvan": [
+    0,
+    3000,
+    1000
+   ],
+   "Academy": [
+    0,
+    3000,
+    1000
+   ],
+   "Dungeon": [
+    0,
+    3000,
+    1000
+   ],
+   "Necropolis": [
+    0,
+    3000,
+    1000
+   ],
+   "Inferno": [
+    0,
+    3000,
+    1000
+   ],
+   "Fortress": [
+    0,
+    3000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_TACTICS": {
+   "Haven": [
+    1000,
+    0,
+    100
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    100
+   ],
+   "Academy": [
+    1000,
+    0,
+    100
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    100
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ARCHERY": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    4000,
+    1000,
+    4000
+   ],
+   "Academy": [
+    4000,
+    100,
+    4000
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    100
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FRENZY": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    4000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    4000,
+    100,
+    100
+   ],
+   "Inferno": [
+    3000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_PROTECTION": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_EVASION": {
+   "Haven": [
+    3000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_TOUGHNESS": {
+   "Haven": [
+    3000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    4000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_WISDOM": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    1000,
+    1000,
+    1000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    1000,
+    1000,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    1000,
+    1000
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ARCANE_TRAINING": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    3000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_ICE": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    3000,
+    1000,
+    3000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_FIRE": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    3000,
+    1000,
+    3000
+   ],
+   "Necropolis": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    4000,
+    1000,
+    4000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_LIGHTNINGS": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    4000,
+    1000,
+    4000
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_CURSES": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    1000,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_MIND": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    1000,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_SICKNESS": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    1000,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_BLESSING": {
+   "Haven": [
+    3000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    1000,
+    3000
+   ],
+   "Academy": [
+    3000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    3000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_ABJURATION": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_WRATH": {
+   "Haven": [
+    3000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    1000,
+    3000
+   ],
+   "Academy": [
+    3000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    3000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_QUAKES": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_CREATURES": {
+   "Haven": [
+    100,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    100,
+    0,
+    1000
+   ],
+   "Academy": [
+    4000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    1000
+   ],
+   "Fortress": [
+    100,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MASTER_OF_ANIMATION": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_HOLY_CHARGE": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_PRAYER": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_EXPERT_TRAINER": {
+   "Haven": [
+    1000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_CONSUME_CORPSE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEMONIC_FIRE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEMONIC_STRIKE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RAISE_ARCHERS": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    4000,
+    3000,
+    4000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_NO_REST_FOR_THE_WICKED": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEATH_SCREAM": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MULTISHOT": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SNIPE_DEAD": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    3000,
+    1000,
+    4000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_IMBUE_ARROW": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MAGIC_BOND": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    3000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MELT_ARTIFACT": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    100,
+    100,
+    100
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MAGIC_MIRROR": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    3000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_EMPOWERED_SPELLS": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    4000,
+    1000,
+    4000
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DARK_RITUAL": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ELEMENTAL_VISION": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ROAD_HOME": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    1000,
+    1000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_TRIPLE_BALLISTA": {
+   "Haven": [
+    3000,
+    3000,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    3000,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ENCOURAGE": {
+   "Haven": [
+    4000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RETRIBUTION": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_HOLD_GROUND": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_GUARDIAN_ANGEL": {
+   "Haven": [
+    3000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ANCIENT_SMITHY": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_PARIAH": {
+   "Haven": [
+    0,
+    0,
+    100
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ABSOLUTE_CHARGE": {
+   "Haven": [
+    4000,
+    4000,
+    4000
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_QUICK_GATING": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    4000,
+    3000,
+    4000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_GATING_MASTERY": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    3000,
+    3000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_CRITICAL_GATING": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    3000,
+    3000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_CRITICAL_STRIKE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEMONIC_RETALIATION": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_EXPLODING_CORPSES": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEMONIC_FLAME": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    0,
+    3000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_WEAKENING_STRIKE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    0,
+    3000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FIRE_PROTECTION": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FIRE_AFFINITY": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ABSOLUTE_GATING": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    4000,
+    4000,
+    4000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEATH_TREAD": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LAST_AID": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    3000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LORD_OF_UNDEAD": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    4000,
+    3000,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_HERALD_OF_DEATH": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEAD_LUCK": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_CHILLING_STEEL": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_CHILLING_BONES": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SPELLPROOF_BONES": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEADLY_COLD": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SPIRIT_LINK": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    3000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_TWILIGHT": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_HAUNT_MINE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    3000,
+    4000,
+    4000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ABSOLUTE_FEAR": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    4000,
+    4000,
+    4000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DISGUISE_AND_RECKON": {
+   "Haven": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Sylvan": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Academy": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Dungeon": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Necropolis": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Inferno": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Fortress": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_IMBUE_BALLISTA": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_CUNNING_OF_THE_WOODS": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FOREST_GUARD_EMBLEM": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    100,
+    3000,
+    100
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ELVEN_LUCK": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    4000,
+    3000,
+    4000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FOREST_RAGE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LAST_STAND": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    1000,
+    1000
+   ],
+   "Academy": [
+    1000,
+    1000,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    1000,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    1000,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    1000,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    1000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SUN_FIRE": {
+   "Haven": [
+    1000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    3000
+   ],
+   "Academy": [
+    1000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SOIL_BURN": {
+   "Haven": [
+    1000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    3000
+   ],
+   "Academy": [
+    1000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_STORM_WIND": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FOG_VEIL": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ABSOLUTE_LUCK": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    4000,
+    4000,
+    4000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MARCH_OF_THE_MACHINES": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_REMOTE_CONTROL": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    3000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ACADEMY_AWARD": {
+   "Haven": [
+    0,
+    3000,
+    0
+   ],
+   "Sylvan": [
+    0,
+    3000,
+    0
+   ],
+   "Academy": [
+    0,
+    3000,
+    0
+   ],
+   "Dungeon": [
+    0,
+    3000,
+    0
+   ],
+   "Necropolis": [
+    0,
+    3000,
+    0
+   ],
+   "Inferno": [
+    0,
+    3000,
+    0
+   ],
+   "Fortress": [
+    0,
+    3000,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ARTIFICIAL_GLORY": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SPOILS_OF_WAR": {
+   "Haven": [
+    1000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    1000,
+    1000,
+    3000
+   ],
+   "Academy": [
+    1000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    1000,
+    3000
+   ],
+   "Necropolis": [
+    1000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    1000,
+    1000,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_WILDFIRE": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SEAL_OF_PROTECTION": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    100,
+    0,
+    100
+   ],
+   "Dungeon": [
+    100,
+    0,
+    100
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    100,
+    0,
+    100
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_COUNTERSPELL": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    3000,
+    0,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MAGIC_CUSHION": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SUPRESS_DARK": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SUPRESS_LIGHT": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_UNSUMMON": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ABSOLUTE_WIZARDY": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    4000,
+    4000,
+    4000
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_TELEPORT_ASSAULT": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    3000,
+    0,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    0,
+    3000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    3000,
+    0,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FAST_AND_FURIOUS": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_LUCKY_SPELLS": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    1000,
+    4000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    4000,
+    1000,
+    3000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    3000,
+    1000,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_POWER_OF_HASTE": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_POWER_OF_STONE": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_CHAOTIC_SPELLS": {
+   "Haven": [
+    100,
+    0,
+    100
+   ],
+   "Sylvan": [
+    100,
+    0,
+    100
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    3000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    100,
+    0,
+    100
+   ],
+   "Inferno": [
+    1000,
+    0,
+    100
+   ],
+   "Fortress": [
+    1000,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_PAYBACK": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ELITE_CASTERS": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ABSOLUTE_CHAINS": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    4000,
+    4000,
+    4000
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    0,
+    0
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RUNELORE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    4000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_STRONG_RUNE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_FINE_RUNE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_QUICKNESS_OF_MIND": {
+   "Haven": [
+    3000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    4000,
+    3000,
+    4000
+   ],
+   "Dungeon": [
+    4000,
+    3000,
+    4000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RUNIC_MACHINES": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_TAP_RUNES": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    100,
+    0,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RUNIC_ATTUNEMENT": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DWARVEN_LUCK": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_OFFENSIVE_FORMATION": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    3000,
+    0,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEFENSIVE_FORMATION": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    3000,
+    0,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DISTRACT": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    1000,
+    1000
+   ],
+   "Academy": [
+    1000,
+    1000,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    1000,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    1000,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    1000,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    1000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SET_AFIRE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SHRUG_DARKNESS": {
+   "Haven": [
+    100,
+    100,
+    100
+   ],
+   "Sylvan": [
+    100,
+    100,
+    100
+   ],
+   "Academy": [
+    100,
+    100,
+    100
+   ],
+   "Dungeon": [
+    100,
+    100,
+    100
+   ],
+   "Necropolis": [
+    100,
+    100,
+    100
+   ],
+   "Inferno": [
+    100,
+    100,
+    100
+   ],
+   "Fortress": [
+    100,
+    100,
+    100
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ETERNAL_LIGHT": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    1000,
+    1000
+   ],
+   "Academy": [
+    1000,
+    1000,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    1000,
+    1000
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    1000,
+    1000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_RUNIC_ARMOR": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    100,
+    1000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_ABSOLUTE_PROTECTION": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    4000,
+    4000,
+    4000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_SNATCH": {
+   "Haven": [
+    3000,
+    4000,
+    4000
+   ],
+   "Sylvan": [
+    3000,
+    4000,
+    4000
+   ],
+   "Academy": [
+    3000,
+    4000,
+    4000
+   ],
+   "Dungeon": [
+    3000,
+    4000,
+    4000
+   ],
+   "Necropolis": [
+    3000,
+    4000,
+    4000
+   ],
+   "Inferno": [
+    3000,
+    4000,
+    4000
+   ],
+   "Fortress": [
+    3000,
+    4000,
+    4000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_MENTORING": {
+   "Haven": [
+    3000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    1000
+   ],
+   "Academy": [
+    3000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_EMPATHY": {
+   "Haven": [
+    4000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    4000,
+    1000,
+    3000
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    4000,
+    1000,
+    3000
+   ],
+   "Necropolis": [
+    -1000,
+    -1000,
+    -1000
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    4000,
+    1000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_PREPARATION": {
+   "Haven": [
+    4000,
+    1000,
+    3000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    4000,
+    1000,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    4000,
+    1000,
+    3000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    4000,
+    3000,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_DEMONIC_RAGE": {
+   "Haven": [
+    0,
+    0,
+    0
+   ],
+   "Sylvan": [
+    0,
+    0,
+    0
+   ],
+   "Academy": [
+    0,
+    0,
+    0
+   ],
+   "Dungeon": [
+    0,
+    0,
+    0
+   ],
+   "Necropolis": [
+    0,
+    0,
+    0
+   ],
+   "Inferno": [
+    0,
+    0,
+    0
+   ],
+   "Fortress": [
+    0,
+    100,
+    0
+   ],
+   "Stronghold": [
+    4000,
+    100,
+    3000
+   ]
+  },
+  "HERO_SKILL_BARBARIAN_ELITE_CASTERS": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    3000
+   ],
+   "Academy": [
+    3000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_BARBARIAN_STORM_WIND": {
+   "Haven": [
+    1000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    1000
+   ],
+   "Academy": [
+    1000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_BARBARIAN_FIRE_PROTECTION": {
+   "Haven": [
+    1000,
+    0,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    0,
+    1000
+   ],
+   "Academy": [
+    1000,
+    0,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    0,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    0,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    0,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    0,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_BARBARIAN_SUN_FIRE": {
+   "Haven": [
+    1000,
+    100,
+    3000
+   ],
+   "Sylvan": [
+    1000,
+    100,
+    3000
+   ],
+   "Academy": [
+    1000,
+    100,
+    3000
+   ],
+   "Dungeon": [
+    1000,
+    100,
+    3000
+   ],
+   "Necropolis": [
+    1000,
+    100,
+    3000
+   ],
+   "Inferno": [
+    1000,
+    100,
+    3000
+   ],
+   "Fortress": [
+    1000,
+    100,
+    3000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_BARBARIAN_DISTRACT": {
+   "Haven": [
+    1000,
+    1000,
+    1000
+   ],
+   "Sylvan": [
+    1000,
+    1000,
+    1000
+   ],
+   "Academy": [
+    1000,
+    1000,
+    1000
+   ],
+   "Dungeon": [
+    1000,
+    1000,
+    1000
+   ],
+   "Necropolis": [
+    1000,
+    1000,
+    1000
+   ],
+   "Inferno": [
+    1000,
+    1000,
+    1000
+   ],
+   "Fortress": [
+    1000,
+    1000,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  },
+  "HERO_SKILL_BARBARIAN_MENTORING": {
+   "Haven": [
+    3000,
+    100,
+    1000
+   ],
+   "Sylvan": [
+    3000,
+    100,
+    1000
+   ],
+   "Academy": [
+    3000,
+    100,
+    1000
+   ],
+   "Dungeon": [
+    3000,
+    100,
+    1000
+   ],
+   "Necropolis": [
+    3000,
+    100,
+    1000
+   ],
+   "Inferno": [
+    3000,
+    100,
+    1000
+   ],
+   "Fortress": [
+    3000,
+    100,
+    1000
+   ],
+   "Stronghold": [
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

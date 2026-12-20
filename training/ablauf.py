@@ -416,6 +416,8 @@ def netz_einsetzen(ordner: Path, ziel: Path) -> str:
     """Setzt `laeufe/<name>/kampfnetz.json` nach `data/` – nur, wenn es auf dem Rückhalt besser ist als das vorhandene:
     seit L-210 auf `rueckhalt_gross`, sobald beide Berichte die Menge kennen, sonst auf dem alten `rueckhalt`."""
     neu = json.load(open(ordner / "kampfnetz.json", encoding="utf-8"))
+    # Der Zielordner (laeufe/export/) fehlt in einem frischen Klon: anlegen statt beim Schreiben abzustürzen (champ1)
+    ziel.parent.mkdir(parents=True, exist_ok=True)
     if ziel.is_file():
         alt = json.load(open(ziel, encoding="utf-8"))
         if not fassung_passt(alt, neu):

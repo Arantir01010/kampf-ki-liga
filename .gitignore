@@ -12,3 +12,5 @@ training/berichte/
 liga/.champion_vorher.json
 # Godot-Programm, falls jemand es ins Repo legt
 werkzeuge/godot/
+# Netz-Zwischenspeicher der Arbeiter (zentrale/)
+zentrale/.netze/

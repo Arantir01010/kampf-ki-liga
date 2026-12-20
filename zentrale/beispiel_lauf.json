@@ -1,0 +1,30 @@
+{
+ "_zweck": "Erster Aufschlag verteiltes Training (zentrale/) auf TanjaPC, 20./21.12.2026. Drei Linien teilen sich die Arbeiter; je Runde frisch gewürfelte Armeen, Lerner-Schritt auf der NVIDIA-Karte, Vorliga gegen den Champion auf zurückgehaltenen Armeen. Feste Endzeit 16 h nach Start inklusive Abschlussmessung.",
+ "name": "lauf2",
+ "start_netz": "kern/data/kampfnetz.json",
+ "stunden": 16,
+ "abschluss_min": 60,
+ "doppel_anteil": 0.03,
+ "lerner_python": "C:\\kampf-ki-lauf2\\gpu-venv\\Scripts\\python.exe",
+ "zip_ziel": "C:\\Users\\tanja\\OneDrive\\Desktop",
+ "frist_s": {"suchen": 3600, "messen": 1200},
+ "vorliga": {"paare": 256, "seeds": 2, "paare_je_paket": 8},
+ "abschluss_paare": 128,
+ "abschluss_seeds": 4,
+ "abschluss_gegner": ["wert", "gierig"],
+ "nachlauf": [
+  ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\kampf-ki-lauf2\\energie_zurueck.ps1"],
+  ["schtasks", "/delete", "/tn", "KampfKI-Lauf2", "/f"]
+ ],
+ "linien": {
+  "A": {"titel": "Standard (wie champ1, aber frische Armeen je Runde)", "k": 3, "m": 4, "anteil": 0.5,
+        "kaempfe_je_runde": 200, "kaempfe_je_paket": 5,
+        "lernen": {"marge": 0.5, "marge_rest": 0.15, "kl": 1.0, "lernrate": 3e-05, "epochen": 4}},
+  "B": {"titel": "Stärkere Suche (k=4, m=8)", "k": 4, "m": 8, "anteil": 0.5,
+        "kaempfe_je_runde": 75, "kaempfe_je_paket": 2,
+        "lernen": {"marge": 0.25, "marge_rest": 0.1, "kl": 1.0, "lernrate": 3e-05, "epochen": 4}},
+  "C": {"titel": "Heuristisch geführt: Zug der Regel-KI wert immer unter den Kandidaten", "k": 3, "m": 4, "anteil": 0.5,
+        "heuristik": "wert", "kaempfe_je_runde": 200, "kaempfe_je_paket": 5,
+        "lernen": {"marge": 0.5, "marge_rest": 0.15, "kl": 1.0, "lernrate": 3e-05, "epochen": 4}}
+ }
+}

@@ -238,7 +238,7 @@ class Steuerung:
                      "keim": keim + i, "kaempfe": kaempfe[i:i + je]}
             pid = self.lager.anlegen("suchen", name, runde, "suchen", netz_hash, daten, prio=0)
             if doppel_rng.random() < float(self.plan.get("doppel_anteil", 0.0)):
-                self.lager.anlegen("suchen", name, runde, "suchen", netz_hash, daten, prio=-1, doppel_von=pid)
+                self.lager.anlegen("suchen", name, runde, "suchen", netz_hash, daten, prio=0, doppel_von=pid)   # gleiche Reihe wie das Original, sonst nie vor dem Abschluss
 
     def messen_anlegen(self, linie: str, runde: int, zweck: str, netz_hash: str, gegner: str, paare: list[dict],
                        seeds: list[int], je: int, prio: int = 5) -> None:

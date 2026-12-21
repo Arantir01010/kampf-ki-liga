@@ -4098,8 +4098,24 @@ func ausspielen(entscheider: Callable, rng: RandomNumberGenerator,
 	if not taktik_nachspielen(rng): atb.start(true)     # K-890: die Taktikphase der Szene würfelt die Leiste vorher
 	startaufstellung_spezialisierung()     # R-130
 	kampf_beginn(rng)                      # R-130: bis dahin riefen nur die Tests den Kampfbeginn
-	var aktionen := 0
-	while aktionen < max_aktionen:
+	return ausspielen_ab(entscheider, rng, max_aktionen, held_entscheider, 0, null)
+
+
+## Zustand sichern (Kampfserver "sichern"/"laden"): die Zahl der Aktionen der laufenden Schleife von `ausspielen_ab` --
+## sie gehört zum Kampfzustand, sobald ein Kampf mitten in einer Entscheidung kopiert und fortgesetzt wird.
+var aktionen_bisher := 0
+
+
+## Die Schleife von `ausspielen` ab `aktionen` (ohne Kampfbeginn). `fortsetzen` (ein Stapel oder null): der Kampf wurde
+## mitten in der Entscheidung dieses Stapels gesichert (lernen/zustand_kopie.gd) -- dann beginnt die Schleife mit dessen
+## Wahl und dem Rest seines Zuges. Bis dorthin hat der Zug nichts gewürfelt und nichts verändert (`_stapel_wahl` fragt
+## zuerst den Entscheider), deshalb ist die Fortsetzung derselbe Kampf wie ohne Unterbrechung.
+func ausspielen_ab(entscheider: Callable, rng: RandomNumberGenerator, max_aktionen: int,
+		held_entscheider: Callable, aktionen: int, fortsetzen) -> Dictionary:
+	aktionen_bisher = aktionen
+	if fortsetzen != null:
+		_stapel_zug_rest(fortsetzen, entscheider, rng)
+	while aktionen < max_aktionen and (fortsetzen == null or rueckzug.is_empty()):   # Rückzug: wie das `break` am Zugende
 		for seite in [0, 1]: einspringen(seite, kreaturen)     # K-230: im Duell 3x3 tritt die nächste Armee an
 		if skript_sieger >= 0: break                          # R-490: Finish(seite)
 		if atb.sides_alive().size() < 2:
@@ -4117,6 +4133,7 @@ func ausspielen(entscheider: Callable, rng: RandomNumberGenerator,
 		if c == null: break
 		spur_zug(str(c.id), rng)               # K-890
 		aktionen += 1
+		aktionen_bisher = aktionen
 		if c.is_hero:
 			if held_zug_skript(int(c.side)):                  # R-490: AttackerHeroMove/DefenderHeroMove
 				atb.end_action(c, "normal")
@@ -4177,24 +4194,7 @@ func ausspielen(entscheider: Callable, rng: RandomNumberGenerator,
 		if not stapel.any(func(o): return o.lebt and o.seite != s.seite): break
 		# K-150: jede Entscheidung geht durch `_entscheidung` -- aufgezeichnet oder aus dem Protokoll gelesen. K-890: dieselbe
 		# Wahl wie in der Szene, samt Maschinen, Stock, Raserei, „auto“, Rune und Rückzug (`_stapel_wahl`).
-		var w := _stapel_wahl(s, entscheider, rng)
-		var art := str(w.get("art", "verteidigen"))
-		if art == "rueckzug":
-			rueckzug = {"seite": s.seite, "weise": str(w.get("weise", Rules_Flucht.FLUCHT))}
-			break
-		# K-910: ausführen tut `stapel_ausfuehren` -- dieselbe Funktion wie in der Szene (`combat.gd _wahl_ausfuehren`).
-		var r := stapel_ausfuehren(s, w, rng)
-		while bool(r.get("offen", false)):
-			# K-560: die Herbeirufung misslang. In der Szene wählt ein Mensch neu (dann steht seine nächste Wahl im
-			# Protokoll), sonst verteidigt der Stapel.
-			if wiedergabe != null and wiedergabe.naechster_akteur() == str(s.id):
-				w = _stapel_wahl(s, entscheider, rng)
-				if str(w.get("art", "")) == "rueckzug":
-					rueckzug = {"seite": s.seite, "weise": str(w.get("weise", Rules_Flucht.FLUCHT))}
-					break
-				r = stapel_ausfuehren(s, w, rng)
-			else:
-				r = stapel_ausfuehren(s, {"art": "verteidigen"}, rng)
+		_stapel_zug_rest(s, entscheider, rng)
 		if not rueckzug.is_empty(): break
 	var erg := ergebnis(aktionen, aktionen >= max_aktionen)
 	if not rueckzug.is_empty():                           # K-890: wer sich zurückzieht, hat verloren
@@ -4202,6 +4202,28 @@ func ausspielen(entscheider: Callable, rng: RandomNumberGenerator,
 		erg["sieger"] = 1 - int(rueckzug.seite)
 	if protokoll != null: protokoll.abschliessen(erg)   # K-150
 	return erg
+
+
+## Der Zug eines Stapels ab seiner Wahl (aus `ausspielen_ab`): wählen, ausführen; ein Rückzug steht danach in `rueckzug`.
+func _stapel_zug_rest(s: Stapel, entscheider: Callable, rng: RandomNumberGenerator) -> void:
+	var w := _stapel_wahl(s, entscheider, rng)
+	var art := str(w.get("art", "verteidigen"))
+	if art == "rueckzug":
+		rueckzug = {"seite": s.seite, "weise": str(w.get("weise", Rules_Flucht.FLUCHT))}
+		return
+	# K-910: ausführen tut `stapel_ausfuehren` -- dieselbe Funktion wie in der Szene (`combat.gd _wahl_ausfuehren`).
+	var r := stapel_ausfuehren(s, w, rng)
+	while bool(r.get("offen", false)):
+		# K-560: die Herbeirufung misslang. In der Szene wählt ein Mensch neu (dann steht seine nächste Wahl im
+		# Protokoll), sonst verteidigt der Stapel.
+		if wiedergabe != null and wiedergabe.naechster_akteur() == str(s.id):
+			w = _stapel_wahl(s, entscheider, rng)
+			if str(w.get("art", "")) == "rueckzug":
+				rueckzug = {"seite": s.seite, "weise": str(w.get("weise", Rules_Flucht.FLUCHT))}
+				return
+			r = stapel_ausfuehren(s, w, rng)
+		else:
+			r = stapel_ausfuehren(s, {"art": "verteidigen"}, rng)
 
 
 ## T-960: Das Verlustbuch -- wer wen tötete, je Seite des Verursachers: {seite: {key: anzahl}}, dazu die Erfahrung daraus

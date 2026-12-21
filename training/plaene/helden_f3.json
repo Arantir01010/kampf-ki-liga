@@ -1,0 +1,210 @@
+{
+ "_zweck": "Helden-Stufe 3 (21.12.2026): das erste Stapelnetz in Beobachtung Fassung 3 (993 Zahlen: Held, Zauberbuch, Mana, Effekte, Kriegsmaschinen; docs/helden/stufe2.md) auf Kämpfen mit vollen Helden. Gleich wie l290_a (Stapelnetz, PPO, Expertenschleife, dieselben Schranken), nur: (1) \"beobachtung\": 3 für alle Stufen und Unterprozesse (ablauf.beobachtung_setzen setzt KAMPF_BEOBACHTUNG); (2) der Armeewürfel von Sammeln, PPO und Expertenschleife nimmt den Heldenwürfel aus Stufe 1 (\"helden\": true): in 80 % der Kämpfe beide Seiten mit benanntem Helden, Stufe 1 bis 20 mit Aufstieg, Gilde, Zaubern, Artefakten und Maschinen, davon 30 % gleich stark – so lernt das Netz Kämpfe mit und ohne Helden, wie die Liga sie seit Saison 2 misst (docs/REGELN.md); ohne Köder und ohne den Probenausschluss aus L-290 (koeder_messen.py fehlt im Repo); (3) Abnahme-Schranke gewichte bis 149 999: das Netz des Ports hat in Fassung 3 122 328 Gewichte, Export und Liga erlauben für Fassung 3 bis 150 000 (Stufe 2). Achtung: Gegenprobe, Nachahmer, PPO-Verlauf und Abnahme messen auf den festen Prüfarmeen und rueckhalt_gross, also ohne Helden; die Heldenstärke misst erst die Liga (Heldenmenge). Frage: hält das F3-Netz auf rueckhalt_gross die Latte und schlägt es in der Liga den Champion (Fassung 2) auf beiden Mengen?",
+ "_aendern": "Schranken, Messgrößen und Seeds ändert nur eine eigene Aufgabe mit staerke: stark – mit Begründung in ihrer Umsetzung und neuer Prüfsumme in tests/test_ablauf.py (F3PLAENE). Eine Schranke, die fällt, ist ein Befund (ABLAUF.md, Abschnitt 5), kein Hindernis.",
+ "beobachtung": 3,
+ "netz": "stapel",
+ "armeen": {
+  "helden": true,
+  "helden_anteil": 0.8,
+  "helden_gleich": 0.3
+ },
+ "umgebung": {
+  "pytest": true
+ },
+ "sammeln": {
+  "proben": 400000,
+  "prozesse": 8,
+  "epsilon": 0.1
+ },
+ "vortraining": {
+  "epochen": 40,
+  "lernrate_vor": 0.001
+ },
+ "ppo": {
+  "schritte": 8000000,
+  "envs": 32,
+  "gegner": "wert",
+  "lernrate": 0.0001,
+  "n_schritte": 512,
+  "stapel": 512,
+  "epochen_ppo": 4,
+  "entropie": 0.003,
+  "clip": 0.2,
+  "ziel_kl": 0.03,
+  "bewerten_alle": 500000,
+  "pruef_seeds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sammeln": "frei"
+ },
+ "experte": {
+  "runden": 4,
+  "kaempfe": 1000,
+  "anteil": 0.5,
+  "k": 3,
+  "m": 8,
+  "prozesse": 12,
+  "lernen": {
+   "ab": "start",
+   "marge": 0.25,
+   "marge_rest": 99,
+   "kl": 1.0,
+   "lernrate": 3e-05,
+   "epochen": 4,
+   "stapel": 256
+  }
+ },
+ "abnahme": {
+  "gegner": [
+   "wert",
+   "gierig"
+  ],
+  "seeds_je_paar": 0,
+  "lagen_nachrechnen": 2000,
+  "mengen": [
+   "training",
+   "rueckhalt",
+   "rueckhalt_gross"
+  ],
+  "freigabe_mengen": [
+   "training",
+   "rueckhalt_gross"
+  ]
+ },
+ "latte": {
+  "siegquote": 0.6,
+  "besser_als_lehrer": "2sigma",
+  "quelle": "0,60: Abnahme von L-040 (MMAI erreichte 72 % gegen die eingebaute KI von VCMI [Recherche 20.09.2026]); 2sigma: je zählender Menge 50 % plus zwei Standardabweichungen ihrer Kämpfezahl [Rechnung: 0,5 + 2·sqrt(0,25/N); training 528 Kämpfe → 54,4 %, rueckhalt_gross 1024 → 53,1 %; bis L-210 fest 0,545 bei 512 Kämpfen des alten Rückhalts]"
+ },
+ "schranken": {
+  "gegenprobe": {
+   "lehrer_siegquote": {
+    "art": "bereich",
+    "grenze": [
+     0.42,
+     0.58
+    ],
+    "quelle": "[Messung 21.09.2026] Lehrer über Nummern gegen wert: 48,3 % auf 528 Kämpfen (training), 52,9 % auf 512 (rueckhalt); Bereich = 50 % ± 8 Punkte",
+    "bedeutung": "Misst der Harness richtig, spielt 'wert über Nummern' gegen 'wert' etwa ausgeglichen. Liegt der Wert außerhalb, stimmt die Messung nicht – dann ist jede spätere Siegquote wertlos."
+   },
+   "zufall_siegquote": {
+    "art": "max",
+    "grenze": 0.12,
+    "quelle": "[Messung 21.09.2026] Zufall gegen wert: 5,1 % (training), 3,9 % (rueckhalt)",
+    "bedeutung": "Gewinnt der Zufall oft, prüft der Gegner nicht mehr oder die Maske lässt Unsinn zu."
+   },
+   "ungueltig": {
+    "art": "max",
+    "grenze": 0,
+    "quelle": "L-030: 1000 Zufallskämpfe, 0 ungültige Aktionen",
+    "bedeutung": "Die Maske ist exakt; eine ungültige Aktion heißt, Maske und Kern laufen auseinander."
+   }
+  },
+  "sammeln": {
+   "zuege_anteil": {
+    "art": "min",
+    "grenze": 0.99,
+    "quelle": "Plan: proben",
+    "bedeutung": "Die Lehrerdaten sind vollständig."
+   },
+   "haenger_je_million": {
+    "art": "max",
+    "grenze": 20,
+    "quelle": "[Messung 21.09.2026] 0 Hänger in 400 000 Zügen beim Sammeln und in 667 234 Zügen der Hängersuche; 1 Hänger in den ersten rund 100 000 Zügen des ersten PPO-Laufs",
+    "bedeutung": "Einzelne Hänger übersteht der Lauf (Fallakte, Neustart). Häufen sie sich, ist der Kern krank – dann erst den Kern heilen."
+   }
+  },
+  "vortraining": {
+   "uebereinstimmung": {
+    "art": "min",
+    "grenze": 0.7,
+    "quelle": "[Messung 21.09.2026] 77,0 % nach 40 Epochen auf 400 000 Zügen (74,8 % nach 15 Epochen ohne Abklingplan)",
+    "bedeutung": "Das Netz ahmt den Lehrer nach. Darunter hat es die Daten nicht gelernt (zu wenige Züge, falsches Netz, Fehler in Maske oder Nummern)."
+   },
+   "nachahmer_siegquote": {
+    "art": "min",
+    "grenze": 0.38,
+    "quelle": "[Messung 21.09.2026] 46,4 % auf 192 Kämpfen (Standardabweichung 3,6 Punkte); Lehrer über Nummern: 48,3 %",
+    "bedeutung": "Der Nachahmer spielt fast wie der Lehrer – von hier aus kann PPO verbessern statt erst kämpfen zu lernen."
+   }
+  },
+  "ppo": {
+   "schritte_anteil": {
+    "art": "min",
+    "grenze": 1.0,
+    "quelle": "Plan: schritte",
+    "bedeutung": "Der Lauf ist zu Ende gelaufen (sonst: denselben Befehl noch einmal, er setzt fort)."
+   },
+   "haenger_je_million": {
+    "art": "max",
+    "grenze": 20,
+    "quelle": "wie beim Sammeln",
+    "bedeutung": "wie beim Sammeln"
+   },
+   "abbrueche_anteil": {
+    "art": "max",
+    "grenze": 0.1,
+    "quelle": "[Messung 21.09.2026] Nachahmer: 0 Abbrüche in 192 Kämpfen; Zufall: 21 in 528",
+    "bedeutung": "Eine Politik, die Kämpfe bis zur Reißleine verschleppt, ist entartet – ihre Siegquote sagt nichts."
+   }
+  },
+  "experte": {
+   "runden_anteil": {
+    "art": "min",
+    "grenze": 1.0,
+    "quelle": "Plan: experte.runden",
+    "bedeutung": "Alle Runden der Expertenschleife liefen zu Ende (sonst: derselbe Befehl setzt fort)."
+   },
+   "suchzuege_je_kampf": {
+    "art": "min",
+    "grenze": 3.0,
+    "quelle": "[Messung 25.09.2026, L-230] 9,9 und 9,7 Suchzüge je Kampf bei Anteil 0,5",
+    "bedeutung": "Die Suche lief an genug Entscheidungen; darunter stimmt Anteil oder Kampfserver nicht."
+   },
+   "anders_anteil": {
+    "art": "bereich",
+    "grenze": [
+     0.1,
+     0.7
+    ],
+    "quelle": "[Messung 25.09.2026, L-230] 41 % und 42 % der Suchzüge anders als das Netz",
+    "bedeutung": "Die Suche findet andere Züge, aber nicht fast immer – sonst sucht sie ohne frische Würfel oder das Netz ist kaputt."
+   }
+  },
+  "abnahme": {
+   "kaempfe_je_menge": {
+    "art": "min",
+    "grenze": 500,
+    "quelle": "Abnahme von L-040: 500 Kämpfe",
+    "bedeutung": "Keine Siegquote ohne genug Kämpfe (INV-3)."
+   },
+   "ungueltig": {
+    "art": "max",
+    "grenze": 0,
+    "quelle": "wie bei der Gegenprobe",
+    "bedeutung": "wie bei der Gegenprobe"
+   },
+   "nachgerechnet_anteil": {
+    "art": "min",
+    "grenze": 0.999,
+    "quelle": "[Messung 21.09.2026] 1500 von 1500 Lagen gleich",
+    "bedeutung": "Die ausgeschriebene Datei spielt wie das Modell – sonst bekäme der Port ein anderes Netz als das gemessene."
+   },
+   "gewichte": {
+    "art": "max",
+    "grenze": 149999,
+    "quelle": "Helden-Stufe 2: Fassung 3 hat 122 328 Gewichte (h 64, c 112); Grenze von Export (export_kampfnetz.py) und Liga (einreichung_pruefen.py) für Fassung 3: unter 150 000. Fassung 2 bleibt bei L-080 (unter 100 000).",
+    "bedeutung": "Das Netz bleibt unter der Grenze, die Export und Liga für Fassung 3 setzen."
+   },
+   "plan_unveraendert": {
+    "art": "min",
+    "grenze": 1,
+    "quelle": "Prüfsumme der Plandatei je Stufe im Bericht",
+    "bedeutung": "Alle Stufen liefen mit demselben Plan; niemand hat zwischendurch eine Schranke verschoben."
+   }
+  }
+ }
+}

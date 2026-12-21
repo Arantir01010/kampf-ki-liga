@@ -64,6 +64,10 @@ python liga/liga.py einreichungen/<dein-name>/<netzname>
 Die lokale Liga nimmt einen öffentlichen Startwert. Das Ergebnis ist nur ein Hinweis; gezählt wird die Messung auf
 GitHub mit verdeckten Armeen. Ein Netz, das lokal deutlich verliert, gewinnt dort fast nie.
 
+Seit Saison 2 misst die Liga auf zwei Mengen: ohne Helden und mit Helden auf beiden Seiten (docs/REGELN.md). Ein Netz
+muss auf beiden bestehen. Ein Netz in Beobachtung Fassung 3 sieht den Helden selbst (docs/helden/stufe2.md). Für einen
+schnellen Vortest ohne Heldenmenge: `--helden-paare 0` (zählt nie).
+
 ## 4. Einreichen
 
 1. Ordner `einreichungen/<dein-github-name>/<netzname>/` mit genau diesen Dateien:

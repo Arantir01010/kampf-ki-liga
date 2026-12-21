@@ -31,11 +31,27 @@ sich später fremden Rechnern trauen, ohne alles doppelt zu rechnen.
 
 ## Runden je Linie
 
-1. Suchpakete auf frisch gewürfelten Armeen (Keim aus Lauf, Linie, Runde – keine festen Trainingspaare).
-2. Lerner-Schritt vom Champion aus auf allen Suchzügen der Linie (hartes Ziel mit Marge, KL zum Champion).
-3. Vorliga: das neue Netz gegen den Champion und gegen `wert` auf zurückgehaltenen, gewürfelten Armeen. Es wird das
-   beste der Linie, wenn es gegen den Champion mehr Punkte holt als das bisherige beste und gegen `wert` höchstens 3
-   Punkte schlechter ist als der Champion. Die nächste Runde sucht mit dem besten Netz der Linie.
+1. **Suchen:** Suchpakete auf frisch gewürfelten Armeen (Keim aus Lauf, Linie, Runde – keine festen Trainingspaare).
+   Gesucht wird mit dem letzten Stand der Linie (`suche_mit: "letztes"`, Vorgabe) oder mit ihrem besten Netz.
+2. **Lernen:** Lerner-Schritt vom *letzten Stand der Linie* aus (nicht mehr vom Champion) auf den Suchzügen der
+   letzten `lernen.daten_runden` Runden (Vorgabe 2). Die KL-Bindung gilt zum Startnetz des Schritts, also bleibt jeder
+   Schritt klein, die Linie kann sich aber über viele Runden weit vom Champion entfernen. Der Abstand zum Champion
+   (relative Gewichtsdistanz wie bei der Fast-Kopie-Prüfung der Liga) steht im Protokoll und im Bericht.
+3. **Auswahl:** auf einer *frischen* Menge zurückgehaltener Armeen (eigener Keim je Linie und Runde) gegen das
+   bisher beste Netz der Linie, dazu gepaart gegen `wert` (neu gegen bestes). Weiter, wenn die untere 95-%-Grenze der
+   Elo-Differenz über 0 liegt und `wert` höchstens `gegenprobe_toleranz` (Vorgabe 0,03) schlechter ist.
+4. **Bestätigung:** eine *zweite* frische Menge gegen das beste Netz. Behalten wird nur, wenn auch hier mehr als die
+   Hälfte der Punkte geholt werden und die untere Grenze über beide Mengen zusammen über 0 liegt. So schlägt der
+   Auswahlfehler aus Lauf 2 (Vorliga +13 Elo, Liga ±0) nicht mehr durch.
+
+Mit `weiter_von: "letztes"` (Vorgabe) lernt die Linie auch dann vom neuen Stand weiter, wenn er nicht behalten wurde;
+`"bestes"` springt zurück auf das beste Netz.
+
+**Zeit nutzen:** Passt eine volle Runde nicht mehr vor den Abschluss, wird die letzte Runde auf die Restzeit gekürzt
+(nach der gemessenen Dauer der vorigen Runde), mindestens auf `kleinste_runde` (Vorgabe 0,25) der vollen Größe.
+
+**Fristen:** Die Frist eines Pakets ist das Vierfache des Medians der letzten 30 gemessenen Dauern gleicher Art und
+Linie (10 min bis 4 h), bis 5 Messungen da sind gilt `frist_s`. Jede Neuvergabe verlängert die Frist.
 
 Mehrere **Linien** teilen sich die Arbeiter, z. B. A = Standardsuche, B = stärkere Suche (größeres k, m),
 C = heuristisch geführt (`"heuristik": "wert"`: der Zug der Regel-KI kommt immer unter die Kandidaten; die Suche
@@ -54,12 +70,47 @@ powershell -ExecutionPolicy Bypass -File zentrale\start.ps1 -Lauf C:\kampf-ki-la
 Invoke-RestMethod http://127.0.0.1:8765/stand | ConvertTo-Json -Depth 6
 ```
 
-Ein weiterer Rechner im Netz (später): Dienst mit `--adresse 0.0.0.0 --geheim <wort>` starten, auf dem alten Rechner
-nur Repo, Python mit `numpy gymnasium` und Godot 4.7.2, dann
-`python zentrale/arbeiter.py --dienst http://<zentrale>:8765 --geheim <wort>`.
+## Arbeiter auf einem anderen Rechner einrichten
+
+Ein Arbeiter braucht nur **Python 3.11+ mit NumPy und gymnasium** und **Godot 4.7.2** (Konsolenfassung), kein
+PyTorch, keine Grafikkarte, keine Spieldateien. Er hält eine Verbindung zum Dienst und belegt einen Prozessorkern.
+
+Auf der Zentrale den Dienst im Netz erreichbar starten (nur im eigenen Heimnetz, nicht ins offene Internet):
+
+```powershell
+python zentrale\dienst.py --lauf C:\kampf-ki-lauf3 --adresse 0.0.0.0 --port 8765 --geheim <wort>
+```
+
+**Windows** (PowerShell):
+
+```powershell
+git clone https://github.com/Arantir01010/kampf-ki-liga; cd kampf-ki-liga
+py -3 -m venv .arbeiter; .arbeiter\Scripts\pip install numpy gymnasium
+# Godot 4.7.2 (Windows, 64 bit) von godotengine.org entpacken, dann:
+$env:KAMPFKERN_GODOT = "C:\godot\Godot_v4.7.2-stable_win64_console.exe"; $env:PYTHONUTF8 = "1"
+.arbeiter\Scripts\python zentrale\arbeiter.py --dienst http://<zentrale>:8765 --geheim <wort> --name buero1
+```
+
+**Linux** (bash):
+
+```bash
+git clone https://github.com/Arantir01010/kampf-ki-liga && cd kampf-ki-liga
+python3 -m venv .arbeiter && .arbeiter/bin/pip install numpy gymnasium
+# Godot 4.7.2 (Linux x86_64) entpacken und ausführbar machen, dann:
+export KAMPFKERN_GODOT=$HOME/godot/Godot_v4.7.2-stable_linux.x86_64
+.arbeiter/bin/python zentrale/arbeiter.py --dienst http://<zentrale>:8765 --geheim <wort> --name keller1
+```
+
+Mehrere Arbeiter auf einem Rechner: denselben Befehl mehrmals mit verschiedenen `--name` starten, höchstens einen je
+Kern. Der Arbeiter holt das jeweils aktuelle Netz selbst über `/netz/<hash>` und endet, wenn der Dienst `ende` meldet.
+Ein langsamer Rechner schadet nicht: seine Pakete brauchen länger, die Frist richtet sich nach den gemessenen Dauern,
+und ein liegengebliebenes Paket wird neu vergeben. Die Doppelprüfung vergleicht seine Ergebnisse bitgenau mit denen
+eines anderen Arbeiters.
 
 Wichtige Felder von `lauf.json`: `stunden`, `abschluss_min`, `linien` (je Linie `k`, `m`, `anteil`, `heuristik`,
-`kaempfe_je_runde`, `kaempfe_je_paket`, `lernen`), `vorliga` (`paare`, `seeds`), `lerner_python` (z. B. eine eigene
+`kaempfe_je_runde`, `kaempfe_je_paket`, `lernen` mit `marge`, `marge_rest`, `kl`, `lernrate`, `epochen`,
+`daten_runden`), `vorliga` (`paare`, `seeds`, `paare_je_paket`; Größe je Auswahl- und Bestätigungsmenge),
+`weiter_von`, `suche_mit`, `kleinste_runde`, `gegenprobe_toleranz`, `lerner_python` (z. B. eine eigene
 Umgebung mit PyTorch für CUDA), `doppel_anteil`, `frist_s`, `nachlauf`.
 
 ## Grenzen des Prototyps

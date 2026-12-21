@@ -37,4 +37,13 @@ F PFSP weich.
 
 ## Zustand sichern / Bitgleichheit über CPUs
 
-folgt (eigener Zweig)
+Eingebaut, siehe [zustand.md](zustand.md) und [bitgleich.md](bitgleich.md).
+
+- **Zustand sichern:** Der Kampfserver kann einen laufenden Kampf sichern und laden (`sichern`, `laden`,
+  `freigeben`). Die Suche nutzt das mit dem Schalter `zustand`; die Vorgabe ist aus, bis alle Arbeiter den neuen Kern
+  haben. Das Ergebnis ist bitgleich zum Nachspielen: 0 Abweichungen in 1238 Fortsetzungen im Kern und in 1000
+  Ausspielungen über die Umgebung, mit Fassung 2 und Fassung 3, mit Helden. Ein Suchpaket ist damit etwa 1,9-mal
+  schneller (Fassung 2: 180 s → 97 s, Fassung 3: 173 s → 91 s).
+- **Bitgleichheit über CPUs:** `werkzeuge/bitgleich.py` rechnet in etwa 30 s eine feste Prüfmenge und gibt eine
+  Prüfsumme aus. Ein neuer Arbeitsrechner vergleicht sie vor der ersten Teilnahme mit
+  `docs/helden/bitgleich_referenz.json`. Der Vergleich mit einem zweiten Rechner steht noch aus.

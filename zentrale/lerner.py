@@ -4,7 +4,8 @@
 
 Wie `training/expertenschleife.py lernen` (hartes Ziel): Ziel ist der gesuchte Zug, wenn er in der Siegquote um
 `--marge` vorn liegt (oder bei gleicher Siegquote im Restwert um `--marge-rest`), sonst der Zug des Netzes; dazu die
-Nähe zum Startnetz (KL, Gewicht `--kl`). Gelernt wird direkt auf dem Stapelnetz des Dokuments (nur der Politikteil,
+Nähe zum Startnetz (KL, Gewicht `--kl`). Startnetz ist in `zentrale/` der letzte Stand der Linie (fortlaufendes Lernen);
+`--champion` protokolliert den Gewichtsabstand zum Champion (die Liga lehnt unter 1 % als Beinahe-Kopie ab). Gelernt wird direkt auf dem Stapelnetz des Dokuments (nur der Politikteil,
 den das Spiel rechnet) – ohne MaskablePPO-Datei. `--geraet auto` nimmt die NVIDIA-Karte, wenn PyTorch sie sieht.
 """
 from __future__ import annotations
@@ -38,6 +39,17 @@ def ziele_bauen(d: dict, marge: float, marge_rest: float) -> tuple[np.ndarray, i
             ziel[i] = best
             besser += 1
     return ziel, besser
+
+
+def gewichte(doc: dict) -> np.ndarray:
+    return np.concatenate([np.asarray(s[k], np.float64) for name in sorted(doc["module"]) for s in doc["module"][name]
+                           for k in ("w", "b")])
+
+
+def abstand(doc: dict, bezug: dict) -> float:
+    """Relativer Gewichtsabstand wie in liga/einreichung_pruefen.kopie_von (unter 0,01 gilt dort als Beinahe-Kopie)."""
+    w, v = gewichte(doc), gewichte(bezug)
+    return float(np.linalg.norm(w - v) / max(1e-9, np.linalg.norm(v)))
 
 
 def lernen(a: argparse.Namespace) -> dict:
@@ -113,7 +125,12 @@ def lernen(a: argparse.Namespace) -> dict:
     tmp.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     tmp.replace(a.ausgabe)
     ergebnis = {"suchzuege": n, "ziele_anders": besser, "geraet": geraet, "dauer_s": round(time.perf_counter() - t0, 1),
-                "letzte_epoche": verlauf[-1] if verlauf else {}}
+                "letzte_epoche": verlauf[-1] if verlauf else {},
+                "abstand_start": round(abstand(doc, start), 5)}
+    if a.champion:
+        ergebnis["abstand_champion"] = round(abstand(doc, json.loads(Path(a.champion).read_text(encoding="utf-8"))), 5)
+    if a.ergebnis:
+        Path(a.ergebnis).write_text(json.dumps(ergebnis), encoding="utf-8")
     print(json.dumps(ergebnis), flush=True)
     return ergebnis
 
@@ -132,6 +149,8 @@ def main() -> int:
     ap.add_argument("--stapel", type=int, default=256)
     ap.add_argument("--keim", type=int, default=3)
     ap.add_argument("--geraet", default="auto")
+    ap.add_argument("--champion", default="", help="nur zum Protokoll: Gewichtsabstand des Ergebnisses zu diesem Netz")
+    ap.add_argument("--ergebnis", default="", help="Kennzahlen des Schritts als JSON hierhin")
     lernen(ap.parse_args())
     return 0
 

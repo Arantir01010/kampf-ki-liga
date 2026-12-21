@@ -1,0 +1,90 @@
+{
+ "_zweck": "Vorlage für den nächsten Lauf mit zentrale/: drei Linien, Lernen vom letzten Stand mit lockerer KL, Auswahl und Bestätigung auf zwei frischen Mengen, letzte Runde auf die Restzeit gekürzt. Lauf 2 (20./21.12.2026) ist in docs/zentrale/lauf2.md beschrieben.",
+ "name": "lauf3",
+ "start_netz": "kern/data/kampfnetz.json",
+ "stunden": 16,
+ "abschluss_min": 60,
+ "doppel_anteil": 0.03,
+ "lerner_python": "C:\\kampf-ki-lauf2\\gpu-venv\\Scripts\\python.exe",
+ "zip_ziel": "C:\\Users\\tanja\\OneDrive\\Desktop",
+ "frist_s": {
+  "suchen": 3600,
+  "messen": 1200
+ },
+ "vorliga": {
+  "paare": 192,
+  "seeds": 2,
+  "paare_je_paket": 8
+ },
+ "abschluss_paare": 128,
+ "abschluss_seeds": 4,
+ "abschluss_gegner": [
+  "wert",
+  "gierig"
+ ],
+ "nachlauf": [
+  [
+   "powershell",
+   "-NoProfile",
+   "-ExecutionPolicy",
+   "Bypass",
+   "-File",
+   "C:\\kampf-ki-lauf2\\energie_zurueck.ps1"
+  ]
+ ],
+ "linien": {
+  "A": {
+   "titel": "Standard: Suche k=3 m=4, lernt laufend weiter",
+   "k": 3,
+   "m": 4,
+   "anteil": 0.5,
+   "kaempfe_je_runde": 120,
+   "kaempfe_je_paket": 5,
+   "lernen": {
+    "marge": 0.5,
+    "marge_rest": 0.15,
+    "kl": 0.15,
+    "lernrate": 0.0001,
+    "epochen": 4,
+    "daten_runden": 2
+   }
+  },
+  "B": {
+   "titel": "Stärkere Suche (k=4, m=8)",
+   "k": 4,
+   "m": 8,
+   "anteil": 0.5,
+   "kaempfe_je_runde": 50,
+   "kaempfe_je_paket": 2,
+   "lernen": {
+    "marge": 0.25,
+    "marge_rest": 0.1,
+    "kl": 0.15,
+    "lernrate": 0.0001,
+    "epochen": 4,
+    "daten_runden": 2
+   }
+  },
+  "C": {
+   "titel": "Heuristisch geführt: Zug der Regel-KI wert immer unter den Kandidaten",
+   "k": 3,
+   "m": 4,
+   "anteil": 0.5,
+   "heuristik": "wert",
+   "kaempfe_je_runde": 120,
+   "kaempfe_je_paket": 5,
+   "lernen": {
+    "marge": 0.5,
+    "marge_rest": 0.15,
+    "kl": 0.15,
+    "lernrate": 0.0001,
+    "epochen": 4,
+    "daten_runden": 2
+   }
+  }
+ },
+ "kleinste_runde": 0.25,
+ "gegenprobe_toleranz": 0.03,
+ "weiter_von": "letztes",
+ "suche_mit": "letztes"
+}

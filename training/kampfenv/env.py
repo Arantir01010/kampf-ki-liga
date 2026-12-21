@@ -107,6 +107,7 @@ class KampfEnv(gym.Env):
         self.haenger = 0
         self._befehl: dict = {}
         self._zuege: list[int] = []
+        self._gesichert: dict[int, tuple] = {}             # Zustand sichern: Kennung -> (Befehl, Züge, Seite)
         self.paare = paare if paare is not None else pruefarmeen("training")
         self.lehrer = lehrer
         self._lehrer_nummer = -1
@@ -324,6 +325,44 @@ class KampfEnv(gym.Env):
     def lehrer_nummer(self) -> int:
         """Die Nummer, die der Lehrer in der jetzigen Lage wählte (−1 ohne Lehrer oder nach dem Ende)."""
         return self._lehrer_nummer
+
+    # ------------------------------------------------------------ Zustand sichern (Kampfserver "sichern"/"laden")
+    def sichern(self) -> int:
+        """Den laufenden Kampf mitten in der jetzigen Entscheidung sichern (vor step); liefert die Kennung."""
+        if not self._laeuft:
+            raise RuntimeError("sichern() geht nur mitten in einem Kampf")
+        try:
+            n = self._austausch({"befehl": "sichern"})
+        except _Haenger:
+            raise RuntimeError("Der Kampfserver antwortet nicht auf sichern – Fallakte unter " + str(FALLABLAGE)) from None
+        if n.get("art") != "gesichert":
+            raise RuntimeError("Kampfserver: " + json.dumps(n, ensure_ascii=False))
+        self._gesichert[int(n["kennung"])] = (self._befehl, list(self._zuege), self._seite)
+        return int(n["kennung"])
+
+    def laden(self, kennung: int):
+        """Einen gesicherten Kampf fortsetzen (ein laufender wird verworfen) – wie reset(): (Beobachtung, info) der
+        Entscheidung, an der gesichert wurde."""
+        befehl, zuege, seite = self._gesichert.get(int(kennung), (self._befehl, [], self._seite))
+        try:
+            n = self._austausch({"befehl": "laden", "kennung": int(kennung)})
+        except _Haenger:
+            raise RuntimeError("Der Kampfserver antwortet nicht auf laden – Fallakte unter " + str(FALLABLAGE)) from None
+        if n.get("art") != "zug":
+            raise RuntimeError("Kampfserver: " + json.dumps(n, ensure_ascii=False))
+        self._befehl, self._zuege, self._seite = befehl, list(zuege), seite
+        self._laeuft = True
+        return self._beobachtung(n), self._info(n)
+
+    def freigeben(self, kennung: int) -> None:
+        """Eine Sicherung im Server löschen."""
+        self._gesichert.pop(int(kennung), None)
+        try:
+            n = self._austausch({"befehl": "freigeben", "kennung": int(kennung)})
+        except _Haenger:
+            raise RuntimeError("Der Kampfserver antwortet nicht auf freigeben – Fallakte unter " + str(FALLABLAGE)) from None
+        if n.get("art") != "frei":
+            raise RuntimeError("Kampfserver: " + json.dumps(n, ensure_ascii=False))
 
     def close(self) -> None:
         if getattr(self, "server", None) is not None:

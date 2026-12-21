@@ -45,6 +45,8 @@ Protokoll: je Nachricht eine JSON-Zeile (UTF-8, `\n`), ein Client je Verbindung,
    "lernseiten": [0], "gegner": "wert", "max_aktionen": 600}             (auch held_a, held_b, max_stufe)
    L-270: "held_neu_a"/"held_neu_b": {"name": "Ossir"} oder {"klasse": "Knight"}, "stufe", "kriegsmaschinen" –
    den Helden baut der Server (Rules_Kartenheld); "koeder": [0] – Köder-Aufstellung K-954, nur mit Held der Seite
+   Helden-Stufe 1: dazu "aufstieg", "gilde", "bibliothek", "zauber", "artefakte", "fertigkeiten", "talente"
+   (docs/helden/stufe1.md); {"befehl": "held", "spec": {…}, "saat": n} baut nur den Helden und zeigt ihn
 ← {"art": "zug", "seite": 0, "stapel": "A1", "b": [383 Zahlen], "erlaubt": [0, 1, 9, 23, …], "r": 0.0}
 → {"befehl": "step", "aktion": 9}
 …

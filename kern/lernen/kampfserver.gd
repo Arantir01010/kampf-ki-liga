@@ -35,6 +35,9 @@
 ##   …
 ##   ← {"art": "ende", "sieger": 0, "aktionen": 41, "abgebrochen": false, "r": {"0": 1.37}, "wert": {"0": …, "1": …},
 ##      "anfang": {"0": …, "1": …}, "ungueltig": 0, "entscheidungen": 17}
+##   → {"befehl": "held", "spec": {…wie held_neu_a…}, "saat": 3}   (Helden-Stufe 1: baut nur den Helden)
+##   ← {"art": "held", "name", "klasse", "stufe", "spezialisierung", "fertigkeiten", "talente", "zauber", "artefakte",
+##      "rucksack", "maschinen", "mana", "werte": [Angriff, Verteidigung, Zauberkraft, Wissen, Glück, Moral], "saetze"}
 ##   → {"befehl": "schluss"}                                               (oder die Verbindung schließen)
 ##
 ## **Belohnung** `r` **[Annahme, für L-040 zu justieren]**: nullsummig in Armeewert, aus Sicht der Seite am Zug –
@@ -162,6 +165,19 @@ func _bedienen() -> void:
 					"nahkampf_ab": Akt.NAHKAMPF_AB, "feld_ab": Akt.FELD_AB})
 			"reset":
 				_kampf(n)
+			"held":                           # Helden-Stufe 1: den gebauten Helden zeigen (Tests, Prüfung der Würfel)
+				var hb: Dictionary = _held_bauen(n.get("spec", {}), int(n.get("saat", 0)))
+				if hb.has("fehler"):
+					_senden({"art": "fehler", "grund": hb.fehler})
+				else:
+					var hs := Rules_Held.von(hb.held)
+					var eff: Dictionary = Rules_Modifiers.hero_effective(hb.held)
+					_senden({"art": "held", "name": hs.name, "klasse": hs.klasse_oder("Knight"), "stufe": hs.level,
+						"spezialisierung": hs.specialization, "fertigkeiten": hs.fertigkeiten_lesen(),
+						"talente": hs.talente_lesen(), "zauber": hs.zauber_lesen(), "artefakte": hs.artefakte_lesen(),
+						"rucksack": hs.rucksack_lesen(), "maschinen": hs.kriegsmaschinen, "mana": hs.mana,
+						"werte": [int(eff.attack), int(eff.defence), int(eff.spellpower), int(eff.knowledge),
+							int(eff.luck), int(eff.morale)], "saetze": Rules_Artifacts.set_counts(hb.held)})
 			"schluss":
 				return
 			_:
@@ -172,8 +188,19 @@ func _bedienen() -> void:
 ## L-270: ein Held aus {name | klasse, stufe, kriegsmaschinen} über denselben Weg wie die Kartenhelden
 ## (`Rules_Kartenheld.bauen`): `name` nimmt Klasse, Fertigkeiten, Talente und Spezialisierung aus data/heroes.json,
 ## `klasse` (Knight, Ranger, … wie Rules_Hero.CLASSES) einen Helden ohne Eintrag; die Stufe über die Erfahrung
-## (`Rules_Experience.xp_for_level`, die Werte je Stufe würfelt `Rules_Hero.add_xp` mit `saat`). Zauber und Artefakte
-## bekommt er keine [Annahme]. Kriegsmaschinen als Port-Kennung (ballista, first_aid_tent, ammo_cart) oder Paketname.
+## (`Rules_Experience.xp_for_level`, die Werte je Stufe würfelt `Rules_Hero.add_xp` mit `saat`). Kriegsmaschinen als
+## Port-Kennung (ballista, first_aid_tent, ammo_cart) oder Paketname.
+## Helden-Stufe 1 (Konzept Heldenstrategien), alle Schlüssel freiwillig – ohne sie baut der Server wie unter L-270:
+##   "fertigkeiten": {HERO_SKILL_…: 1..3}, "talente": [HERO_SKILL_…]  ersetzen die Startfertigkeiten aus heroes.json
+##   "aufstieg": true   je gewonnener Stufe ein Angebot wie im Spiel (`Rules_Skills.offer`, neue Fertigkeiten nach
+##                      class_probs) und eine gleichverteilt gewählte Option daraus [Annahme: die Wahl der Karten-KI
+##                      ist nicht portiert]; danach Erleuchtung nachziehen (`sync_enlightenment`)
+##   "gilde": 0..5, "bibliothek": bool   Zauber der Magiergilde der Heldenfraktion bis zu dieser Stufe
+##                      (`Rules_Magic.guild_draw`), gelernt wird, was der Held beherrschen darf (`learn_from_guild`)
+##   "zauber": [Port-Kennung]   dazu gelernte Zauber (ebenfalls nur, was er beherrschen darf)
+##   "artefakte": [Kennung aus data/artifacts.json]   aufgenommen und angelegt (`Rules_Artifacts.aufnehmen`: freier
+##                      passender Platz, sonst Rucksack); Sätze wirken über die angelegten Teile
+## Mit einem dieser Schlüssel beginnt der Held mit vollem Mana (`Rules_Magic.max_mana`, nach Artefakten).
 ## Liefert {held} oder {fehler}.
 func _held_bauen(spec, saat: int) -> Dictionary:
 	if not (spec is Dictionary): return {"fehler": "erwartet ein Objekt {name|klasse, stufe, kriegsmaschinen}"}
@@ -195,9 +222,54 @@ func _held_bauen(spec, saat: int) -> Dictionary:
 			ms.append(id)
 		e["maske"] = 16
 		e["maschinen"] = ms
+	if spec.has("fertigkeiten") or spec.has("talente"):
+		var fert: Dictionary = {}
+		var fs = spec.get("fertigkeiten", {})
+		if not (fs is Dictionary): return {"fehler": "fertigkeiten: erwartet {HERO_SKILL_…: Meisterschaft}"}
+		for id in fs:
+			if not Rules_Skills.is_skill(str(id)): return {"fehler": "unbekannte Fertigkeit %s" % str(id)}
+			fert[str(id)] = clampi(int(fs[id]), 1, Rules_Skills.MAX_MASTERY)
+		var tal: Array = []
+		for id in spec.get("talente", []):
+			if not Rules_Skills.is_perk(str(id)): return {"fehler": "unbekanntes Talent %s" % str(id)}
+			tal.append(str(id))
+		daten = daten.duplicate()
+		daten["skills"] = fert
+		daten["perks"] = tal
 	var rng := RandomNumberGenerator.new()
 	rng.seed = saat
-	return {"held": Kartenheld.bauen(e, daten, {}, rng).held}
+	var h: Dictionary = Kartenheld.bauen(e, daten, {}, rng).held
+	var stufe1 := false
+	if bool(spec.get("aufstieg", false)):
+		stufe1 = true
+		for i in range(Rules_Held.von(h).level - 1):
+			var ang: Dictionary = Rules_Skills.offer(h, rng)
+			var wahl: Array = Array(ang.get("skills", [])) + Array(ang.get("perks", []))
+			if wahl.is_empty(): continue
+			Rules_Skills.apply_choice(h, wahl[rng.randi_range(0, wahl.size() - 1)], rng)
+		Rules_Skills.sync_enlightenment(h, rng)
+	if spec.has("gilde"):
+		stufe1 = true
+		var gilde: Dictionary = {}
+		var fraktion := Rules_Hero.faction_of(h)
+		var genommen: Array = []
+		for lv in range(1, clampi(int(spec.get("gilde", 0)), 0, 5) + 1):
+			gilde[lv] = Rules_Magic.guild_draw(fraktion, lv, rng, bool(spec.get("bibliothek", false)), genommen)
+			genommen.append_array(gilde[lv])
+		Rules_Magic.learn_from_guild(h, gilde, false)
+	if spec.has("zauber"):
+		stufe1 = true
+		for id in spec.get("zauber", []):
+			if Rules_Magic.spell(str(id)).is_empty(): return {"fehler": "unbekannter Zauber %s" % str(id)}
+			if Rules_Magic.can_learn(h, str(id)): Rules_Magic.learn(h, str(id))
+	if spec.has("artefakte"):
+		stufe1 = true
+		for id in spec.get("artefakte", []):
+			if not Rules_Artifacts.exists(str(id)): return {"fehler": "unbekanntes Artefakt %s" % str(id)}
+			Rules_Artifacts.aufnehmen(h, str(id))
+	if stufe1 or spec.has("fertigkeiten") or spec.has("talente"):
+		Rules_Held.von(h).mana = Rules_Magic.max_mana(h)
+	return {"held": h}
 
 
 func _restwerte(stapel: Array) -> Dictionary:

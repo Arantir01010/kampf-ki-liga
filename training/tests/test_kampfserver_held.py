@@ -64,3 +64,42 @@ def test_benannter_held_mit_maschinen_und_fehler(server):
                           ({"klasse": "Knight", "kriegsmaschinen": ["katapult"]}, "unbekannte Kriegsmaschine")]:
         n, _ = _erster_zug(server, held_neu_a=falsch)
         assert n["art"] == "fehler" and grund in n["grund"], n
+
+
+def _held(server, spec, saat=3):
+    server.senden({"befehl": "held", "spec": spec, "saat": saat})
+    return server.lesen()
+
+
+def test_helden_stufe1_aufstieg_gilde_artefakte(server):
+    ohne = _held(server, {"name": "Alaric", "stufe": 12})
+    mit = _held(server, {"name": "Alaric", "stufe": 12, "aufstieg": True, "gilde": 3,
+                         "artefakte": ["SWORD_OF_RUINS", "DRAGON_SCALE_ARMOR", "DRAGON_SCALE_SHIELD"],
+                         "kriegsmaschinen": ["ballista"]})
+    assert ohne["art"] == mit["art"] == "held" and ohne["stufe"] == mit["stufe"] == 12
+    assert ohne["spezialisierung"] == mit["spezialisierung"] != ""
+    gewachsen = sum(mit["fertigkeiten"].values()) + len(mit["talente"])
+    assert gewachsen == sum(ohne["fertigkeiten"].values()) + len(ohne["talente"]) + 11   # je Stufe eine Wahl
+    assert ohne["zauber"] == [] and len(mit["zauber"]) > 0
+    assert mit["artefakte"]["weapon"] == "SWORD_OF_RUINS" and mit["saetze"] == {"dragons": 2}
+    assert mit["werte"][0] >= ohne["werte"][0] + 2 + 1                     # Schwert +2, Drachensatz (2) +1
+    assert mit["maschinen"] == ["ballista"] and mit["mana"] > 0
+    assert _held(server, {"name": "Alaric", "stufe": 12, "aufstieg": True, "gilde": 3}) == \
+        _held(server, {"name": "Alaric", "stufe": 12, "aufstieg": True, "gilde": 3})     # gleiche Saat, gleicher Held
+
+
+def test_helden_stufe1_fehler(server):
+    assert _held(server, {"klasse": "Knight", "artefakte": ["GIBT_ES_NICHT"]})["art"] == "fehler"
+    assert _held(server, {"klasse": "Knight", "zauber": ["Gibt_es_nicht"]})["art"] == "fehler"
+    assert _held(server, {"klasse": "Knight", "fertigkeiten": {"HERO_SKILL_GIBT_ES_NICHT": 1}})["art"] == "fehler"
+
+
+def test_helden_stufe1_kampf_mit_gewuerfelten_helden(server):
+    import numpy as np
+    from kampfenv.armeen import Armeewuerfel
+    w = Armeewuerfel(helden=True, helden_anteil=1.0)
+    rng = np.random.default_rng(11)
+    for i in range(4):
+        p = w(rng)
+        erster, ende = _erster_zug(server, held_neu_a=p["held_neu_a"], held_neu_b=p["held_neu_b"])
+        assert ende is not None, erster                     # kein Fehler, Kampf zu Ende gespielt

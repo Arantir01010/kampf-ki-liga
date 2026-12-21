@@ -1,5 +1,5 @@
 {
- "_zweck": "Vorlage für den nächsten Lauf mit zentrale/: drei Linien, Lernen vom letzten Stand mit lockerer KL, Auswahl und Bestätigung auf zwei frischen Mengen, letzte Runde auf die Restzeit gekürzt. Lauf 2 (20./21.12.2026) ist in docs/zentrale/lauf2.md beschrieben.",
+ "_zweck": "Vorlage für den nächsten Lauf mit zentrale/: sechs Linien als Population (PBT: alle 3 Runden übernimmt die schwächste Linie das beste bestätigte Netz und variiert Lernrate, KL, k und m), hartes und weiches Lernziel, zwei Linien mit Gegnermix (PFSP aus wert, gierig, Champion und alten Ständen). Lernen vom letzten Stand mit lockerer KL, Auswahl und Bestätigung auf zwei frischen Mengen, Gegenprobe gegen wert. Siehe zentrale/README.md und docs/helden/recherche.md; Lauf 2 in docs/zentrale/lauf2.md.",
  "name": "lauf3",
  "start_netz": "kern/data/kampfnetz.json",
  "stunden": 16,
@@ -34,13 +34,14 @@
  ],
  "linien": {
   "A": {
-   "titel": "Standard: Suche k=3 m=4, lernt laufend weiter",
+   "titel": "Standard, hartes Ziel: Suche k=3 m=4 gegen wert",
    "k": 3,
    "m": 4,
    "anteil": 0.5,
-   "kaempfe_je_runde": 120,
-   "kaempfe_je_paket": 5,
+   "kaempfe_je_runde": 80,
+   "kaempfe_je_paket": 4,
    "lernen": {
+    "ziel": "hart",
     "marge": 0.5,
     "marge_rest": 0.15,
     "kl": 0.15,
@@ -50,13 +51,31 @@
    }
   },
   "B": {
-   "titel": "Stärkere Suche (k=4, m=8)",
+   "titel": "Standard, weiches Ziel (Netz × exp(8·Wert) über die Kandidaten)",
+   "k": 3,
+   "m": 4,
+   "anteil": 0.5,
+   "kaempfe_je_runde": 80,
+   "kaempfe_je_paket": 4,
+   "lernen": {
+    "ziel": "weich",
+    "beta": 8.0,
+    "lam": 1.0,
+    "kl": 0.15,
+    "lernrate": 0.0001,
+    "epochen": 4,
+    "daten_runden": 2
+   }
+  },
+  "C": {
+   "titel": "Stärkere Suche (k=4, m=8), hartes Ziel",
    "k": 4,
    "m": 8,
    "anteil": 0.5,
-   "kaempfe_je_runde": 50,
+   "kaempfe_je_runde": 32,
    "kaempfe_je_paket": 2,
    "lernen": {
+    "ziel": "hart",
     "marge": 0.25,
     "marge_rest": 0.1,
     "kl": 0.15,
@@ -65,19 +84,78 @@
     "daten_runden": 2
    }
   },
-  "C": {
-   "titel": "Heuristisch geführt: Zug der Regel-KI wert immer unter den Kandidaten",
+  "D": {
+   "titel": "Heuristisch geführt: Zug der Regel-KI wert immer unter den Kandidaten, hartes Ziel",
    "k": 3,
    "m": 4,
    "anteil": 0.5,
+   "kaempfe_je_runde": 80,
+   "kaempfe_je_paket": 4,
    "heuristik": "wert",
-   "kaempfe_je_runde": 120,
-   "kaempfe_je_paket": 5,
    "lernen": {
+    "ziel": "hart",
     "marge": 0.5,
     "marge_rest": 0.15,
     "kl": 0.15,
     "lernrate": 0.0001,
+    "epochen": 4,
+    "daten_runden": 2
+   }
+  },
+  "E": {
+   "titel": "Gegnermix PFSP (wert, gierig, Champion, alte Stände), hartes Ziel",
+   "k": 3,
+   "m": 4,
+   "anteil": 0.5,
+   "kaempfe_je_runde": 80,
+   "kaempfe_je_paket": 4,
+   "gegner": {
+    "art": "pfsp",
+    "regeln": [
+     "wert",
+     "gierig"
+    ],
+    "alte_staende": 4,
+    "champion": true,
+    "exponent": 2.0,
+    "mindest": 0.05,
+    "fenster": 200
+   },
+   "lernen": {
+    "ziel": "hart",
+    "marge": 0.5,
+    "marge_rest": 0.15,
+    "kl": 0.15,
+    "lernrate": 0.0001,
+    "epochen": 4,
+    "daten_runden": 2
+   }
+  },
+  "F": {
+   "titel": "Gegnermix PFSP, weiches Ziel, höhere Lernrate",
+   "k": 3,
+   "m": 4,
+   "anteil": 0.5,
+   "kaempfe_je_runde": 80,
+   "kaempfe_je_paket": 4,
+   "gegner": {
+    "art": "pfsp",
+    "regeln": [
+     "wert",
+     "gierig"
+    ],
+    "alte_staende": 4,
+    "champion": true,
+    "exponent": 2.0,
+    "mindest": 0.05,
+    "fenster": 200
+   },
+   "lernen": {
+    "ziel": "weich",
+    "beta": 8.0,
+    "lam": 1.0,
+    "kl": 0.15,
+    "lernrate": 0.0002,
     "epochen": 4,
     "daten_runden": 2
    }
@@ -86,5 +164,29 @@
  "kleinste_runde": 0.25,
  "gegenprobe_toleranz": 0.03,
  "weiter_von": "letztes",
- "suche_mit": "letztes"
+ "suche_mit": "letztes",
+ "pbt": {
+  "alle_runden": 3,
+  "faktoren": [
+   0.8,
+   1.2
+  ],
+  "variieren": [
+   "lernen.lernrate",
+   "lernen.kl",
+   "k",
+   "m"
+  ],
+  "mindest_abstand": 0.02,
+  "nur_bestaetigt": true,
+  "keim": 1,
+  "k_grenzen": [
+   2,
+   5
+  ],
+  "m_grenzen": [
+   2,
+   12
+  ]
+ }
 }

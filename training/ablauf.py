@@ -232,6 +232,19 @@ def stufe_ppo(ordner: Path, plan: dict) -> dict:
                       "abbrueche_anteil": round(letzte["abbrueche"] / max(1, letzte["kaempfe"]), 4)}}
 
 
+def experte_lernparameter(lp: dict) -> dict:
+    """Einstellungen von `expertenschleife.lernen` aus dem Plan-Feld experte.lernen. `ziel` ist "hart" (Vorgabe, wie
+    bisher: bester Zug bei Vorsprung, sonst der des Netzes) oder "weich" (Netz × exp(beta · (Sieg + lam · Rest)) über
+    die Kandidaten, Recherche zu Trainings-Plateaus); `beta` und `lam` gelten nur für das weiche Ziel."""
+    ziel = str(lp.get("ziel", "hart"))
+    if ziel not in ("hart", "weich"):
+        raise ValueError(f"experte.lernen.ziel muss 'hart' oder 'weich' sein, nicht {ziel!r}")
+    return {"marge": float(lp.get("marge", 0.25)), "marge_rest": float(lp.get("marge_rest", 0.05)),
+            "kl": float(lp.get("kl", 1.0)), "lernrate": float(lp.get("lernrate", 3e-5)),
+            "epochen": int(lp.get("epochen", 4)), "stapel": int(lp.get("stapel", 256)),
+            "ziel": ziel, "beta": float(lp.get("beta", 8.0)), "lam": float(lp.get("lam", 1.0))}
+
+
 def stufe_experte(ordner: Path, plan: dict) -> dict:
     """Die Expertenschleife (L-230, `expertenschleife.py`): `runden` Mal Suchzüge mit frischen Würfeln auf dem
     Armeewürfel des Trainings sammeln und das Netz darauf nachlernen. Beginnt beim besten PPO-Stand (`bestes.zip`, bleibt
@@ -284,10 +297,7 @@ def stufe_experte(ordner: Path, plan: dict) -> dict:
                 # Validierung), "letzter" = vom Stand der vorigen Runde aus
                 basis = start if lp.get("ab", "letzter") == "start" else modell
                 ex.lernen(SimpleNamespace(ordner=str(unter), name="", modell=str(basis), ausgabe=ziel.name,
-                                          marge=float(lp.get("marge", 0.25)), marge_rest=float(lp.get("marge_rest", 0.05)),
-                                          kl=float(lp.get("kl", 1.0)), lernrate=float(lp.get("lernrate", 3e-5)),
-                                          epochen=int(lp.get("epochen", 4)), stapel=int(lp.get("stapel", 256)),
-                                          ziel="hart", beta=8.0, lam=1.0))
+                                          **experte_lernparameter(lp)))
             modell = ziel
             fertig += 1
     finally:

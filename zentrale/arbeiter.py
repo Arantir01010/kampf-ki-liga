@@ -74,14 +74,23 @@ def main() -> int:
                 netze[h] = Netz(datei)
                 if len(netze) > 8:
                     netze.pop(next(iter(netze)))
-            gegner = str(auftrag["daten"].get("gegner", ""))
-            if gegner.startswith("netzhash:"):              # Gegnernetz (z. B. der Champion) über den Dienst holen
+            def gegner_holen(gegner: str) -> str:
+                """"netzhash:<h>" → "netz:<lokale Datei>" (Gegnernetz über den Dienst holen); Regeln bleiben."""
+                if not gegner.startswith("netzhash:"):
+                    return gegner
                 gh = gegner.split(":", 1)[1]
                 gdatei = ablage / f"{gh}.json"
                 if not gdatei.is_file():
                     _, inhalt = anfrage(f"{a.dienst}/netz/{gh}", a.geheim)
                     gdatei.write_bytes(inhalt)
-                auftrag["daten"]["gegner"] = "netz:" + str(gdatei.resolve())
+                return "netz:" + str(gdatei.resolve())
+
+            if auftrag["daten"].get("gegner"):              # messen: z. B. der Champion
+                auftrag["daten"]["gegner"] = gegner_holen(str(auftrag["daten"]["gegner"]))
+            for f in auftrag["daten"].get("kaempfe", []):   # suchen mit Gegnermix (PFSP): je Kampf ein Gegner
+                if f.get("gegner"):
+                    f["name_gegner"] = f["gegner"]          # unter diesem Namen zählt der Dienst die Siege
+                    f["gegner"] = gegner_holen(str(f["gegner"]))
             t0 = time.perf_counter()
             if auftrag["typ"] == "suchen":
                 kennzahlen, arrays = suchen_paket(netze[h], auftrag["daten"])

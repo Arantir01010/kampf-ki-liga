@@ -10,6 +10,11 @@ kommt immer mit in die Kandidaten (Regelwissen als Vorschlag für die Suche). Di
 ausgespielten Kämpfen – die Heuristik kann also nichts erzwingen, sie verhindert nur, dass die Suche einen guten Zug
 übersieht, den das Netz für unwahrscheinlich hält.
 
+Gegnermix (PFSP, Linieneinstellung `gegner` in zentrale/dienst.py): Trägt ein Kampf des Pakets ein Feld "gegner"
+("wert", "gierig" oder "netz:<datei>"), spielt das Netz diesen Kampf – samt aller Ausspielungen der Suche – gegen
+diesen Gegner; ohne das Feld gegen `wert` wie bisher. Die Kennzahl `je_gegner` meldet je Gegner [Kämpfe, Siege] zurück
+(daraus rechnet der Dienst die PFSP-Gewichte der nächsten Runde).
+
 Paket "messen": das Netz spielt feste Paare (Seeds, beide Seiten) gegen einen Gegner ("wert", "gierig" oder
 "netz:<datei>") – für die Vorliga. Ergebnis je Kampf 1 / 0,5 / 0.
 
@@ -89,9 +94,12 @@ class Sucher:
             werte.append((s_sieg, s_rest))
         return kandidaten, werte, [float(p[a]) for a in kandidaten]
 
-    def kampf(self, paar: dict, seite: int, seed: int, anteil: float, rng: np.random.Generator) -> dict:
+    def kampf(self, paar: dict, seite: int, seed: int, anteil: float, rng: np.random.Generator,
+              gegner: str | None = None) -> dict:
         from kampfenv.env import KampfOhneZug
         opt = {"paar": paar, "lernseite": int(seite), "kampf_seed": int(seed)}
+        if gegner:
+            opt["gegner"] = str(gegner)
         proben: list[dict] = []
         try:
             b, info = self.haupt.reset(options=opt)
@@ -126,11 +134,15 @@ def suchen_paket(netz: Netz, auftrag: dict) -> tuple[dict, dict[str, np.ndarray]
     s = Sucher(netz, auftrag["k"], auftrag["m"], auftrag.get("heuristik", ""))
     rng = np.random.default_rng(int(auftrag["keim"]))
     proben, siege = [], []
+    je_gegner: dict[str, list] = {}
     try:
         for f in auftrag["kaempfe"]:
-            r = s.kampf(f["paar"], f["seite"], f["seed"], float(auftrag["anteil"]), rng)
+            r = s.kampf(f["paar"], f["seite"], f["seed"], float(auftrag["anteil"]), rng, f.get("gegner"))
             if not r["ohne_zug"]:
                 siege.append(r["sieg"])
+                g = je_gegner.setdefault(str(f.get("name_gegner", f.get("gegner", "wert"))), [0, 0.0])
+                g[0] += 1
+                g[1] += float(r["sieg"])
             proben += r["proben"]
     finally:
         s.schliessen()
@@ -155,7 +167,7 @@ def suchen_paket(netz: Netz, auftrag: dict) -> tuple[dict, dict[str, np.ndarray]
                                                and len(p["kand"]) > int(auftrag["k"])) for p in proben)),
                   "vorschlag_gewaehlt": int(sum(int(p["vorschlag"] >= 0 and p["bester"] == p["vorschlag"]
                                                     and p["bester"] != p["netz"]) for p in proben)),
-                  "schritte": s.schritte, "dauer_s": round(time.perf_counter() - t0, 1)}
+                  "je_gegner": je_gegner, "schritte": s.schritte, "dauer_s": round(time.perf_counter() - t0, 1)}
     return kennzahlen, arrays
 
 

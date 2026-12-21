@@ -18,7 +18,7 @@ import numpy as np
 WURZEL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WURZEL / "training"))
 
-from kampfenv.netzrechnung import AKTIONEN, LAENGE, MODULE, vorwaerts_stapel  # noqa: E402
+from kampfenv.netzrechnung import AKTIONEN, FASSUNGEN, MODULE, aufteilung, laenge, vorwaerts_stapel  # noqa: E402
 
 CHAMPION = WURZEL / "kern" / "data" / "kampfnetz.json"
 MAX_BYTES = 5 * 1024 * 1024
@@ -62,11 +62,23 @@ def netz_pruefen(pfad: Path) -> tuple[list[str], dict | None]:
     except (ValueError, UnicodeDecodeError) as e:
         return [f"{pfad.name} ist kein gültiges JSON: {e}"], None
     champion = json.loads(CHAMPION.read_text(encoding="utf-8"))
-    for feld in ("beobachtung_fassung", "aktionen_fassung"):
-        if doc.get(feld) != champion.get(feld):
-            fehler.append(f"{feld} ist {doc.get(feld)!r}, der Kern erwartet {champion.get(feld)!r}")
+    if doc.get("aktionen_fassung") != champion.get("aktionen_fassung"):
+        fehler.append(f"aktionen_fassung ist {doc.get('aktionen_fassung')!r}, der Kern erwartet {champion.get('aktionen_fassung')!r}")
+    # Helden-Stufe 2: der Kern liest die Beobachtung in Fassung 2 und 3 (Fassung 3 nur als Stapelnetz)
+    bf = doc.get("beobachtung_fassung")
+    if bf not in FASSUNGEN:
+        fehler.append(f"beobachtung_fassung ist {bf!r}, der Kern liest {sorted(FASSUNGEN)}")
     if int(doc.get("fassung", -1)) not in (1, 2):
         fehler.append("fassung muss 1 (Perzeptron) oder 2 (Stapelnetz) sein")
+    elif bf == 3 and int(doc.get("fassung", -1)) != 2:
+        fehler.append("Beobachtung Fassung 3 gibt es nur für das Stapelnetz (fassung 2)")
+    if not fehler and int(doc.get("fassung", -1)) == 2:
+        try:
+            if aufteilung(doc["module"]) != FASSUNGEN[bf]:
+                fehler.append(f"Die Breiten des Netzes {aufteilung(doc['module'])} passen nicht zur Beobachtung Fassung {bf} "
+                              f"{FASSUNGEN[bf]} (Merkmale je Stapel, globale Zahlen)")
+        except (KeyError, TypeError, IndexError) as e:
+            fehler.append(f"Module unvollständig: {e}")
     if fehler:
         return fehler, None
     try:
@@ -82,7 +94,7 @@ def netz_pruefen(pfad: Path) -> tuple[list[str], dict | None]:
     rng = np.random.default_rng(7)
     try:
         for _ in range(4):
-            y = vorwaerts(doc, rng.uniform(-1, 1, LAENGE))
+            y = vorwaerts(doc, rng.uniform(-1, 1, laenge(bf)))
             if y.shape != (AKTIONEN,):
                 fehler.append(f"Ausgabe hat Form {y.shape}, erwartet ({AKTIONEN},)")
                 break

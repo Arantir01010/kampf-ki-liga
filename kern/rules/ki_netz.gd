@@ -44,6 +44,7 @@ var module: Dictionary = {}              ## Stapelnetz: Modulname -> Array von S
 var freigabe := "ungeprueft"             ## aus der Abnahme: erreicht | besser_als_lehrer | unter_der_latte | ungeprueft
 var quelle := ""
 var fehler := ""                         ## "" heißt: brauchbar
+var beob_fassung: int = Beob.FASSUNG     ## Helden-Stufe 2: in welcher Fassung das Netz die Lage liest (2 oder 3)
 
 static var _vorgabe: Rules_KI_Netz = null
 static var _versucht := false
@@ -61,9 +62,10 @@ static func aus_dokument(doc: Dictionary) -> Rules_KI_Netz:
 		n.fehler = "Dateiformat %s, erwartet %d (oder %d mit Architektur 'stapel')" % [str(doc.get("fassung", "?")), FORMAT,
 			FORMAT_STAPEL]
 		return n
-	if int(doc.get("beobachtung_fassung", -1)) != Beob.FASSUNG:
-		n.fehler = "Beobachtung in Fassung %s gelernt, der Kern schreibt Fassung %d" % [str(doc.get("beobachtung_fassung", "?")), Beob.FASSUNG]
+	if not Beob.FASSUNGEN.has(int(doc.get("beobachtung_fassung", -1))):
+		n.fehler = "Beobachtung in Fassung %s gelernt, der Kern schreibt die Fassungen %s" % [str(doc.get("beobachtung_fassung", "?")), str(Beob.FASSUNGEN)]
 		return n
+	n.beob_fassung = int(doc.get("beobachtung_fassung", Beob.FASSUNG))
 	if int(doc.get("aktionen_fassung", -1)) != Akt.FASSUNG:
 		n.fehler = "Nummerierung in Fassung %s gelernt, der Kern zählt in Fassung %d" % [str(doc.get("aktionen_fassung", "?")), Akt.FASSUNG]
 		return n
@@ -73,7 +75,7 @@ static func aus_dokument(doc: Dictionary) -> Rules_KI_Netz:
 	if format == FORMAT_STAPEL:
 		n._module_lesen(doc.get("module", {}))
 		return n
-	var erwartet: int = Beob.LAENGE
+	var erwartet: int = Beob.laenge(n.beob_fassung)
 	for roh in doc.get("schichten", []):
 		var s: Dictionary = roh
 		var ein := int(s.get("ein", 0))
@@ -160,8 +162,9 @@ func _module_lesen(roh) -> void:
 		module[name] = liste
 	var h := int(module.kodierer_eigen[-1].aus)
 	var c := int(module.lage[-1].aus)
-	var soll := {"kodierer_eigen": [Beob.MERKMALE, h], "kodierer_feind": [Beob.MERKMALE, h],
-		"lage": [4 * h + Beob.GLOBAL, c], "kopf": [c, 2 + Beob.SPALTEN * Beob.ZEILEN + Akt.ZAUBER_SLOTS],
+	var mz := Beob.merkmale_zahl(beob_fassung)
+	var soll := {"kodierer_eigen": [mz, h], "kodierer_feind": [mz, h],
+		"lage": [4 * h + Beob.global_zahl(beob_fassung), c], "kopf": [c, 2 + Beob.SPALTEN * Beob.ZEILEN + Akt.ZAUBER_SLOTS],
 		"bewerter_feind": [c + h, 2 + Akt.ZAUBER_SLOTS], "bewerter_eigen": [c + h, Akt.ZAUBER_SLOTS]}
 	for name in MODULE:
 		var ist := [int(module[name][0].ein), int(module[name][-1].aus)]
@@ -243,7 +246,7 @@ func _modul(name: String, a: PackedFloat64Array) -> PackedFloat64Array:
 ## durch – ihr Beitrag ist null; ihr Bewerter (Nullvektor) ist für jeden leeren Platz derselbe.
 func _werte_stapel(x: PackedFloat32Array) -> PackedFloat64Array:
 	var p: int = Beob.PLAETZE
-	var m: int = Beob.MERKMALE
+	var m: int = Beob.merkmale_zahl(beob_fassung)
 	var h := int(module.kodierer_eigen[-1].aus)
 	var z: Array = []
 	var w: Array = []
@@ -296,7 +299,7 @@ func _werte_stapel(x: PackedFloat32Array) -> PackedFloat64Array:
 	ein.append_array(mittel_w)
 	ein.append_array(handelnder)
 	ein.append_array(max_w)
-	for i in Beob.GLOBAL: ein.append(x[2 * p * m + i])
+	for i in Beob.global_zahl(beob_fassung): ein.append(x[2 * p * m + i])
 	var c := _modul("lage", ein)
 	var kopf := _modul("kopf", c)
 	var felder: int = Beob.SPALTEN * Beob.ZEILEN
@@ -338,7 +341,7 @@ func _werte_stapel(x: PackedFloat32Array) -> PackedFloat64Array:
 
 ## Die gewählte Nummer: größter Aktionswert unter der Maske, bei Gleichstand die kleinste Nummer.
 func nummer(lage: Dictionary) -> int:
-	var y := werte(Beob.vektor(lage))
+	var y := werte(Beob.vektor(lage, beob_fassung))
 	var m: PackedByteArray = Akt.maske(lage)
 	var beste := -1
 	for n in m.size():

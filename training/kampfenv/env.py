@@ -68,6 +68,8 @@ class KampfEnv(gym.Env):
     gegner        Regel der anderen Seite: "wert", "gierig", "gesucht", …
     max_aktionen  Reißleine des Kerns; ein abgebrochener Kampf endet mit truncated=True
     reihum        Paare der Reihe nach statt ausgelost (für Messungen)
+    beobachtung   Helden-Stufe 2: Fassung der Beobachtung, die der Server schreibt (3: mit Helden, Zaubern, Effekten,
+                  Maschinen – 993 Zahlen); None = Vorgabe des Kerns (Fassung 2, 383 Zahlen)
     lehrer        Name einer Regel ("wert"): jeder Zug trägt dann in info["lehrer"] die Nummer, die sie hier wählte
                   (Vortraining am Lehrer, L-040); kostet je Zug eine Bewertung mehr, deshalb nur auf Wunsch
     frist         Sekunden, die der Server für eine Antwort hat; danach Fallakte und Neustart (siehe oben)
@@ -88,8 +90,13 @@ class KampfEnv(gym.Env):
     def __init__(self, paare: list[dict] | None = None, lernseite: int | str = 0, gegner: str = "wert",
                  max_aktionen: int = 300, reihum: bool = False, godot: str | None = None, port: int | None = None,
                  lehrer: str = "", frist: float = 30.0, lehrer_durchgriff: list[str] | None = None,
-                 sieg_gewicht: float = 1.0):
+                 sieg_gewicht: float = 1.0, beobachtung: int | None = None):
         super().__init__()
+        # Helden-Stufe 2: Fassung der Beobachtung; ohne Angabe die Umgebungsvariable KAMPF_BEOBACHTUNG (setzt ein Plan mit
+        # "beobachtung": 3 in lernen_ppo.py für alle Umgebungen und Prozesse), sonst die Vorgabe des Kerns (2)
+        if beobachtung is None and os.environ.get("KAMPF_BEOBACHTUNG"):
+            beobachtung = int(os.environ["KAMPF_BEOBACHTUNG"])
+        self.beobachtung = beobachtung
         self.sieg_gewicht = float(sieg_gewicht)            # L-120: Gewicht des Endergebnisses in der Belohnung
         # L-120: gesetzt, würfelt der Kern vor dem nächsten Zug neu (Suche mit frischen Stichproben, Kampfserver "wuerfel");
         # step() verbraucht den Wert
@@ -100,6 +107,7 @@ class KampfEnv(gym.Env):
         self.haenger = 0
         self._befehl: dict = {}
         self._zuege: list[int] = []
+        self._gesichert: dict[int, tuple] = {}             # Zustand sichern: Kennung -> (Befehl, Züge, Seite)
         self.paare = paare if paare is not None else pruefarmeen("training")
         self.lehrer = lehrer
         self._lehrer_nummer = -1
@@ -126,7 +134,7 @@ class KampfEnv(gym.Env):
         self._maske_alt: np.ndarray | None = None
         self.max_aktionen = int(max_aktionen)
         self.reihum = reihum
-        self.server = Kampfserver(godot, port, frist=self.frist, binaer=True)
+        self.server = Kampfserver(godot, port, frist=self.frist, binaer=True, beobachtung=beobachtung)
         self.info_server: dict = self.server.info
         self.laenge = int(self.info_server["laenge"])
         self.aktionen = int(self.info_server["aktionen"])
@@ -318,6 +326,44 @@ class KampfEnv(gym.Env):
         """Die Nummer, die der Lehrer in der jetzigen Lage wählte (−1 ohne Lehrer oder nach dem Ende)."""
         return self._lehrer_nummer
 
+    # ------------------------------------------------------------ Zustand sichern (Kampfserver "sichern"/"laden")
+    def sichern(self) -> int:
+        """Den laufenden Kampf mitten in der jetzigen Entscheidung sichern (vor step); liefert die Kennung."""
+        if not self._laeuft:
+            raise RuntimeError("sichern() geht nur mitten in einem Kampf")
+        try:
+            n = self._austausch({"befehl": "sichern"})
+        except _Haenger:
+            raise RuntimeError("Der Kampfserver antwortet nicht auf sichern – Fallakte unter " + str(FALLABLAGE)) from None
+        if n.get("art") != "gesichert":
+            raise RuntimeError("Kampfserver: " + json.dumps(n, ensure_ascii=False))
+        self._gesichert[int(n["kennung"])] = (self._befehl, list(self._zuege), self._seite)
+        return int(n["kennung"])
+
+    def laden(self, kennung: int):
+        """Einen gesicherten Kampf fortsetzen (ein laufender wird verworfen) – wie reset(): (Beobachtung, info) der
+        Entscheidung, an der gesichert wurde."""
+        befehl, zuege, seite = self._gesichert.get(int(kennung), (self._befehl, [], self._seite))
+        try:
+            n = self._austausch({"befehl": "laden", "kennung": int(kennung)})
+        except _Haenger:
+            raise RuntimeError("Der Kampfserver antwortet nicht auf laden – Fallakte unter " + str(FALLABLAGE)) from None
+        if n.get("art") != "zug":
+            raise RuntimeError("Kampfserver: " + json.dumps(n, ensure_ascii=False))
+        self._befehl, self._zuege, self._seite = befehl, list(zuege), seite
+        self._laeuft = True
+        return self._beobachtung(n), self._info(n)
+
+    def freigeben(self, kennung: int) -> None:
+        """Eine Sicherung im Server löschen."""
+        self._gesichert.pop(int(kennung), None)
+        try:
+            n = self._austausch({"befehl": "freigeben", "kennung": int(kennung)})
+        except _Haenger:
+            raise RuntimeError("Der Kampfserver antwortet nicht auf freigeben – Fallakte unter " + str(FALLABLAGE)) from None
+        if n.get("art") != "frei":
+            raise RuntimeError("Kampfserver: " + json.dumps(n, ensure_ascii=False))
+
     def close(self) -> None:
         if getattr(self, "server", None) is not None:
             self.server.schliessen()
@@ -357,7 +403,7 @@ class KampfEnv(gym.Env):
             except OSError:
                 pass                             # die Akte ist Beleg, kein Grund, den Lauf zu verlieren
             self.server.abschiessen()
-            self.server = Kampfserver(self._godot, None, frist=self.frist, binaer=True)
+            self.server = Kampfserver(self._godot, None, frist=self.frist, binaer=True, beobachtung=self.beobachtung)
             raise _Haenger() from fehler
 
     def _beobachtung(self, n: dict) -> np.ndarray:

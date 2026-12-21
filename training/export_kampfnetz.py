@@ -73,7 +73,7 @@ def vorwaerts_dokument(doc: dict, b: np.ndarray) -> np.ndarray:
 
 def nachrechnen(doc: dict, modell, lagen: int) -> dict:
     from kampfenv import KampfEnv
-    env = KampfEnv(lernseite="wechselnd")
+    env = KampfEnv(lernseite="wechselnd", beobachtung=int(doc.get("beobachtung_fassung", 2)))
     gleich = n = 0
     b, info = env.reset(seed=11)
     while n < lagen:
@@ -101,22 +101,24 @@ def exportieren(ordner: Path, modellname: str = "bestes.zip", ziel: Path = ZIEL,
 
     from kampfenv.server import Kampfserver
     assert freigabe in FREIGABEN, freigabe
-    from kampfenv.stapelnetz import AKTIONEN, LAENGE, StapelNetz, dokument_gewichte, module_lesen
+    from kampfenv.stapelnetz import AKTIONEN, StapelNetz, dokument_gewichte, module_lesen
     modell = MaskablePPO.load(ordner / modellname, device="cpu")
     stapel = isinstance(modell.policy.mlp_extractor, StapelNetz)
-    with Kampfserver() as server:                      # die Fassungen von Beobachtung und Nummern nennt der Server
+    fassung = int(getattr(modell.policy.mlp_extractor, "fassung", 2)) if stapel else None   # Helden-Stufe 2
+    with Kampfserver(beobachtung=fassung) as server:   # die Fassungen von Beobachtung und Nummern nennt der Server
         info = server.info
     if stapel:
         netz = modell.policy.mlp_extractor
         module = module_lesen(netz, STELLEN)
-        passt = LAENGE == int(info["laenge"]) and AKTIONEN == int(info["aktionen"])
+        passt = netz.laenge == int(info["laenge"]) and AKTIONEN == int(info["aktionen"])
         gewichte = dokument_gewichte(module)
     else:
         schichten = schichten_lesen(modell)
         passt = schichten[0]["ein"] == int(info["laenge"]) and schichten[-1]["aus"] == int(info["aktionen"])
         gewichte = sum(len(s["w"]) + len(s["b"]) for s in schichten)
     assert passt, "das Netz passt nicht zu Beobachtung und Aktionsraum des Servers"
-    assert gewichte < 100_000, "L-080: unter 100 000 Gewichten"
+    # L-080: unter 100 000 Gewichten; Helden-Stufe 2: Fassung 3 bis zur Grenze der Liga (liga/einreichung_pruefen.py)
+    assert gewichte < (150_000 if fassung == 3 else 100_000), "zu viele Gewichte für den Port"
     bericht = json.load(open(ordner / "bericht.json", encoding="utf-8")) if (ordner / "bericht.json").is_file() else {}
     kurz = {"lauf": ordner.name, "modell": modellname}
     for teil in ["sammeln", "vortraining", "ppo"]:

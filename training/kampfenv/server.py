@@ -52,9 +52,10 @@ class Kampfserver:
     """Ein Serverprozess und eine Verbindung dazu. Als Kontextmanager benutzbar."""
 
     def __init__(self, godot: str | os.PathLike | None = None, port: int | None = None, start_frist: float = 90.0,
-                 frist: float = 60.0, binaer: bool = False):
+                 frist: float = 60.0, binaer: bool = False, beobachtung: int | None = None):
         """`frist`: so lange wartet `lesen()` auf eine Antwort, dann `TimeoutError` (KampfEnv macht daraus eine Fallakte).
-        `binaer`: die Beobachtung kommt als "b64" (float32, Base64) statt als Zahlenliste "b" (L-150, Protokoll 2)."""
+        `binaer`: die Beobachtung kommt als "b64" (float32, Base64) statt als Zahlenliste "b" (L-150, Protokoll 2).
+        `beobachtung`: Fassung der Beobachtung (Helden-Stufe 2: 3); None = Vorgabe des Kerns (2)."""
         self.port = port or freier_port()
         self.ausgabe: collections.deque[str] = collections.deque(maxlen=200)
         self.prozess = subprocess.Popen(
@@ -86,8 +87,13 @@ class Kampfserver:
         self.sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
         self.sock.settimeout(frist)
         self.puffer = b""
-        self.senden({"befehl": "info", "format": "f32"} if binaer else {"befehl": "info"})
+        frage = {"befehl": "info", "format": "f32"} if binaer else {"befehl": "info"}
+        if beobachtung is not None:
+            frage["beobachtung"] = int(beobachtung)
+        self.senden(frage)
         self.info = self.lesen()
+        if self.info.get("art") != "info":
+            raise RuntimeError(f"Der Kampfserver lehnt die Anfrage ab: {self.info}")
         if binaer and self.info.get("format") != "f32":
             raise RuntimeError("Der Kampfserver kennt das Format f32 nicht (Protokoll 2, L-150): " + str(self.info.get("protokoll")))
 

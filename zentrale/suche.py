@@ -10,14 +10,27 @@ kommt immer mit in die Kandidaten (Regelwissen als Vorschlag für die Suche). Di
 ausgespielten Kämpfen – die Heuristik kann also nichts erzwingen, sie verhindert nur, dass die Suche einen guten Zug
 übersieht, den das Netz für unwahrscheinlich hält.
 
+Gegnermix (PFSP, Linieneinstellung `gegner` in zentrale/dienst.py): Trägt ein Kampf des Pakets ein Feld "gegner"
+("wert", "gierig" oder "netz:<datei>"), spielt das Netz diesen Kampf – samt aller Ausspielungen der Suche – gegen
+diesen Gegner; ohne das Feld gegen `wert` wie bisher. Die Kennzahl `je_gegner` meldet je Gegner [Kämpfe, Siege] zurück
+(daraus rechnet der Dienst die PFSP-Gewichte der nächsten Runde).
+
 Paket "messen": das Netz spielt feste Paare (Seeds, beide Seiten) gegen einen Gegner ("wert", "gierig" oder
 "netz:<datei>") – für die Vorliga. Ergebnis je Kampf 1 / 0,5 / 0.
+
+Zustand sichern (Schalter `zustand`, Auftragsschlüssel "zustand" oder Umgebungsvariable KAMPF_SUCHE_ZUSTAND=1; Vorgabe
+aus): Statt für jede der k·m Ausspielungen den Kampf von Beginn an mit der Zugfolge nachzuspielen, hält die Simulation
+die Hauptlinie als Sicherung im Kampfserver ("sichern"/"laden", lernen/zustand_kopie.gd): je Suchzug wird die letzte
+Sicherung geladen, nur die Züge seitdem nachgespielt und neu gesichert; jede Ausspielung lädt diese Sicherung. Der Kampf
+nach dem Laden ist bitgleich derselbe wie nach dem Nachspielen (docs/helden/zustand.md) – die Suchzüge bleiben gleich,
+nur `schritte` (gezählte Simulationsschritte) wird kleiner.
 
 Alle Zufallszahlen hängen nur am Paket (Kampf-Seeds, Keim): dasselbe Paket mit demselben Netz liefert dieselben
 Suchzüge (Grundlage der Doppelprüfung – `python zentrale/doppelpruefung.py`).
 """
 from __future__ import annotations
 
+import os
 import sys
 import time
 from pathlib import Path
@@ -41,12 +54,15 @@ def ausgang(info: dict, seite: int) -> tuple[float, float]:
 
 
 class Sucher:
-    def __init__(self, netz: Netz, k: int, m: int, heuristik: str = "", max_aktionen: int = 300):
+    def __init__(self, netz: Netz, k: int, m: int, heuristik: str = "", max_aktionen: int = 300, zustand: bool = False):
         from kampfenv import KampfEnv
         self.netz, self.k, self.m = netz, int(k), int(m)
+        self.zustand = bool(zustand)
+        self._linie: tuple[int, int] | None = None                  # (Kennung, Länge des Präfixes) der Hauptlinie
         self.heuristik = heuristik
-        self.haupt = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen, lehrer=heuristik)
-        self.sim = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen)
+        f = int(netz.doc.get("beobachtung_fassung", 2))            # Helden-Stufe 2: Fassung des Netzes
+        self.haupt = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen, lehrer=heuristik, beobachtung=f)
+        self.sim = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen, beobachtung=f)
         self.schritte = 0
 
     def schliessen(self) -> None:
@@ -61,6 +77,30 @@ class Sucher:
             fertig = e1 or e2
         return info
 
+    def _linie_bis(self, opt: dict, praefix: list[int]) -> int:
+        """Zustand sichern: die Hauptlinie im Simulationsserver bis zu dieser Entscheidung bringen und sichern."""
+        if self._linie is None:
+            self.sim.reset(options=opt)
+            ab, alt = 0, None
+        else:
+            alt, ab = self._linie
+            self.sim.laden(alt)
+        for z in praefix[ab:]:
+            _, _, e1, e2, _ = self.sim.step(z)
+            self.schritte += 1
+            if e1 or e2:
+                raise RuntimeError("Nachspielen endete vor der Entscheidung – Kern nicht deterministisch?")
+        neu = self.sim.sichern()
+        if alt is not None:
+            self.sim.freigeben(alt)
+        self._linie = (neu, len(praefix))
+        return neu
+
+    def _linie_weg(self) -> None:
+        if self._linie is not None:
+            self.sim.freigeben(self._linie[0])
+            self._linie = None
+
     def suchen(self, opt: dict, praefix: list[int], b, maske, keim: int, vorschlag: int):
         p = self.netz.wahrscheinlichkeiten(b, maske)
         kandidaten = [int(i) for i in np.argsort(-p, kind="stable")[: self.k] if maske[i]]
@@ -68,15 +108,19 @@ class Sucher:
             kandidaten.append(int(vorschlag))
         werte = []
         seite = int(opt["lernseite"])
+        kennung = self._linie_bis(opt, praefix) if self.zustand else None
         for a in kandidaten:
             s_sieg = s_rest = 0.0
             for j in range(self.m):
-                bs, info = self.sim.reset(options=opt)
-                for z in praefix:
-                    bs, _, e1, e2, info = self.sim.step(z)
-                    self.schritte += 1
-                    if e1 or e2:
-                        raise RuntimeError("Nachspielen endete vor der Entscheidung – Kern nicht deterministisch?")
+                if kennung is not None:
+                    bs, info = self.sim.laden(kennung)
+                else:
+                    bs, info = self.sim.reset(options=opt)
+                    for z in praefix:
+                        bs, _, e1, e2, info = self.sim.step(z)
+                        self.schritte += 1
+                        if e1 or e2:
+                            raise RuntimeError("Nachspielen endete vor der Entscheidung – Kern nicht deterministisch?")
                 self.sim.wuerfel = (1_000_003 * (len(praefix) + 1) + 104_729 * j + keim) % (2**31 - 1)
                 bs, _, e1, e2, info = self.sim.step(a)
                 self.schritte += 1
@@ -88,10 +132,14 @@ class Sucher:
             werte.append((s_sieg, s_rest))
         return kandidaten, werte, [float(p[a]) for a in kandidaten]
 
-    def kampf(self, paar: dict, seite: int, seed: int, anteil: float, rng: np.random.Generator) -> dict:
+    def kampf(self, paar: dict, seite: int, seed: int, anteil: float, rng: np.random.Generator,
+              gegner: str | None = None) -> dict:
         from kampfenv.env import KampfOhneZug
         opt = {"paar": paar, "lernseite": int(seite), "kampf_seed": int(seed)}
+        if gegner:
+            opt["gegner"] = str(gegner)
         proben: list[dict] = []
+        self._linie_weg()
         try:
             b, info = self.haupt.reset(options=opt)
         except KampfOhneZug:
@@ -122,14 +170,21 @@ KAND_MAX = 6          # k ≤ 5 plus Vorschlag der Heuristik
 def suchen_paket(netz: Netz, auftrag: dict) -> tuple[dict, dict[str, np.ndarray]]:
     """Ein Paket vom Typ "suchen". Rückgabe: (Kennzahlen, Arrays für die npz-Datei)."""
     t0 = time.perf_counter()
-    s = Sucher(netz, auftrag["k"], auftrag["m"], auftrag.get("heuristik", ""))
+    zustand = auftrag.get("zustand")
+    if zustand is None:
+        zustand = os.environ.get("KAMPF_SUCHE_ZUSTAND", "") == "1"
+    s = Sucher(netz, auftrag["k"], auftrag["m"], auftrag.get("heuristik", ""), zustand=bool(zustand))
     rng = np.random.default_rng(int(auftrag["keim"]))
     proben, siege = [], []
+    je_gegner: dict[str, list] = {}
     try:
         for f in auftrag["kaempfe"]:
-            r = s.kampf(f["paar"], f["seite"], f["seed"], float(auftrag["anteil"]), rng)
+            r = s.kampf(f["paar"], f["seite"], f["seed"], float(auftrag["anteil"]), rng, f.get("gegner"))
             if not r["ohne_zug"]:
                 siege.append(r["sieg"])
+                g = je_gegner.setdefault(str(f.get("name_gegner", f.get("gegner", "wert"))), [0, 0.0])
+                g[0] += 1
+                g[1] += float(r["sieg"])
             proben += r["proben"]
     finally:
         s.schliessen()
@@ -154,7 +209,7 @@ def suchen_paket(netz: Netz, auftrag: dict) -> tuple[dict, dict[str, np.ndarray]
                                                and len(p["kand"]) > int(auftrag["k"])) for p in proben)),
                   "vorschlag_gewaehlt": int(sum(int(p["vorschlag"] >= 0 and p["bester"] == p["vorschlag"]
                                                     and p["bester"] != p["netz"]) for p in proben)),
-                  "schritte": s.schritte, "dauer_s": round(time.perf_counter() - t0, 1)}
+                  "je_gegner": je_gegner, "schritte": s.schritte, "dauer_s": round(time.perf_counter() - t0, 1)}
     return kennzahlen, arrays
 
 
@@ -163,7 +218,7 @@ def messen_paket(netz: Netz, auftrag: dict) -> dict:
     from kampfenv.env import KampfEnv, KampfOhneZug
     t0 = time.perf_counter()
     gegner = str(auftrag["gegner"])
-    env = KampfEnv(paare=[], gegner=gegner, max_aktionen=300)
+    env = KampfEnv(paare=[], gegner=gegner, max_aktionen=300, beobachtung=int(netz.doc.get("beobachtung_fassung", 2)))
     aus, schritte = [], 0
     try:
         for paar in auftrag["paare"]:

@@ -63,6 +63,15 @@ def plan_laden(name: str) -> tuple[dict, str]:
     return json.loads(roh.decode("utf-8")), hashlib.sha256(roh.replace(b"\r\n", b"\n")).hexdigest()[:12]
 
 
+def beobachtung_setzen(plan: dict) -> None:
+    """Helden-Stufe 2: `beobachtung` (Plan, oberste Ebene) wählt die Fassung der Beobachtung für alle Umgebungen dieses
+    Laufs, auch in Unterprozessen (KampfEnv liest KAMPF_BEOBACHTUNG). Ältere Pläne haben das Feld nicht: Fassung 2."""
+    if plan.get("beobachtung") is not None:
+        os.environ["KAMPF_BEOBACHTUNG"] = str(int(plan["beobachtung"]))
+    else:
+        os.environ.pop("KAMPF_BEOBACHTUNG", None)
+
+
 def bericht_lesen(ordner: Path) -> dict:
     p = ordner / "bericht.json"
     return json.load(open(p, encoding="utf-8")) if p.is_file() else {}
@@ -223,6 +232,19 @@ def stufe_ppo(ordner: Path, plan: dict) -> dict:
                       "abbrueche_anteil": round(letzte["abbrueche"] / max(1, letzte["kaempfe"]), 4)}}
 
 
+def experte_lernparameter(lp: dict) -> dict:
+    """Einstellungen von `expertenschleife.lernen` aus dem Plan-Feld experte.lernen. `ziel` ist "hart" (Vorgabe, wie
+    bisher: bester Zug bei Vorsprung, sonst der des Netzes) oder "weich" (Netz × exp(beta · (Sieg + lam · Rest)) über
+    die Kandidaten, Recherche zu Trainings-Plateaus); `beta` und `lam` gelten nur für das weiche Ziel."""
+    ziel = str(lp.get("ziel", "hart"))
+    if ziel not in ("hart", "weich"):
+        raise ValueError(f"experte.lernen.ziel muss 'hart' oder 'weich' sein, nicht {ziel!r}")
+    return {"marge": float(lp.get("marge", 0.25)), "marge_rest": float(lp.get("marge_rest", 0.05)),
+            "kl": float(lp.get("kl", 1.0)), "lernrate": float(lp.get("lernrate", 3e-5)),
+            "epochen": int(lp.get("epochen", 4)), "stapel": int(lp.get("stapel", 256)),
+            "ziel": ziel, "beta": float(lp.get("beta", 8.0)), "lam": float(lp.get("lam", 1.0))}
+
+
 def stufe_experte(ordner: Path, plan: dict) -> dict:
     """Die Expertenschleife (L-230, `expertenschleife.py`): `runden` Mal Suchzüge mit frischen Würfeln auf dem
     Armeewürfel des Trainings sammeln und das Netz darauf nachlernen. Beginnt beim besten PPO-Stand (`bestes.zip`, bleibt
@@ -275,10 +297,7 @@ def stufe_experte(ordner: Path, plan: dict) -> dict:
                 # Validierung), "letzter" = vom Stand der vorigen Runde aus
                 basis = start if lp.get("ab", "letzter") == "start" else modell
                 ex.lernen(SimpleNamespace(ordner=str(unter), name="", modell=str(basis), ausgabe=ziel.name,
-                                          marge=float(lp.get("marge", 0.25)), marge_rest=float(lp.get("marge_rest", 0.05)),
-                                          kl=float(lp.get("kl", 1.0)), lernrate=float(lp.get("lernrate", 3e-5)),
-                                          epochen=int(lp.get("epochen", 4)), stapel=int(lp.get("stapel", 256)),
-                                          ziel="hart", beta=8.0, lam=1.0))
+                                          **experte_lernparameter(lp)))
             modell = ziel
             fertig += 1
     finally:
@@ -632,6 +651,7 @@ def main() -> int:
         return stand(ordner)
     ordner.mkdir(parents=True, exist_ok=True)
     plan, pruefsumme = plan_laden(a.plan)
+    beobachtung_setzen(plan)
     if a.losgeloest:
         if a.was not in ("ppo", "experte"):
             ap.error("--losgeloest gibt es nur für die Stufen ppo und experte (die anderen dauern Minuten und laufen im Vordergrund)")

@@ -245,3 +245,20 @@ def test_vorlage_hat_sechs_linien_weich_hart_pfsp_pbt():
     assert int(plan["pbt"]["alle_runden"]) >= 1 and sorted(plan["pbt"]["faktoren"]) == [0.8, 1.2]
     for l in linien.values():
         assert 1 <= l["k"] <= 5 and l["kaempfe_je_runde"] >= l["kaempfe_je_paket"]
+
+
+def test_frist_folgt_dem_aufwand_nach_pbt(tmp_path):
+    import json
+    from dienst import Lager
+    lager = Lager(tmp_path / "z.db")
+    alt = {"k": 3, "m": 4, "kaempfe": [{}] * 4}
+    for i, dauer in enumerate([300, 400, 500, 600, 700]):
+        lager.db.execute("INSERT INTO pakete (typ, linie, zustand, vergeben_um, fertig_zeit, daten) VALUES "
+                         "('suchen', 'E', 'fertig', ?, ?, ?)", (1000.0 * i, 1000.0 * i + dauer, json.dumps(alt)))
+    assert lager.frist_fuer("suchen", "E", 3600.0, json.dumps(alt)) == 2000.0
+    neu = {"k": 5, "m": 10, "kaempfe": [{}] * 4}          # nach PBT: Netz und Suche einer stärkeren Linie
+    assert abs(lager.frist_fuer("suchen", "E", 3600.0, neu) - 2000.0 * 50 / 12) < 1e-6
+    lager.anlegen("suchen", "E", 9, "suchen", "h", neu)
+    p = lager.vergeben("w1", {"suchen": 3600})
+    frist = lager.db.execute("SELECT frist - vergeben_um FROM pakete WHERE id=?", (p["id"],)).fetchone()[0]
+    assert abs(frist - 2000.0 * 50 / 12) < 1.0

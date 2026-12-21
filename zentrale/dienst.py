@@ -137,20 +137,41 @@ class Lager:
             if r is None:
                 return None
             versuche = self.db.execute("SELECT versuche FROM pakete WHERE id=?", (r[0],)).fetchone()[0]
-            dauer = self.frist_fuer(r[1], r[4], float(frist.get(r[1], 1800))) * (1 + int(versuche))
+            dauer = self.frist_fuer(r[1], r[4], float(frist.get(r[1], 1800)), r[3]) * (1 + int(versuche))
             self.db.execute("UPDATE pakete SET zustand='vergeben', arbeiter=?, frist=?, vergeben_um=?, versuche=versuche+1 "
                             "WHERE id=?", (arbeiter, jetzt() + dauer, jetzt(), r[0]))
             return {"id": r[0], "typ": r[1], "netz": r[2], "daten": json.loads(r[3]), "linie": r[4], "runde": r[5], "zweck": r[6]}
 
-    def frist_fuer(self, typ: str, linie: str, vorgabe: float) -> float:
+    @staticmethod
+    def aufwand(typ: str, daten: str | dict | None) -> float:
+        """Grobe Rechenmenge eines Pakets: Suchen ∝ Kämpfe · k · m, Messen ∝ Paare · Seeds; unbekannt = 1."""
+        try:
+            d = json.loads(daten) if isinstance(daten, str) else daten
+            if typ == "suchen":
+                return float(max(1, len(d["kaempfe"])) * max(1, int(d["k"])) * max(1, int(d["m"])))
+            if typ == "messen":
+                return float(max(1, len(d["paare"])) * max(1, len(d["seeds"])))
+        except (TypeError, KeyError, ValueError):
+            pass
+        return 1.0
+
+    def frist_fuer(self, typ: str, linie: str, vorgabe: float, daten: str | dict | None = None) -> float:
         """Frist aus der gemessenen Dauer: das Vierfache des Medians der letzten 30 fertigen Pakete derselben Art und
         Linie, mindestens 10 min, höchstens 4 h; ohne genug Messungen die Vorgabe aus lauf.json. Ein neu vergebenes
-        Paket bekommt je früherem Versuch eine Frist mehr (Lauf 2: ein langes Paket wurde doppelt gerechnet)."""
-        rows = self.db.execute("SELECT fertig_zeit - vergeben_um FROM pakete WHERE typ=? AND linie=? AND zustand='fertig' "
-                               "AND vergeben_um IS NOT NULL ORDER BY id DESC LIMIT 30", (typ, linie)).fetchall()
+        Paket bekommt je früherem Versuch eine Frist mehr (Lauf 2: ein langes Paket wurde doppelt gerechnet).
+
+        Mit `daten` (dem Paket) zählt die Dauer je Aufwandseinheit (`aufwand`), mal dem Aufwand dieses Pakets: PBT ändert
+        k und m einer Linie (bis zum Vierfachen der Rechnung, wenn sie das Netz einer Linie mit größerer Suche übernimmt);
+        ohne diese Umrechnung liefen die ersten Pakete danach in die Frist und würden doppelt gerechnet."""
+        rows = self.db.execute("SELECT fertig_zeit - vergeben_um, daten FROM pakete WHERE typ=? AND linie=? AND "
+                               "zustand='fertig' AND vergeben_um IS NOT NULL ORDER BY id DESC LIMIT 30", (typ, linie)).fetchall()
         if len(rows) < 5:
             return vorgabe
-        return float(min(4 * 3600.0, max(600.0, 4.0 * float(np.median([x[0] for x in rows])))))
+        if daten is None:
+            median = float(np.median([x[0] for x in rows]))
+        else:
+            median = float(np.median([x[0] / self.aufwand(typ, x[1]) for x in rows])) * self.aufwand(typ, daten)
+        return float(min(4 * 3600.0, max(600.0, 4.0 * median)))
 
     def abgelaufen_zuruecklegen(self) -> int:
         with self.sperre:
@@ -423,6 +444,11 @@ class Steuerung:
         z["staerke"] = st[von]
         z["pbt_einst"] = neu
         z.setdefault("pbt", []).append(eintrag)
+        # Zeitschätzung der nächsten Runde: wird die Suche teurer, die gemessene Rundendauer mit hochrechnen (vorsichtig –
+        # lieber eine Runde weniger, als dass sie am Abschluss abgebrochen wird)
+        verh = (eintrag["nachher"]["k"] * eintrag["nachher"]["m"]) / max(1, int(vorher["k"]) * int(vorher["m"]))
+        if z.get("dauer_letzte"):
+            z["dauer_letzte"] = float(z["dauer_letzte"]) * max(1.0, verh)
         protokoll(self.lauf, f"Linie {name}: PBT – schwächste Linie ({100 * st[name]:.1f} % gegen wert) übernimmt das beste "
                              f"Netz von Linie {von} ({eintrag['netz_name']}, {100 * st[von]:.1f} %); variiert: "
                              + ", ".join(f"{k} {eintrag['vorher'][k]} → {eintrag['nachher'][k]:.3g}" if isinstance(eintrag['nachher'][k], float)

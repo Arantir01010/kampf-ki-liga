@@ -78,6 +78,11 @@ def zeit(t: float) -> str:
     return datetime.fromtimestamp(t).strftime("%d.%m.%Y %H:%M")
 
 
+def zahl(v) -> str:
+    """Kurz fürs Protokoll: Kommazahlen mit drei gültigen Stellen (Lernrate 0.000287 statt 0.00028665446399999995)."""
+    return f"{v:.3g}" if isinstance(v, float) else str(v)
+
+
 def protokoll(lauf: Path, text: str) -> None:
     zeile = f"{datetime.now().strftime('%Y-%m-%d %H:%M:%S')} {text}"
     print(zeile, flush=True)
@@ -451,8 +456,7 @@ class Steuerung:
             z["dauer_letzte"] = float(z["dauer_letzte"]) * max(1.0, verh)
         protokoll(self.lauf, f"Linie {name}: PBT – schwächste Linie ({100 * st[name]:.1f} % gegen wert) übernimmt das beste "
                              f"Netz von Linie {von} ({eintrag['netz_name']}, {100 * st[von]:.1f} %); variiert: "
-                             + ", ".join(f"{k} {eintrag['vorher'][k]} → {eintrag['nachher'][k]:.3g}" if isinstance(eintrag['nachher'][k], float)
-                                         else f"{k} {eintrag['vorher'][k]} → {eintrag['nachher'][k]}" for k in ("k", "m", "lernrate", "kl"))
+                             + ", ".join(f"{k} {zahl(eintrag['vorher'][k])} → {zahl(eintrag['nachher'][k])}" for k in ("k", "m", "lernrate", "kl"))
                              + f" (Faktoren {', '.join(f'{k} ×{v}' for k, v in faktoren.items())})")
         return eintrag
 
@@ -778,7 +782,7 @@ class Steuerung:
             for pb in l.get("pbt", []):
                 zeilen += ["", f"PBT nach Runde {pb['runde']}: Netz von Linie {pb['von']} ({pb['netz_name']}, "
                                f"{100 * pb['staerke_spender']:.1f} % gegen wert statt {100 * pb['staerke_vorher']:.1f} %) übernommen; "
-                               + ", ".join(f"{k} {pb['vorher'][k]} → {pb['nachher'][k]:.3g}" for k in ("k", "m", "lernrate", "kl")
+                               + ", ".join(f"{k} {zahl(pb['vorher'][k])} → {zahl(pb['nachher'][k])}" for k in ("k", "m", "lernrate", "kl")
                                            if pb['vorher'][k] is not None and pb['nachher'][k] is not None)]
             zeilen.append("")
         doppel = self.lager.lesen("doppel", {})

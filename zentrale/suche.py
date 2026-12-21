@@ -45,8 +45,9 @@ class Sucher:
         from kampfenv import KampfEnv
         self.netz, self.k, self.m = netz, int(k), int(m)
         self.heuristik = heuristik
-        self.haupt = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen, lehrer=heuristik)
-        self.sim = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen)
+        f = int(netz.doc.get("beobachtung_fassung", 2))            # Helden-Stufe 2: Fassung des Netzes
+        self.haupt = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen, lehrer=heuristik, beobachtung=f)
+        self.sim = KampfEnv(paare=[], gegner="wert", max_aktionen=max_aktionen, beobachtung=f)
         self.schritte = 0
 
     def schliessen(self) -> None:
@@ -163,7 +164,7 @@ def messen_paket(netz: Netz, auftrag: dict) -> dict:
     from kampfenv.env import KampfEnv, KampfOhneZug
     t0 = time.perf_counter()
     gegner = str(auftrag["gegner"])
-    env = KampfEnv(paare=[], gegner=gegner, max_aktionen=300)
+    env = KampfEnv(paare=[], gegner=gegner, max_aktionen=300, beobachtung=int(netz.doc.get("beobachtung_fassung", 2)))
     aus, schritte = [], 0
     try:
         for paar in auftrag["paare"]:

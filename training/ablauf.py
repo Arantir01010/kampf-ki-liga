@@ -63,6 +63,15 @@ def plan_laden(name: str) -> tuple[dict, str]:
     return json.loads(roh.decode("utf-8")), hashlib.sha256(roh.replace(b"\r\n", b"\n")).hexdigest()[:12]
 
 
+def beobachtung_setzen(plan: dict) -> None:
+    """Helden-Stufe 2: `beobachtung` (Plan, oberste Ebene) wählt die Fassung der Beobachtung für alle Umgebungen dieses
+    Laufs, auch in Unterprozessen (KampfEnv liest KAMPF_BEOBACHTUNG). Ältere Pläne haben das Feld nicht: Fassung 2."""
+    if plan.get("beobachtung") is not None:
+        os.environ["KAMPF_BEOBACHTUNG"] = str(int(plan["beobachtung"]))
+    else:
+        os.environ.pop("KAMPF_BEOBACHTUNG", None)
+
+
 def bericht_lesen(ordner: Path) -> dict:
     p = ordner / "bericht.json"
     return json.load(open(p, encoding="utf-8")) if p.is_file() else {}
@@ -632,6 +641,7 @@ def main() -> int:
         return stand(ordner)
     ordner.mkdir(parents=True, exist_ok=True)
     plan, pruefsumme = plan_laden(a.plan)
+    beobachtung_setzen(plan)
     if a.losgeloest:
         if a.was not in ("ppo", "experte"):
             ap.error("--losgeloest gibt es nur für die Stufen ppo und experte (die anderen dauern Minuten und laufen im Vordergrund)")

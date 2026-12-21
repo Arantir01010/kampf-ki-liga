@@ -73,7 +73,9 @@ def _teil_spielen(auftrag: dict) -> list[dict]:
     from kampfenv.env import KampfEnv, KampfOhneZug
     doc = json.loads(Path(auftrag["netz"]).read_text(encoding="utf-8"))
     politik = _politik(doc)
-    env = KampfEnv(paare=auftrag["paare"], gegner=auftrag["gegner"], max_aktionen=300)
+    # Helden-Stufe 2: die Lage in der Fassung, in der das Netz liest (das Gegnernetz rechnet im Kern seine eigene)
+    env = KampfEnv(paare=auftrag["paare"], gegner=auftrag["gegner"], max_aktionen=300,
+                   beobachtung=int(doc.get("beobachtung_fassung", 2)))
     aus = []
     try:
         for paar in auftrag["paare"]:

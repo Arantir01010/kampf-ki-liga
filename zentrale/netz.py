@@ -31,6 +31,11 @@ class Netz:
             doc = json.loads(Path(doc).read_text(encoding="utf-8"))
         assert int(doc.get("fassung", 1)) == 2, "nur Stapelnetz (Format 2)"
         self.doc = doc
+        # Helden-Stufe 2: Aufteilung des Vektors aus den Breiten (Fassung 2: 27 + 5, Fassung 3: 53 + 251)
+        h = int(doc["module"]["kodierer_eigen"][-1]["aus"])
+        self.merkmale = int(doc["module"]["kodierer_eigen"][0]["ein"])
+        self.glob = int(doc["module"]["lage"][0]["ein"]) - 4 * h
+        self.laenge = 2 * PLAETZE * self.merkmale + self.glob
         self.ketten = {}
         for name, schichten in doc["module"].items():
             self.ketten[name] = [(np.asarray(s["w"], np.float64).reshape(s["aus"], s["ein"]).T.copy(),
@@ -47,9 +52,10 @@ class Netz:
 
     def logits(self, x) -> np.ndarray:
         x = np.asarray(x, np.float64)
-        eigen = x[: PLAETZE * MERKMALE].reshape(PLAETZE, MERKMALE)
-        feind = x[PLAETZE * MERKMALE: 2 * PLAETZE * MERKMALE].reshape(PLAETZE, MERKMALE)
-        glob = x[2 * PLAETZE * MERKMALE:]
+        m = self.merkmale
+        eigen = x[: PLAETZE * m].reshape(PLAETZE, m)
+        feind = x[PLAETZE * m: 2 * PLAETZE * m].reshape(PLAETZE, m)
+        glob = x[2 * PLAETZE * m:]
         m_e, m_f = eigen[:, VORHANDEN] > 0.5, feind[:, VORHANDEN] > 0.5
         z_roh = self._kette("kodierer_eigen", eigen)
         w_roh = self._kette("kodierer_feind", feind)
@@ -87,10 +93,11 @@ def pruefen(doc_pfad: str, lagen: int = 200, keim: int = 1) -> float:
     rng = np.random.default_rng(keim)
     groesste = 0.0
     for _ in range(lagen):
-        x = rng.normal(size=2 * PLAETZE * MERKMALE + GLOBAL)
+        m = netz.merkmale
+        x = rng.normal(size=netz.laenge)
         for s in range(2 * PLAETZE):
-            x[s * MERKMALE + VORHANDEN] = float(rng.random() < 0.7)
-            x[s * MERKMALE + HANDELNDER] = 0.0
+            x[s * m + VORHANDEN] = float(rng.random() < 0.7)
+            x[s * m + HANDELNDER] = 0.0
         x[VORHANDEN] = 1.0
         x[HANDELNDER] = 1.0
         groesste = max(groesste, float(np.abs(netz.logits(x) - vorwaerts_stapel(doc["module"], x)).max()))

@@ -68,6 +68,8 @@ class KampfEnv(gym.Env):
     gegner        Regel der anderen Seite: "wert", "gierig", "gesucht", …
     max_aktionen  Reißleine des Kerns; ein abgebrochener Kampf endet mit truncated=True
     reihum        Paare der Reihe nach statt ausgelost (für Messungen)
+    beobachtung   Helden-Stufe 2: Fassung der Beobachtung, die der Server schreibt (3: mit Helden, Zaubern, Effekten,
+                  Maschinen – 993 Zahlen); None = Vorgabe des Kerns (Fassung 2, 383 Zahlen)
     lehrer        Name einer Regel ("wert"): jeder Zug trägt dann in info["lehrer"] die Nummer, die sie hier wählte
                   (Vortraining am Lehrer, L-040); kostet je Zug eine Bewertung mehr, deshalb nur auf Wunsch
     frist         Sekunden, die der Server für eine Antwort hat; danach Fallakte und Neustart (siehe oben)
@@ -88,8 +90,13 @@ class KampfEnv(gym.Env):
     def __init__(self, paare: list[dict] | None = None, lernseite: int | str = 0, gegner: str = "wert",
                  max_aktionen: int = 300, reihum: bool = False, godot: str | None = None, port: int | None = None,
                  lehrer: str = "", frist: float = 30.0, lehrer_durchgriff: list[str] | None = None,
-                 sieg_gewicht: float = 1.0):
+                 sieg_gewicht: float = 1.0, beobachtung: int | None = None):
         super().__init__()
+        # Helden-Stufe 2: Fassung der Beobachtung; ohne Angabe die Umgebungsvariable KAMPF_BEOBACHTUNG (setzt ein Plan mit
+        # "beobachtung": 3 in lernen_ppo.py für alle Umgebungen und Prozesse), sonst die Vorgabe des Kerns (2)
+        if beobachtung is None and os.environ.get("KAMPF_BEOBACHTUNG"):
+            beobachtung = int(os.environ["KAMPF_BEOBACHTUNG"])
+        self.beobachtung = beobachtung
         self.sieg_gewicht = float(sieg_gewicht)            # L-120: Gewicht des Endergebnisses in der Belohnung
         # L-120: gesetzt, würfelt der Kern vor dem nächsten Zug neu (Suche mit frischen Stichproben, Kampfserver "wuerfel");
         # step() verbraucht den Wert
@@ -126,7 +133,7 @@ class KampfEnv(gym.Env):
         self._maske_alt: np.ndarray | None = None
         self.max_aktionen = int(max_aktionen)
         self.reihum = reihum
-        self.server = Kampfserver(godot, port, frist=self.frist, binaer=True)
+        self.server = Kampfserver(godot, port, frist=self.frist, binaer=True, beobachtung=beobachtung)
         self.info_server: dict = self.server.info
         self.laenge = int(self.info_server["laenge"])
         self.aktionen = int(self.info_server["aktionen"])
@@ -357,7 +364,7 @@ class KampfEnv(gym.Env):
             except OSError:
                 pass                             # die Akte ist Beleg, kein Grund, den Lauf zu verlieren
             self.server.abschiessen()
-            self.server = Kampfserver(self._godot, None, frist=self.frist, binaer=True)
+            self.server = Kampfserver(self._godot, None, frist=self.frist, binaer=True, beobachtung=self.beobachtung)
             raise _Haenger() from fehler
 
     def _beobachtung(self, n: dict) -> np.ndarray:

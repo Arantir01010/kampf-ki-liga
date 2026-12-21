@@ -9,6 +9,21 @@ PLAETZE = 7
 MERKMALE = 27                                        # Fassung 2 (L-240): + zeit_bis_zug
 GLOBAL = 5
 LAENGE = 2 * PLAETZE * MERKMALE + GLOBAL           # 383, Rules_KI_Beobachtung.LAENGE (Fassung 1: 369)
+# Helden-Stufe 2: Fassung 3 (Rules_KI_Beobachtung.MERKMALE_F3, GLOBAL_F3) – je Fassung (Merkmale je Stapel, global)
+FASSUNGEN = {2: (MERKMALE, GLOBAL), 3: (53, 251)}
+
+
+def laenge(fassung: int = 2) -> int:
+    m, g = FASSUNGEN[int(fassung)]
+    return 2 * PLAETZE * m + g
+
+
+def aufteilung(module: dict[str, list[dict]]) -> tuple[int, int]:
+    """(Merkmale je Stapel, globale Zahlen) aus den Breiten eines Stapelnetzes – so rechnet dieselbe Funktion Netze
+    der Fassungen 2 und 3."""
+    m = int(module["kodierer_eigen"][0]["ein"])
+    h = int(module["kodierer_eigen"][-1]["aus"])
+    return m, int(module["lage"][0]["ein"]) - 4 * h
 AKTIONEN = 196                                       # Rules_KI_Aktionen.ANZAHL (Fassung 2)
 FELDER = 120
 ZAUBER = 4
@@ -35,9 +50,10 @@ def vorwaerts_stapel(module: dict[str, list[dict]], x):
         return a
 
     x = np.asarray(x, np.float64)
-    eigen = x[: PLAETZE * MERKMALE].reshape(PLAETZE, MERKMALE)
-    feind = x[PLAETZE * MERKMALE: 2 * PLAETZE * MERKMALE].reshape(PLAETZE, MERKMALE)
-    glob = x[2 * PLAETZE * MERKMALE:]
+    mz, _ = aufteilung(module)
+    eigen = x[: PLAETZE * mz].reshape(PLAETZE, mz)
+    feind = x[PLAETZE * mz: 2 * PLAETZE * mz].reshape(PLAETZE, mz)
+    glob = x[2 * PLAETZE * mz:]
     m_e, m_f = eigen[:, VORHANDEN] > 0.5, feind[:, VORHANDEN] > 0.5
     z_roh = np.stack([kette("kodierer_eigen", e) for e in eigen])
     w_roh = np.stack([kette("kodierer_feind", f) for f in feind])

@@ -38,30 +38,38 @@ ZAUBER = 4
 VORHANDEN, HANDELNDER = 0, 1                         # Merkmalsnummern (MERKMAL_NAMEN)
 
 
-def _kodierer(h: int) -> nn.Sequential:
-    return nn.Sequential(nn.Linear(MERKMALE, h), nn.Tanh(), nn.Linear(h, h), nn.Tanh())
+# Helden-Stufe 2: je Fassung der Beobachtung (Merkmale je Stapel, globale Zahlen) – wie kampfenv.netzrechnung
+FASSUNGEN = {2: (MERKMALE, GLOBAL), 3: (53, 251)}
+
+
+def _kodierer(h: int, merkmale: int = MERKMALE) -> nn.Sequential:
+    return nn.Sequential(nn.Linear(merkmale, h), nn.Tanh(), nn.Linear(h, h), nn.Tanh())
 
 
 class StapelNetz(nn.Module):
     """Aktor mit geteilten Gewichten je Stapel, Kritiker als Perzeptron. Liefert (Logits[196], Kritiker-Latent)."""
 
-    def __init__(self, h: int = 64, c: int = 112, kritiker: tuple[int, ...] = (128, 128), kritiker_art: str = "mlp"):
+    def __init__(self, h: int = 64, c: int = 112, kritiker: tuple[int, ...] = (128, 128), kritiker_art: str = "mlp",
+                 fassung: int = 2):
         super().__init__()
         assert kritiker_art in ("mlp", "stapel"), kritiker_art
         self.kritiker_art = kritiker_art
         self.h, self.c = h, c
-        self.kodierer_eigen = _kodierer(h)
-        self.kodierer_feind = _kodierer(h)
-        self.lage = nn.Sequential(nn.Linear(4 * h + GLOBAL, c), nn.Tanh(), nn.Linear(c, c), nn.Tanh())
+        self.fassung = int(fassung)                         # Helden-Stufe 2: Fassung der Beobachtung
+        self.merkmale, self.glob = FASSUNGEN[self.fassung]
+        self.laenge = 2 * PLAETZE * self.merkmale + self.glob
+        self.kodierer_eigen = _kodierer(h, self.merkmale)
+        self.kodierer_feind = _kodierer(h, self.merkmale)
+        self.lage = nn.Sequential(nn.Linear(4 * h + self.glob, c), nn.Tanh(), nn.Linear(c, c), nn.Tanh())
         self.kopf = nn.Linear(c, 2 + FELDER + ZAUBER)
         self.bewerter_feind = nn.Sequential(nn.Linear(c + h, h), nn.Tanh(), nn.Linear(h, 2 + ZAUBER))
         self.bewerter_eigen = nn.Sequential(nn.Linear(c + h, h), nn.Tanh(), nn.Linear(h, ZAUBER))
         schichten: list[nn.Module] = []
-        ein = LAENGE
+        ein = self.laenge
         if kritiker_art == "stapel":
-            self.kritiker_eigen = _kodierer(h)
-            self.kritiker_feind = _kodierer(h)
-            ein = 4 * h + GLOBAL
+            self.kritiker_eigen = _kodierer(h, self.merkmale)
+            self.kritiker_feind = _kodierer(h, self.merkmale)
+            ein = 4 * h + self.glob
         for n in kritiker:
             schichten += [nn.Linear(ein, n), nn.Tanh()]
             ein = n
@@ -73,12 +81,11 @@ class StapelNetz(nn.Module):
         """Die Teile, die der Port rechnet (und die L-080 zählt) – ohne den Kritiker."""
         return [self.kodierer_eigen, self.kodierer_feind, self.lage, self.kopf, self.bewerter_feind, self.bewerter_eigen]
 
-    @staticmethod
-    def _zerlegen(x: torch.Tensor):
-        n = x.shape[0]
-        eigen = x[:, : PLAETZE * MERKMALE].reshape(n, PLAETZE, MERKMALE)
-        feind = x[:, PLAETZE * MERKMALE: 2 * PLAETZE * MERKMALE].reshape(n, PLAETZE, MERKMALE)
-        return eigen, feind, x[:, 2 * PLAETZE * MERKMALE:]
+    def _zerlegen(self, x: torch.Tensor):
+        n, m = x.shape[0], self.merkmale
+        eigen = x[:, : PLAETZE * m].reshape(n, PLAETZE, m)
+        feind = x[:, PLAETZE * m: 2 * PLAETZE * m].reshape(n, PLAETZE, m)
+        return eigen, feind, x[:, 2 * PLAETZE * m:]
 
     @staticmethod
     def _verdichten(eigen, feind, glob, z_roh, w_roh):
@@ -94,9 +101,7 @@ class StapelNetz(nn.Module):
 
     def forward_actor(self, x: torch.Tensor) -> torch.Tensor:
         n = x.shape[0]
-        eigen = x[:, : PLAETZE * MERKMALE].reshape(n, PLAETZE, MERKMALE)
-        feind = x[:, PLAETZE * MERKMALE: 2 * PLAETZE * MERKMALE].reshape(n, PLAETZE, MERKMALE)
-        glob = x[:, 2 * PLAETZE * MERKMALE:]
+        eigen, feind, glob = self._zerlegen(x)
         m_e = (eigen[:, :, VORHANDEN:VORHANDEN + 1] > 0.5).to(x.dtype)
         m_f = (feind[:, :, VORHANDEN:VORHANDEN + 1] > 0.5).to(x.dtype)
         z_roh, w_roh = self.kodierer_eigen(eigen), self.kodierer_feind(feind)
@@ -138,7 +143,11 @@ class StapelPolitik(MaskableActorCriticPolicy):
         return {**super()._get_constructor_parameters(), "stapel_kwargs": self.stapel_kwargs}
 
     def _build_mlp_extractor(self) -> None:
-        self.mlp_extractor = StapelNetz(**(getattr(self, "stapel_kwargs", None) or {}))
+        kw = dict(getattr(self, "stapel_kwargs", None) or {})
+        if "fassung" not in kw:                              # Helden-Stufe 2: Fassung aus der Länge der Beobachtung
+            n = int(self.observation_space.shape[0])
+            kw["fassung"] = next((f for f, (m, g) in FASSUNGEN.items() if 2 * PLAETZE * m + g == n), 2)
+        self.mlp_extractor = StapelNetz(**kw)
 
     def _build(self, lr_schedule) -> None:
         super()._build(lr_schedule)

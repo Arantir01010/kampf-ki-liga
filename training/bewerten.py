@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -40,8 +41,11 @@ def kern_info() -> dict:
 
 def fassung_pruefen(aktionen: int, was: str, aktionen_fassung: int | None = None, beobachtung_fassung: int | None = None) -> None:
     """I-520: ein Netz, das für eine andere Nummerierung oder Beobachtung gelernt wurde, kann der Kern nicht messen --
-    lieber eine klare Meldung als ein Formfehler mitten im Kampf. Ein neuer Lauf nach ABLAUF.md erzeugt ein passendes."""
+    lieber eine klare Meldung als ein Formfehler mitten im Kampf. Ein neuer Lauf nach ABLAUF.md erzeugt ein passendes.
+    Helden-Stufe 2: Der Kern liest mehrere Fassungen der Beobachtung (`beobachtung_fassungen`)."""
     info = kern_info()
+    if beobachtung_fassung is not None and int(beobachtung_fassung) in [int(f) for f in info.get("beobachtung_fassungen", [])]:
+        info = dict(info, beobachtung_fassung=int(beobachtung_fassung))
     passt = int(aktionen) == int(info["aktionen"])
     if aktionen_fassung is not None and int(aktionen_fassung) != int(info["aktionen_fassung"]): passt = False
     if beobachtung_fassung is not None and int(beobachtung_fassung) != int(info["beobachtung_fassung"]): passt = False
@@ -76,6 +80,8 @@ def politik_kampfnetz(pfad: Path):
     # L-120: Perzeptron (Format 1, `schichten`) oder Stapelnetz (Format 2, `module`) -- die Rechnung wählt das Dokument
     ausgang = int(doc["ausgang"]) if "ausgang" in doc else int(doc["schichten"][-1]["aus"])
     fassung_pruefen(ausgang, f"Netz {pfad}", doc.get("aktionen_fassung"), doc.get("beobachtung_fassung"))
+    if int(doc.get("beobachtung_fassung", 2)) != 2:                 # Helden-Stufe 2: Umgebungen in der Fassung des Netzes
+        os.environ["KAMPF_BEOBACHTUNG"] = str(int(doc["beobachtung_fassung"]))
 
     def wahl(b, maske, info) -> int:
         return int(np.argmax(np.where(maske, vorwaerts_dokument(doc, b), -np.inf)))

@@ -13,6 +13,7 @@
 ## Protokoll: je Nachricht eine JSON-Zeile, UTF-8, `\n` am Ende. Ein Client je Verbindung, beliebig viele Kämpfe.
 ##
 ##   → {"befehl": "info"}                    (mit "format": "f32" kommt die Beobachtung danach als "b64", siehe unten)
+##      Helden-Stufe 2: mit "beobachtung": 3 schreibt der Server für diese Verbindung die Fassung 3 (Vorgabe 2)
 ##   ← {"art": "info", "protokoll": 2, "format": "liste", "beobachtung_fassung": 2, "aktionen_fassung": 2, "laenge": 383, "aktionen": 196,
 ##      "merkmale": […], "global": […], "plaetze": 7, "spalten": 12, "zeilen": 10, "schuss_ab": 2, "nahkampf_ab": 9, "feld_ab": 16}
 ##   → {"befehl": "reset", "armee_a": [{"key": "Haven/Archer", "count": 20}, …], "armee_b": […], "seed": 7,
@@ -28,6 +29,8 @@
 ##      (−1, wenn ihre Wahl keine Nummer hat, etwa eine aktivierte Fähigkeit). Für das Vortraining am Lehrer (L-040).
 ##      mit "format": "f32" (L-150) statt "b" der Schlüssel "b64": die 369 Zahlen als float32, little-endian, Base64 –
 ##      ungerundet und ohne Zahlenliste im JSON (Protokoll 2; ohne Angabe bleibt es bei "b", Protokoll 1 lesbar)
+##      Helden-Stufe 2: mit "pruef_netz": <Datei> im reset trägt jeder Zug dazu "pruef_werte" (die Aktionswerte dieses
+##      Netzes im Kern, Rules_KI_Netz) und "pruef_nummer" -- für den Gleichheitstest Python gegen Godot
 ##   → {"befehl": "step", "aktion": 9}
 ##      L-120: mit "wuerfel": <n> setzt der Server den Zufall des Kerns vor diesem Zug neu. Für die Suche: Das
 ##      Nachspielen bis hierher bleibt gleich, ab hier ist der Ausgang eine frische Stichprobe statt des echten
@@ -63,6 +66,7 @@ var _peer: StreamPeerTCP = null
 var _puffer := PackedByteArray()
 var _getrennt := false
 var _f32 := false                  # L-150: Beobachtung als Base64-float32 statt als Zahlenliste (je Verbindung)
+var _fassung: int = Beob.FASSUNG   # Helden-Stufe 2: Fassung der Beobachtung (je Verbindung, "beobachtung" in info)
 var _netze: Dictionary = {}        # L-120: Gegnernetze der Liga, Pfad -> Rules_KI_Netz
 
 
@@ -98,6 +102,7 @@ func _run() -> void:
 			_puffer = PackedByteArray()
 			_getrennt = false
 			_f32 = false
+			_fassung = Beob.FASSUNG
 			_bedienen()
 			_peer = null
 			if einmal: break
@@ -153,16 +158,12 @@ func _bedienen() -> void:
 		match str(n.get("befehl", "")):
 			"info":
 				_f32 = str(n.get("format", "")) == "f32"
-				_senden({"art": "info", "protokoll": 2, "format": "f32" if _f32 else "liste",
-					"beobachtung_fassung": Beob.FASSUNG,
-					"aktionen_fassung": Akt.FASSUNG, "laenge": Beob.LAENGE,
-					"aktionen": Akt.ANZAHL, "merkmale": Beob.MERKMAL_NAMEN,
-					"zauber_ab": Akt.ZAUBER_AB, "zauber_slots": Akt.ZAUBER_SLOTS, "zauber_ziele": Akt.ZAUBER_ZIELE,   # I-520
-					"global": Beob.GLOBAL_NAMEN,
-					# L-030: die Aufteilung der Nummern und des Vektors -- Python legt nichts davon selbst fest
-					"plaetze": Beob.PLAETZE, "spalten": Beob.SPALTEN, "zeilen": Beob.ZEILEN,
-					"verteidigen": Akt.VERTEIDIGEN, "warten": Akt.WARTEN, "schuss_ab": Akt.SCHUSS_AB,
-					"nahkampf_ab": Akt.NAHKAMPF_AB, "feld_ab": Akt.FELD_AB})
+				var f := int(n.get("beobachtung", Beob.FASSUNG))
+				if not Beob.FASSUNGEN.has(f):
+					_senden({"art": "fehler", "grund": "Beobachtung Fassung %d gibt es nicht (%s)" % [f, str(Beob.FASSUNGEN)]})
+				else:
+					_fassung = f
+					_info_senden()
 			"reset":
 				_kampf(n)
 			"held":                           # Helden-Stufe 1: den gebauten Helden zeigen (Tests, Prüfung der Würfel)
@@ -182,6 +183,19 @@ func _bedienen() -> void:
 				return
 			_:
 				_senden({"art": "fehler", "grund": "unbekannter Befehl: %s" % str(n.get("befehl", ""))})
+
+
+func _info_senden() -> void:
+	_senden({"art": "info", "protokoll": 2, "format": "f32" if _f32 else "liste",
+		"beobachtung_fassung": _fassung, "beobachtung_fassungen": Beob.FASSUNGEN,
+		"aktionen_fassung": Akt.FASSUNG, "laenge": Beob.laenge(_fassung),
+		"aktionen": Akt.ANZAHL, "merkmale": Beob.merkmal_namen(_fassung),
+		"zauber_ab": Akt.ZAUBER_AB, "zauber_slots": Akt.ZAUBER_SLOTS, "zauber_ziele": Akt.ZAUBER_ZIELE,   # I-520
+		"global": Beob.global_namen(_fassung),
+		# L-030: die Aufteilung der Nummern und des Vektors -- Python legt nichts davon selbst fest
+		"plaetze": Beob.PLAETZE, "spalten": Beob.SPALTEN, "zeilen": Beob.ZEILEN,
+		"verteidigen": Akt.VERTEIDIGEN, "warten": Akt.WARTEN, "schuss_ab": Akt.SCHUSS_AB,
+		"nahkampf_ab": Akt.NAHKAMPF_AB, "feld_ab": Akt.FELD_AB})
 
 
 # ---------------------------------------------------------------- ein Kampf
@@ -309,6 +323,15 @@ func _kampf(n: Dictionary) -> void:
 		if str(gegner_netz.fehler) != "":
 			_senden({"art": "fehler", "grund": "Gegnernetz %s: %s" % [pfad, gegner_netz.fehler]}); return
 		gegner = "wert"
+	# Helden-Stufe 2: "pruef_netz": <Datei> -- je Zug der Lernseite rechnet der Kern dieses Netz auf derselben Lage mit
+	# (Rules_KI_Netz, in seiner Fassung) und schickt Werte und Nummer mit: der Gleichheitstest Python gegen Godot.
+	var pruef_netz = null
+	if n.has("pruef_netz"):
+		var pp := str(n.pruef_netz)
+		if not _netze.has(pp): _netze[pp] = Rules_KI_Netz.laden(pp)
+		pruef_netz = _netze[pp]
+		if str(pruef_netz.fehler) != "":
+			_senden({"art": "fehler", "grund": "Prüfnetz %s: %s" % [pp, pruef_netz.fehler]}); return
 	var opts := {"seed": int(n.get("seed", 0)), "ki_a": gegner, "ki_b": gegner}
 	for schluessel in ["held_a", "held_b", "max_stufe", "held_handelt", "schwierigkeit"]:
 		if n.has(schluessel): opts[schluessel] = n[schluessel]
@@ -347,10 +370,10 @@ func _kampf(n: Dictionary) -> void:
 		var zug := {"art": "zug", "seite": seite, "stapel": str(lage.handelnder.get("id", "")),
 			"erlaubt": Akt.erlaubte(m), "r": snappedf(r, 0.00001)}
 		if _f32:
-			zug["b64"] = Marshalls.raw_to_base64(Beob.vektor(lage).to_byte_array())
+			zug["b64"] = Marshalls.raw_to_base64(Beob.vektor(lage, _fassung).to_byte_array())
 		else:
 			var b: Array = []
-			for x in Beob.vektor(lage): b.append(snappedf(x, 0.0001))
+			for x in Beob.vektor(lage, _fassung): b.append(snappedf(x, 0.0001))
 			zug["b"] = b
 		# L-040: die Wahl einer benannten Regel als Nummer -- `wahl_nach_regel` liest nur die Lage, würfelt nicht.
 		# Wählt sie etwas, wofür es keine Nummer gibt, wird ohne diese Möglichkeiten noch einmal gefragt: der Lehrer
@@ -367,6 +390,11 @@ func _kampf(n: Dictionary) -> void:
 				ohne.erase("gating")
 				wl = Rules_KI_Kampf.wahl_nach_regel(lehrer, ohne)
 			zug["lehrer"] = Akt.wahl_zu_nummer(lage, wl)
+		if pruef_netz != null:
+			var pw: Array = []
+			for x in pruef_netz.werte(Beob.vektor(lage, pruef_netz.beob_fassung)): pw.append(x)
+			zug["pruef_werte"] = pw
+			zug["pruef_nummer"] = pruef_netz.nummer(lage)
 		_senden(zug)
 		var antwort := _nachricht()
 		if antwort.is_empty() or str(antwort.get("befehl", "")) != "step":

@@ -3451,7 +3451,16 @@ func lage(s: Stapel) -> Dictionary:
 		"gating": gating_lage(s),         # K-560: {} oder {feld, spanne}
 		"bauwerke": bauwerk_lage(s),      # K-600: [{ziel, feld, kosten, turm}] -- nur der Zyklop in der Belagerung
 		"dreier": dreier_lage(s.seite),   # I-350: im Duell 3x3 die wartenden Armeen
-		"rueckzug": rueckzug_lage(s.seite)}   # I-925: die Rückzugsfrage auch im Zug eines Stapels (57_nutzerkaempfe Kampf 7)
+		"rueckzug": rueckzug_lage(s.seite),   # I-925: die Rückzugsfrage auch im Zug eines Stapels (57_nutzerkaempfe Kampf 7)
+		# Helden-Stufe 2: für die Beobachtung Fassung 3 (Rules_KI_Beobachtung) -- Verweise, nichts wird kopiert
+		"helden": helden, "held_eff": held_eff, "held_zeit": {0: _held_zeit(0), 1: _held_zeit(1)}}
+
+
+## Helden-Stufe 2: Zeit bis zum nächsten Zug des Helden einer Seite, wie `zeit_bis_zug` für Stapel.
+func _held_zeit(seite: int) -> float:
+	var c = held_comb.get(seite)
+	if c == null or float(c.initiative) <= 0.0: return ZEIT_UNBEKANNT
+	return maxf(0.0, 1.0 - float(c.atb)) * Rules_ATB.BASE_INITIATIVE / float(c.initiative)
 
 
 ## K-800: Der erste Zug der Seite ohne Helden [Messung am Original 24.09.2026, `aufstellung_k800_*` und K-790]:
@@ -3522,6 +3531,7 @@ func ki_stapel(s: Stapel) -> Dictionary:
 		# Kreaturen ihm fehlen (Heilung) und was ein Zelt je Zug heilt (Bedrohung).
 		"start_anzahl": s.start_anzahl,
 		"effekte": s.effekte.map(func(e): return str(e.id)),
+		"effekt_liste": s.effekte,                       # Helden-Stufe 2: Dauer und Stärke für die Fassung 3 (Verweis)
 		"segen": s.effekte.filter(func(e): return bool(e.positive)).size(),
 		"flueche": s.effekte.filter(func(e): return not bool(e.positive)).size(),
 		"heilung": Rules_Kriegsmaschinen.heilung(s.stufe, held_von(s)) if s.maschine == Rules_Kriegsmaschinen.ZELT and s.einsaetze > 0 else 0}

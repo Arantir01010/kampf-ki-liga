@@ -20,6 +20,9 @@ ENTWURFSPLAENE = {"l120_a": "8555e024145d", "l120_b": "beff008ff54d", "l120_c": 
                   "l250_a": "ad371973d425",          # l250_a: l240_b ohne Experte, GPU, breiteres Stapelnetz (Forschung, L-250)
                   "l250_b": "d8b6c8bba469",          # l250_b: l250_a mit 16 statt 8 Mio. PPO-Schritten (Forschung, L-250)
                   "l290_a": "d77bac312aa4"}          # l290_a: l240_b mit Helden und Ködern im Armeewürfel (Plan-Feld armeen, L-290)
+# Helden-Stufe 3: Pläne in Beobachtung Fassung 3 – wie die Entwurfspläne, nur die Abnahme-Schranke `gewichte` folgt der
+# Grenze für Fassung 3 (150 000 statt 100 000, Stufe 2).
+F3PLAENE = {"helden_f3": "e64cff44336a"}     # helden_f3: l290_a in Fassung 3 mit Heldenwürfel (Plan-Felder beobachtung, armeen.helden)
 
 ERWARTETE_SCHRANKEN = {
     "gegenprobe": {"lehrer_siegquote", "zufall_siegquote", "ungueltig"},
@@ -52,7 +55,50 @@ def test_entwurfsplaene_sind_festgeschrieben_und_messen_wie_der_standard(name):
     assert plan["ppo"]["pruef_seeds"] == standard["ppo"]["pruef_seeds"] and plan["ppo"]["gegner"] == standard["ppo"]["gegner"]
 
 
-@pytest.mark.parametrize("name", ["standard", "probe", *sorted(ENTWURFSPLAENE)])
+@pytest.mark.parametrize("name", sorted(F3PLAENE))
+def test_f3plaene_sind_festgeschrieben_und_messen_wie_der_standard(name):
+    """Helden-Stufe 3: dieselben Schranken und Messungen wie der Standard, nur `gewichte` bis 149 999 (Fassung 3)."""
+    plan, pruefsumme = ablauf.plan_laden(name)
+    standard, _ = ablauf.plan_laden("standard")
+    assert pruefsumme == F3PLAENE[name], f"plaene/{name}.json wurde geändert"
+    assert plan["beobachtung"] == 3 and plan["netz"] == "stapel"
+    for teil in ["latte", "abnahme", "sammeln", "vortraining"]:
+        assert plan[teil] == standard[teil], f"{name}: '{teil}' weicht vom Standardplan ab"
+    for stufe, schranken in standard["schranken"].items():
+        for k, s in schranken.items():
+            if (stufe, k) == ("abnahme", "gewichte"):
+                assert plan["schranken"][stufe][k]["grenze"] == 149999 and plan["schranken"][stufe][k]["art"] == "max"
+            else:
+                assert plan["schranken"][stufe][k] == s, f"{name}: Schranke {stufe}.{k}"
+    assert set(plan["schranken"]) - set(standard["schranken"]) == ({"experte"} if "experte" in plan else set())
+    assert plan["ppo"]["pruef_seeds"] == standard["ppo"]["pruef_seeds"] and plan["ppo"]["gegner"] == standard["ppo"]["gegner"]
+
+
+def test_helden_f3_baut_heldenwuerfel_und_fassung3(monkeypatch):
+    """Das Plan-Feld armeen.helden (JSON true) kommt als Heldenwuerfel im Würfel von Sammeln, PPO und Expertenschleife
+    an (lernen_ppo.wuerfel_bauen), und beobachtung_setzen stellt alle Umgebungen des Laufs auf Fassung 3."""
+    import numpy as np
+
+    import lernen_ppo
+    from kampfenv.armeen import Heldenwuerfel
+    plan, _ = ablauf.plan_laden("helden_f3")
+    assert plan["armeen"]["helden"] is True
+    w = lernen_ppo.wuerfel_bauen(armeen=plan["armeen"])
+    assert isinstance(w.helden, Heldenwuerfel) and w.helden_anteil == 0.8 and w.helden_gleich == 0.3
+    rng = np.random.default_rng(5)
+    paare = [w(rng) for _ in range(200)]
+    mit = sum("held_neu_a" in p and "held_neu_b" in p for p in paare)
+    assert 130 <= mit <= 190, mit
+    assert all("name" in p["held_neu_a"] for p in paare if "held_neu_a" in p), "benannte Helden aus dem Heldenwürfel"
+    monkeypatch.delenv("KAMPF_BEOBACHTUNG", raising=False)
+    ablauf.beobachtung_setzen(plan)
+    import os
+    assert os.environ["KAMPF_BEOBACHTUNG"] == "3"
+    ablauf.beobachtung_setzen(ablauf.plan_laden("l290_a")[0])
+    assert "KAMPF_BEOBACHTUNG" not in os.environ
+
+
+@pytest.mark.parametrize("name", ["standard", "probe", *sorted(ENTWURFSPLAENE), *sorted(F3PLAENE)])
 def test_plaene_sind_vollstaendig(name):
     plan, _ = ablauf.plan_laden(name)
     for stufe, erwartet in ERWARTETE_SCHRANKEN.items():

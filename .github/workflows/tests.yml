@@ -29,7 +29,7 @@ jobs:
           ! grep -E "SCRIPT ERROR|Parse Error" import.log
       - name: Kampfserver und Umgebung (ohne PyTorch)
         working-directory: training
-        run: python -m pytest -q tests/test_kampfenv.py tests/test_kampfserver_held.py tests/test_fassung3.py tests/test_taktik.py tests/test_ablauf.py -k "not vecenv_spielt and not freies_sammeln"
+        run: python -m pytest -q tests/test_kampfenv.py tests/test_kampfserver_held.py tests/test_fassung3.py tests/test_liga_helden.py tests/test_zustand.py tests/test_taktik.py tests/test_ablauf.py -k "not vecenv_spielt and not freies_sammeln"
       - name: Kurzer Liga-Probelauf mit einem verrauschten Startnetz
         run: |
           mkdir -p einreichungen/probe/rauschen
@@ -46,6 +46,6 @@ jobs:
           open("einreichungen/probe/rauschen/rezept.md", "w").write("Probelauf der Liga im Test. " * 10)
           PY
           set +e
-          python liga/liga.py einreichungen/probe/rauschen --paare 8 --seeds 1 --gegenprobe 4
+          python liga/liga.py einreichungen/probe/rauschen --paare 8 --seeds 1 --gegenprobe 4 --helden-paare 8 --helden-gegenprobe 4
           rc=$?
           [ $rc -le 1 ]

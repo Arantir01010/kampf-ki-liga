@@ -101,6 +101,19 @@ export KAMPFKERN_GODOT=$HOME/godot/Godot_v4.7.2-stable_linux.x86_64
 .arbeiter/bin/python zentrale/arbeiter.py --dienst http://<zentrale>:8765 --geheim <wort> --name keller1
 ```
 
+**Vor der ersten Teilnahme: Probelauf Bitgleichheit** (rund eine Minute, Anleitung `docs/helden/bitgleich.md`) –
+derselbe Git-Stand wie die Zentrale, dann
+
+```powershell
+.arbeiter\Scripts\python werkzeuge\bitgleich.py --aus bitgleich_buero1.json --vergleich docs\helden\bitgleich_referenz.json
+```
+
+Nur bei `GLEICH` mitrechnen lassen; bei `UNGLEICH` beide Dateien an den Hauptstrang geben.
+
+Suchpakete mit `"zustand": true` (oder `KAMPF_SUCHE_ZUSTAND=1` beim Arbeiter) laden die Hauptlinie im Kampfserver,
+statt sie je Ausspielung nachzuspielen – gleiche Suchzüge, rund doppelt so schnell (`docs/helden/zustand.md`). Erst
+setzen, wenn alle Arbeiter einen Kern mit `sichern`/`laden` haben.
+
 Mehrere Arbeiter auf einem Rechner: denselben Befehl mehrmals mit verschiedenen `--name` starten, höchstens einen je
 Kern. Der Arbeiter holt das jeweils aktuelle Netz selbst über `/netz/<hash>` und endet, wenn der Dienst `ende` meldet.
 Ein langsamer Rechner schadet nicht: seine Pakete brauchen länger, die Frist richtet sich nach den gemessenen Dauern,

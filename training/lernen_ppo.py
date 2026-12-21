@@ -244,7 +244,11 @@ def vortraining(a: argparse.Namespace, ordner: Path) -> None:
           f"Politikteil ==", flush=True)
     # L-250: `forschung` (Plan) erlaubt ein größeres Netz – es wird gemessen, nie in den Port übernommen (die Abnahme
     # prüft die Grenze als Schranke `gewichte`)
-    assert gewichte < 100_000 or getattr(a, "forschung", False), "L-080: das Politiknetz bleibt unter 100 000 Gewichten"
+    # Helden-Stufe 3: in Beobachtung Fassung 3 gilt die Grenze von Export und Liga für Fassung 3 (150 000, Stufe 2)
+    fassung = int(getattr(politik.mlp_extractor, "fassung", 2)) if netz == "stapel" else 2
+    grenze = 150_000 if fassung == 3 else 100_000
+    assert gewichte < grenze or getattr(a, "forschung", False), \
+        f"L-080: das Politiknetz bleibt unter {grenze} Gewichten (Beobachtung Fassung {fassung})"
     optimierer = torch.optim.Adam(politik.parameters(), lr=a.lernrate_vor)
     plan = torch.optim.lr_scheduler.CosineAnnealingLR(optimierer, T_max=a.epochen, eta_min=a.lernrate_vor / 50)
     tb, tm, tl, tg = (torch.as_tensor(x).to(geraet) for x in (b, m, l, g))

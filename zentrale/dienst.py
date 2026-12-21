@@ -93,6 +93,9 @@ class Lager:
         CREATE TABLE IF NOT EXISTS zustand (schluessel TEXT PRIMARY KEY, wert TEXT);
         CREATE TABLE IF NOT EXISTS arbeiter (name TEXT PRIMARY KEY, zuletzt REAL, pakete INTEGER DEFAULT 0, schritte INTEGER DEFAULT 0);
         """)
+        spalten = {r[1] for r in self.db.execute("PRAGMA table_info(pakete)")}
+        if "vergeben_um" not in spalten:                    # ältere Datenbanken (Lauf 2) weiterlesen
+            self.db.execute("ALTER TABLE pakete ADD COLUMN vergeben_um REAL")
 
     def lesen(self, schluessel: str, vorgabe=None):
         with self.sperre:
@@ -119,9 +122,21 @@ class Lager:
                                 "ORDER BY prio DESC, id LIMIT 1").fetchone()
             if r is None:
                 return None
-            self.db.execute("UPDATE pakete SET zustand='vergeben', arbeiter=?, frist=?, versuche=versuche+1 WHERE id=?",
-                            (arbeiter, jetzt() + float(frist.get(r[1], 1800)), r[0]))
+            versuche = self.db.execute("SELECT versuche FROM pakete WHERE id=?", (r[0],)).fetchone()[0]
+            dauer = self.frist_fuer(r[1], r[4], float(frist.get(r[1], 1800))) * (1 + int(versuche))
+            self.db.execute("UPDATE pakete SET zustand='vergeben', arbeiter=?, frist=?, vergeben_um=?, versuche=versuche+1 "
+                            "WHERE id=?", (arbeiter, jetzt() + dauer, jetzt(), r[0]))
             return {"id": r[0], "typ": r[1], "netz": r[2], "daten": json.loads(r[3]), "linie": r[4], "runde": r[5], "zweck": r[6]}
+
+    def frist_fuer(self, typ: str, linie: str, vorgabe: float) -> float:
+        """Frist aus der gemessenen Dauer: das Vierfache des Medians der letzten 30 fertigen Pakete derselben Art und
+        Linie, mindestens 10 min, höchstens 4 h; ohne genug Messungen die Vorgabe aus lauf.json. Ein neu vergebenes
+        Paket bekommt je früherem Versuch eine Frist mehr (Lauf 2: ein langes Paket wurde doppelt gerechnet)."""
+        rows = self.db.execute("SELECT fertig_zeit - vergeben_um FROM pakete WHERE typ=? AND linie=? AND zustand='fertig' "
+                               "AND vergeben_um IS NOT NULL ORDER BY id DESC LIMIT 30", (typ, linie)).fetchall()
+        if len(rows) < 5:
+            return vorgabe
+        return float(min(4 * 3600.0, max(600.0, 4.0 * float(np.median([x[0] for x in rows])))))
 
     def abgelaufen_zuruecklegen(self) -> int:
         with self.sperre:
@@ -225,20 +240,24 @@ class Steuerung:
         return None
 
     # ---------------- Pakete anlegen
-    def suchen_anlegen(self, name: str, linie: dict, runde: int, netz_hash: str) -> None:
+    def keim(self, *teile) -> int:
+        return int(hashlib.sha256(":".join(str(t) for t in (self.plan["name"], *teile)).encode()).hexdigest()[:8], 16)
+
+    def suchen_anlegen(self, name: str, linie: dict, runde: int, netz_hash: str, kaempfe_n: int) -> None:
         """Frisch gewürfelte Armeen je Runde (Keim aus Linie und Runde – fortsetzbar und wiederholbar)."""
-        keim = int(hashlib.sha256(f"{self.plan['name']}:{name}:{runde}".encode()).hexdigest()[:8], 16)
+        keim = self.keim(name, runde)
         rng = np.random.default_rng(keim)
-        n, je = int(linie["kaempfe_je_runde"]), int(linie["kaempfe_je_paket"])
+        je = int(linie["kaempfe_je_paket"])
         basis = SAMMEL_SEED_AB + (ord(name[0]) - 65) * 1_000_000 + runde * 10_000
-        kaempfe = [{"paar": self.wuerfel(rng), "seite": int(rng.integers(2)), "seed": basis + i} for i in range(n)]
+        kaempfe = [{"paar": self.wuerfel(rng), "seite": int(rng.integers(2)), "seed": basis + i} for i in range(kaempfe_n)]
         doppel_rng = np.random.default_rng(keim + 1)
-        for i in range(0, n, je):
+        for i in range(0, kaempfe_n, je):
             daten = {"k": linie["k"], "m": linie["m"], "anteil": linie["anteil"], "heuristik": linie.get("heuristik", ""),
                      "keim": keim + i, "kaempfe": kaempfe[i:i + je]}
             pid = self.lager.anlegen("suchen", name, runde, "suchen", netz_hash, daten, prio=0)
             if doppel_rng.random() < float(self.plan.get("doppel_anteil", 0.0)):
-                self.lager.anlegen("suchen", name, runde, "suchen", netz_hash, daten, prio=0, doppel_von=pid)   # gleiche Reihe wie das Original, sonst nie vor dem Abschluss
+                # gleiche Priorität wie das Original – sonst käme die Doppelprüfung bei voller Schlange nie dran
+                self.lager.anlegen("suchen", name, runde, "suchen", netz_hash, daten, prio=0, doppel_von=pid)
 
     def messen_anlegen(self, linie: str, runde: int, zweck: str, netz_hash: str, gegner: str, paare: list[dict],
                        seeds: list[int], je: int, prio: int = 5) -> None:
@@ -255,11 +274,14 @@ class Steuerung:
     def kaempfe(pakete: list[dict]) -> list[dict]:
         return [k for p in pakete if p["doppel_von"] is None and p["ergebnis"] for k in p["ergebnis"]["kaempfe"]]
 
-    def vorliga_anlegen(self, linie: str, runde: int, netz_hash: str) -> None:
-        je = int(self.plan["vorliga"].get("paare_je_paket", 8))
-        champ = "netzhash:" + self.champion             # der Arbeiter holt das Gegnernetz selbst über /netz/<hash>
-        self.messen_anlegen(linie, runde, "vorliga_champion", netz_hash, champ, self.vorliga_paare, self.vorliga_seeds, je)
-        self.messen_anlegen(linie, runde, "vorliga_wert", netz_hash, "wert", self.vorliga_paare, self.vorliga_seeds, je)
+    def menge(self, name: str, runde: int, art: str) -> tuple[list[dict], list[int]]:
+        """Eine frische, zurückgehaltene Menge je Linie, Runde und Art (auswahl / bestaetigung): eigener Keim, eigene
+        Seeds – keine Runde wird zweimal auf denselben Armeen ausgesucht (Lauf 2: Auswahlfehler)."""
+        vl = self.plan["vorliga"]
+        rng = np.random.default_rng(self.keim(name, runde, art))
+        paare = [{"name": f"{art} {name}{runde} {i + 1:03d}", **self.wuerfel(rng)} for i in range(int(vl["paare"]))]
+        seeds = [int(x) for x in rng.integers(VORLIGA_SEED_AB, VORLIGA_SEED_AB + 1_000_000, int(vl["seeds"]))]
+        return paare, seeds
 
     def champion_pfad(self) -> Path:
         return self.netze[self.champion]
@@ -285,47 +307,63 @@ class Steuerung:
 
     # ---------------- Linien
     def linie_schritt(self, name: str, einst: dict, darf_neu: bool) -> bool:
-        """Ein Schritt der Linie. Rückgabe True, wenn die Linie wartet (keine neue Runde mehr bis zum Abschluss)."""
+        """Ein Schritt der Linie: suchen → lernen → auswahl → bestaetigung → nächste Runde.
+        Rückgabe True, wenn die Linie wartet (keine neue Runde mehr bis zum Abschluss).
+
+        Fortlaufendes Lernen: Suche und Lerner gehen vom letzten Stand der Linie aus (`letztes`), nicht jede Runde vom
+        Champion. Das beste Netz (`bestes`) wechselt nur, wenn der Kandidat es auf einer frischen Auswahlmenge mit
+        Untergrenze des 95-%-Bereichs über 0 schlägt und eine zweite frische Menge das bestätigt (wie die Liga)."""
         z = self.lager.lesen(f"linie:{name}")
         if z is None:
-            z = {"runde": 0, "phase": "suchen", "bestes": self.champion, "bestes_quote": 0.5, "bestes_runde": -1,
+            z = {"runde": 0, "phase": "suchen", "letztes": self.champion, "bestes": self.champion, "bestes_runde": -1,
                  "verlauf": []}
+        z.setdefault("letztes", z["bestes"])
         r = int(z["runde"])
+        je = int(self.plan["vorliga"].get("paare_je_paket", 8))
         if z["phase"] == "suchen":
             pk = self.lager.pakete(name, r, "suchen")
             if not pk:
                 dauer = float(z.get("dauer_letzte", 0.0))
-                if not darf_neu or jetzt() + 1.1 * dauer > self.abschluss_ab:
+                rest = self.abschluss_ab - jetzt()
+                anteil = 1.0 if dauer <= 0 else min(1.0, rest / (1.1 * dauer))
+                if not darf_neu or anteil < float(self.plan.get("kleinste_runde", 0.25)):
                     if not z.get("wartet"):
-                        protokoll(self.lauf, f"Linie {name}: keine neue Runde mehr – sie würde vor dem Abschluss nicht fertig "
-                                             f"(letzte Runde {dauer / 60:.0f} min)")
+                        protokoll(self.lauf, f"Linie {name}: keine neue Runde mehr – selbst eine verkürzte wäre vor dem "
+                                             f"Abschluss nicht fertig (letzte Runde {dauer / 60:.0f} min)")
                         z["wartet"] = True
                         self.lager.schreiben(f"linie:{name}", z)
                     return True
-                z["runde_start"] = jetzt()
-                self.suchen_anlegen(name, einst, r, z["bestes"])
-                protokoll(self.lauf, f"Linie {name}: Runde {r + 1} – {einst['kaempfe_je_runde']} Kämpfe auf frisch gewürfelten "
-                                     f"Armeen, Suche k={einst['k']} m={einst['m']}{' + Heuristik ' + einst['heuristik'] if einst.get('heuristik') else ''}")
+                n = max(int(einst["kaempfe_je_paket"]), int(round(int(einst["kaempfe_je_runde"]) * anteil)))
+                z["runde_start"], z["runde_kaempfe"] = jetzt(), n
+                start = z["bestes"] if einst.get("suche_mit") == "bestes" else z["letztes"]
+                self.suchen_anlegen(name, einst, r, start, n)
+                protokoll(self.lauf, f"Linie {name}: Runde {r + 1} – {n} Kämpfe{' (verkürzt auf die Restzeit)' if anteil < 1 else ''} "
+                                     f"auf frisch gewürfelten Armeen, Suche k={einst['k']} m={einst['m']}"
+                                     f"{' + Heuristik ' + einst['heuristik'] if einst.get('heuristik') else ''}")
             elif self.fertig(pk):
                 z["phase"] = "lernen"
         if z["phase"] == "lernen":
             ziel = self.lauf / "netze" / f"{name}_r{r}.json"
-            if not ziel.is_file():
+            erg_datei = ziel.with_suffix(".lern.json")
+            if not (ziel.is_file() and erg_datei.is_file()):
                 if not darf_neu:
                     return False
+                lp = dict(einst.get("lernen", {}))
+                runden_zurueck = int(lp.pop("daten_runden", 2))
                 dateien = []
                 with self.lager.sperre:
                     for (d,) in self.lager.db.execute("SELECT datei FROM pakete WHERE linie=? AND zweck='suchen' AND "
-                                                      "zustand='fertig' AND doppel_von IS NULL AND runde<=? ORDER BY id",
-                                                      (name, r)).fetchall():
+                                                      "zustand='fertig' AND doppel_von IS NULL AND runde<=? AND runde>? "
+                                                      "ORDER BY id", (name, r, r - runden_zurueck)).fetchall():
                         dateien.append(str(self.lauf / d))
-                lp = einst.get("lernen", {})
                 py = self.plan.get("lerner_python") or sys.executable
-                befehl = [py, str(HIER / "lerner.py"), "--start", str(self.champion_pfad()), "--ausgabe", str(ziel),
+                befehl = [py, str(HIER / "lerner.py"), "--start", str(self.netz_pfad(z["letztes"])), "--ausgabe", str(ziel),
+                          "--champion", str(self.champion_pfad()), "--ergebnis", str(erg_datei),
                           "--name", f"{self.plan['name']}_{name}_r{r}", "--daten", *dateien]
                 for k, v in lp.items():
                     befehl += [f"--{k.replace('_', '-')}", str(v)]
-                protokoll(self.lauf, f"Linie {name}: Runde {r + 1} – nachlernen auf {len(dateien)} Paketen")
+                protokoll(self.lauf, f"Linie {name}: Runde {r + 1} – nachlernen vom letzten Stand auf {len(dateien)} Paketen "
+                                     f"(Runden {max(1, r + 2 - runden_zurueck)}–{r + 1})")
                 with open(self.lauf / "lerner.log", "a", encoding="utf-8") as log:
                     log.write(f"\n=== {datetime.now().isoformat(timespec='seconds')} {name} r{r}\n")
                     log.flush()
@@ -335,44 +373,85 @@ class Steuerung:
                     protokoll(self.lauf, f"Linie {name}: Lerner-Schritt fehlgeschlagen (Code {erg.returncode}) – nächster Versuch gleich")
                     time.sleep(30)
                     return False
+            z["lern"] = json.loads(erg_datei.read_text(encoding="utf-8"))
             z["kandidat"] = self.netz_merken(ziel)
-            z["phase"] = "vorliga"
+            if einst.get("weiter_von", "letztes") == "letztes":
+                z["letztes"] = z["kandidat"]
+            z["phase"] = "auswahl"
             self.lager.schreiben(f"linie:{name}", z)
-        if z["phase"] == "vorliga":
-            pc, pw = self.lager.pakete(name, r, "vorliga_champion"), self.lager.pakete(name, r, "vorliga_wert")
-            if not pc:
+        if z["phase"] == "auswahl":
+            pb = self.lager.pakete(name, r, "auswahl_bestes")
+            if not pb:
                 if not darf_neu:
                     return False
-                self.vorliga_anlegen(name, r, z["kandidat"])
-            elif self.fertig(pc) and self.fertig(pw):
-                kc, kw = self.kaempfe(pc), self.kaempfe(pw)
-                ac, aw = auswerten(kc), auswerten(kw)
-                basis = self.lager.lesen("basis_wert")
-                gw = gepaart(kw, basis["kaempfe"]) if basis else {"diff": 0.0, "se": 1.0}
-                suche = [p["ergebnis"] for p in self.lager.pakete(name, r, "suchen") if p["doppel_von"] is None]
-                with open(self.lauf / "lerner.log", encoding="utf-8") as f:
-                    letzte = [json.loads(x) for x in f if x.startswith("{")]
-                lern = letzte[-1] if letzte else {}
-                besser = ac["punktquote"] > float(z["bestes_quote"]) and gw["diff"] > -0.03
-                eintrag = {"runde": r + 1, "zeit": datetime.now().isoformat(timespec="seconds"),
-                           "kaempfe": sum(s["kaempfe"] for s in suche), "suchzuege": sum(s["suchzuege"] for s in suche),
-                           "anders": sum(s["anders"] for s in suche), "vorschlag_neu": sum(s.get("vorschlag_neu", 0) for s in suche),
-                           "vorschlag_gewaehlt": sum(s.get("vorschlag_gewaehlt", 0) for s in suche),
-                           "netz_siegquote_suche": round(sum(s["siege"] for s in suche) / max(1, sum(s["kaempfe"] for s in suche)), 4),
-                           "lernen": lern, "vorliga_champion": ac, "vorliga_wert": aw, "wert_gegen_champion": gw,
-                           "behalten": besser, "netz": f"netze/{name}_r{r}.json"}
-                z["verlauf"].append(eintrag)
-                if besser:
-                    z["bestes"], z["bestes_quote"], z["bestes_runde"] = z["kandidat"], ac["punktquote"], r
-                protokoll(self.lauf, f"Linie {name}: Runde {r + 1} Vorliga gegen Champion {100 * ac['punktquote']:.1f} % "
-                                     f"(±{100 * ac['se']:.1f}), gegen wert {100 * aw['punktquote']:.1f} % "
-                                     f"(gepaart zum Champion {100 * gw['diff']:+.1f} ± {100 * gw['se']:.1f}) → "
-                                     f"{'neues bestes Netz der Linie' if besser else 'verworfen'}")
-                z["runde"], z["phase"] = r + 1, "suchen"
-                if z.get("runde_start"):
-                    z["dauer_letzte"] = jetzt() - float(z["runde_start"])
+                paare, seeds = self.menge(name, r, "auswahl")
+                self.messen_anlegen(name, r, "auswahl_bestes", z["kandidat"], "netzhash:" + z["bestes"], paare, seeds, je)
+                if z["bestes"] != self.champion:
+                    self.messen_anlegen(name, r, "auswahl_champion", z["kandidat"], "netzhash:" + self.champion, paare, seeds, je)
+                self.messen_anlegen(name, r, "auswahl_wert", z["kandidat"], "wert", paare, seeds, je)
+                self.messen_anlegen(name, r, "auswahl_wert_bezug", z["bestes"], "wert", paare, seeds, je)
+            else:
+                teile = {k: self.lager.pakete(name, r, k) for k in
+                         ("auswahl_bestes", "auswahl_champion", "auswahl_wert", "auswahl_wert_bezug")}
+                if all(self.fertig(v) for k, v in teile.items() if v):
+                    kb = self.kaempfe(teile["auswahl_bestes"])
+                    ab = auswerten(kb)
+                    ac = auswerten(self.kaempfe(teile["auswahl_champion"])) if teile["auswahl_champion"] else ab
+                    aw = auswerten(self.kaempfe(teile["auswahl_wert"]))
+                    gw = gepaart(self.kaempfe(teile["auswahl_wert"]), self.kaempfe(teile["auswahl_wert_bezug"]))
+                    weiter = ab["elo_unten"] > float(self.plan.get("auswahl_grenze", 0)) and gw["diff"] > -float(self.plan.get("gegenprobe_toleranz", 0.03))
+                    eintrag = self.eintrag_bauen(name, r, z, ab, ac, aw, gw)
+                    z["offen"] = eintrag
+                    protokoll(self.lauf, f"Linie {name}: Runde {r + 1} Auswahl gegen das beste Netz {100 * ab['punktquote']:.1f} % "
+                                         f"(Elo {ab['elo']:+.0f} [{ab['elo_unten']:+.0f} … {ab['elo_oben']:+.0f}]), gegen den Champion "
+                                         f"{100 * ac['punktquote']:.1f} %, gegen wert gepaart zum besten {100 * gw['diff']:+.1f} ± {100 * gw['se']:.1f}"
+                                         f"; Abstand zum Champion {100 * z['lern'].get('abstand_champion', 0):.2f} % → "
+                                         f"{'Bestätigung' if weiter else 'nicht behalten'}")
+                    z["kb_auswahl"] = kb if weiter else []
+                    if weiter:
+                        z["phase"] = "bestaetigung"
+                    else:
+                        self.runde_beenden(name, z, behalten=False)
+        if z["phase"] == "bestaetigung":
+            pk = self.lager.pakete(name, r, "bestaetigung")
+            if not pk:
+                if not darf_neu:
+                    return False
+                paare, seeds = self.menge(name, r, "bestaetigung")
+                self.messen_anlegen(name, r, "bestaetigung", z["kandidat"], "netzhash:" + z["bestes"], paare, seeds, je)
+            elif self.fertig(pk):
+                k2 = self.kaempfe(pk)
+                a2, zusammen = auswerten(k2), auswerten(z["kb_auswahl"] + k2)
+                behalten = a2["punktquote"] > 0.5 and zusammen["elo_unten"] > float(self.plan.get("behalten_grenze", 0))
+                z["offen"]["bestaetigung"], z["offen"]["zusammen"] = a2, zusammen
+                protokoll(self.lauf, f"Linie {name}: Runde {r + 1} Bestätigung {100 * a2['punktquote']:.1f} % (Elo {a2['elo']:+.0f}), "
+                                     f"beide zusammen Elo {zusammen['elo']:+.0f} [{zusammen['elo_unten']:+.0f} … {zusammen['elo_oben']:+.0f}] → "
+                                     f"{'neues bestes Netz der Linie' if behalten else 'nicht behalten'}")
+                if behalten:
+                    z["bestes"], z["bestes_runde"] = z["kandidat"], r
+                self.runde_beenden(name, z, behalten)
         self.lager.schreiben(f"linie:{name}", z)
         return False
+
+    def eintrag_bauen(self, name: str, r: int, z: dict, ab: dict, ac: dict, aw: dict, gw: dict) -> dict:
+        suche = [p["ergebnis"] for p in self.lager.pakete(name, r, "suchen") if p["doppel_von"] is None]
+        return {"runde": r + 1, "zeit": datetime.now().isoformat(timespec="seconds"),
+                "kaempfe": sum(s["kaempfe"] for s in suche), "suchzuege": sum(s["suchzuege"] for s in suche),
+                "anders": sum(s["anders"] for s in suche), "vorschlag_neu": sum(s.get("vorschlag_neu", 0) for s in suche),
+                "vorschlag_gewaehlt": sum(s.get("vorschlag_gewaehlt", 0) for s in suche),
+                "lernen": z.get("lern", {}), "gegen_bestes": ab, "gegen_champion": ac, "gegen_wert": aw,
+                "wert_gegen_bestes": gw, "bestes_vorher": z["bestes"], "netz": f"netze/{name}_r{r}.json"}
+
+    def runde_beenden(self, name: str, z: dict, behalten: bool) -> None:
+        e = z.pop("offen")
+        e["behalten"] = behalten
+        z["verlauf"].append(e)
+        z.pop("kb_auswahl", None)
+        if z.get("runde_start"):
+            # auf volle Rundengröße hochgerechnet, damit eine verkürzte Runde die nächste Schätzung nicht verfälscht
+            z["dauer_letzte"] = (jetzt() - float(z["runde_start"])) * max(1.0, 1.0 / max(0.05, z.get("runde_kaempfe", 1) /
+                                max(1, int(self.plan["linien"][name]["kaempfe_je_runde"]))))
+        z["runde"], z["phase"] = int(z["runde"]) + 1, "suchen"
 
     # ---------------- Basis, Abschluss
     def basis(self) -> bool:
@@ -452,23 +531,34 @@ class Steuerung:
                 if titel != "Champion" and g == "wert" and d["diff"] > beste_diff:
                     bestes, beste_diff = titel, d["diff"]
         basis = self.lager.lesen("basis_wert") or {}
-        zeilen += ["", "## Vorliga je Runde", "",
-                   f"Vorliga-Menge: {len(self.vorliga_paare)} frisch gewürfelte, zurückgehaltene Paare × {len(self.vorliga_seeds)} Seeds × "
-                   f"beide Seiten. Champion gegen wert dort: {100 * basis.get('auswertung', {}).get('punktquote', 0):.1f} %. "
-                   "Ein Netz wird das beste seiner Linie, wenn es gegen den Champion mehr Punkte holt als das bisherige beste "
-                   "und gegen wert höchstens 3 Punkte schlechter ist als der Champion.", ""]
+        vl = self.plan["vorliga"]
+        zeilen += ["", "## Runden je Linie", "",
+                   f"Je Runde zwei frische, zurückgehaltene Mengen aus {vl['paare']} gewürfelten Paaren × {vl['seeds']} Seeds × beide "
+                   "Seiten. Auswahl: der Kandidat gegen das bisher beste Netz der Linie, dazu gegen den Champion und gegen wert "
+                   "(gepaart zum besten Netz auf denselben Kämpfen). Weiter zur Bestätigung nur mit Untergrenze des "
+                   "95-%-Bereichs über 0 und höchstens "
+                   f"{100 * float(self.plan.get('gegenprobe_toleranz', 0.03)):.0f} Punkten Verlust gegen wert; behalten, wenn auch "
+                   "die zweite Menge über 50 % liegt und beide zusammen eine Untergrenze über 0 haben. Champion gegen wert auf "
+                   f"der Basis-Menge: {100 * basis.get('auswertung', {}).get('punktquote', 0):.1f} %.", ""]
         for name, einst in self.plan["linien"].items():
             l = self.lager.lesen(f"linie:{name}") or {"verlauf": []}
+            lp = einst.get("lernen", {})
             zeilen += [f"### Linie {name}: {einst.get('titel', '')}", "",
                        f"k={einst['k']}, m={einst['m']}, Anteil {einst['anteil']}, {einst['kaempfe_je_runde']} Kämpfe je Runde"
-                       f"{', Heuristik ' + einst['heuristik'] if einst.get('heuristik') else ''}.", "",
-                       "| Runde | Kämpfe | Suchzüge | anders | Ziele anders | Vorliga gg. Champion | Elo (95 %) | gg. wert | wert gepaart zum Champion | behalten |",
-                       "|---|---|---|---|---|---|---|---|---|---|"]
+                       f"{', Heuristik ' + einst['heuristik'] if einst.get('heuristik') else ''}; lernen fortlaufend vom letzten Stand "
+                       f"(KL {lp.get('kl', 1.0)}, Lernrate {lp.get('lernrate', 3e-5)}, Daten der letzten {lp.get('daten_runden', 2)} Runden).", "",
+                       "| Runde | Kämpfe | Suchzüge | Ziele anders | Abstand zum Champion | gg. bestes | Elo (95 %) | gg. Champion | wert gepaart zum besten | Bestätigung | behalten |",
+                       "|---|---|---|---|---|---|---|---|---|---|---|"]
             for e in l["verlauf"]:
-                c, w, gw = e["vorliga_champion"], e["vorliga_wert"], e["wert_gegen_champion"]
-                zeilen.append(f"| {e['runde']} | {e['kaempfe']} | {e['suchzuege']} | {e['anders']} | {e['lernen'].get('ziele_anders', '?')} | "
-                              f"{100 * c['punktquote']:.1f} % ± {100 * c['se']:.1f} | {c['elo']:+.0f} [{c['elo_unten']:+.0f} … {c['elo_oben']:+.0f}] | "
-                              f"{100 * w['punktquote']:.1f} % | {100 * gw['diff']:+.1f} ± {100 * gw['se']:.1f} | {'ja' if e['behalten'] else 'nein'} |")
+                b_, c, gw, ln = e["gegen_bestes"], e["gegen_champion"], e["wert_gegen_bestes"], e.get("lernen", {})
+                bs = e.get("bestaetigung")
+                bs_text = f"{100 * bs['punktquote']:.1f} %" if bs else "–"
+                zeilen.append(f"| {e['runde']} | {e['kaempfe']} | {e['suchzuege']} | {ln.get('ziele_anders', '?')} | "
+                              f"{100 * ln.get('abstand_champion', 0):.2f} % | {100 * b_['punktquote']:.1f} % ± {100 * b_['se']:.1f} | "
+                              f"{b_['elo']:+.0f} [{b_['elo_unten']:+.0f} … {b_['elo_oben']:+.0f}] | {100 * c['punktquote']:.1f} % | "
+                              f"{100 * gw['diff']:+.1f} ± {100 * gw['se']:.1f} | "
+                              f"{bs_text} | "
+                              f"{'ja' if e['behalten'] else 'nein'} |")
             if einst.get("heuristik"):
                 vn = sum(e.get("vorschlag_neu", 0) for e in l["verlauf"])
                 vg = sum(e.get("vorschlag_gewaehlt", 0) for e in l["verlauf"])
@@ -546,7 +636,7 @@ class Steuerung:
         for befehl in self.plan.get("nachlauf", []):
             try:
                 r = subprocess.run(befehl, capture_output=True, text=True, timeout=120)
-                protokoll(self.lauf, f"Nachlauf {' '.join(befehl)}: Code {r.returncode} {r.stdout.strip()[:200]} {r.stderr.strip()[:200]}")
+                protokoll(self.lauf, f"Nachlauf {' '.join(befehl)}: Code {r.returncode} {(r.stdout or '').strip()[:200]} {(r.stderr or '').strip()[:200]}")
             except Exception as e:
                 protokoll(self.lauf, f"Nachlauf {befehl}: {e}")
         merker.write_text(datetime.now().isoformat(timespec="seconds"), encoding="utf-8")
@@ -557,8 +647,9 @@ class Steuerung:
         return {"lauf": self.plan["name"], "start": zeit(self.start), "abschluss_ab": zeit(self.abschluss_ab),
                 "ende": zeit(self.ende), "jetzt": zeit(jetzt()), "basis": (self.lager.lesen("basis_wert") or {}).get("auswertung"),
                 "linien": {n: {k: v for k, v in (self.lager.lesen(f"linie:{n}") or {}).items() if k != "verlauf"}
-                           | {"runden": [{"runde": e["runde"], "vorliga_champion": e["vorliga_champion"]["punktquote"],
-                                          "vorliga_wert": e["vorliga_wert"]["punktquote"], "behalten": e["behalten"]}
+                           | {"runden": [{"runde": e["runde"], "gegen_bestes": e["gegen_bestes"]["punktquote"],
+                                          "gegen_champion": e["gegen_champion"]["punktquote"],
+                                          "abstand_champion": e.get("lernen", {}).get("abstand_champion"), "behalten": e["behalten"]}
                                          for e in (self.lager.lesen(f"linie:{n}") or {}).get("verlauf", [])]}
                            for n in self.plan["linien"]},
                 "abschluss": (self.lager.lesen("abschluss") or {}).get("phase"), **self.lager.zaehlen()}

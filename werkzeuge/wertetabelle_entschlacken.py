@@ -11,10 +11,20 @@ import json
 import sys
 from pathlib import Path
 
-DATEIEN = ["creatures.json", "heroes.json", "skills.json", "spells.json", "towns.json", "angriffsmuster.json"]
-TEXT_SCHLUESSEL = {"desc", "desc_de", "desc_en", "_description", "bio_de", "beschreibung"}
-NAME_SCHLUESSEL = {"name_de", "name_en", "spec_de", "spec_en"}
-PFAD_SCHLUESSEL = {"_icon128", "_character", "Visual", "MonsterShared", "flybySequence", "PatternAttack", "datei"}
+DATEIEN = ["creatures.json", "heroes.json", "skills.json", "spells.json", "towns.json", "angriffsmuster.json",
+           "artifacts.json"]
+TEXT_SCHLUESSEL = {"desc", "desc_de", "desc_en", "_description", "bio_de", "beschreibung", "beschreibung_klasse"}
+NAME_SCHLUESSEL = {"name_de", "name_en", "name_tt", "spec_de", "spec_en"}
+PFAD_SCHLUESSEL = {"_icon128", "_character", "Visual", "MonsterShared", "flybySequence", "PatternAttack", "datei", "shared"}
+
+
+def _leeren(v):
+    """Texte leeren, Form (Liste, Wörterbuch nach Stufe oder Klasse) behalten."""
+    if isinstance(v, dict):
+        return {k: _leeren(w) for k, w in v.items()}
+    if isinstance(v, list):
+        return [""] * len(v)
+    return ""
 
 
 def entschlacken(o, eltern_id: str = ""):
@@ -25,7 +35,7 @@ def entschlacken(o, eltern_id: str = ""):
             if k in PFAD_SCHLUESSEL or k == "_quelle":
                 continue
             if k in TEXT_SCHLUESSEL:
-                neu[k] = [""] * len(v) if isinstance(v, list) else ""
+                neu[k] = _leeren(v)
             elif k in NAME_SCHLUESSEL:
                 neu[k] = [eigene_id] * len(v) if isinstance(v, list) else eigene_id
             else:

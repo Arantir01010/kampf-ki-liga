@@ -1,0 +1,1462 @@
+{
+ "artifacts": {
+  "SWORD_OF_RUINS": {
+   "id": "SWORD_OF_RUINS",
+   "name_de": "SWORD_OF_RUINS",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 5000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "attack": 2
+   },
+   "set": null
+  },
+  "GREAT_AXE_OF_GIANT_SLAYING": {
+   "id": "GREAT_AXE_OF_GIANT_SLAYING",
+   "name_de": "GREAT_AXE_OF_GIANT_SLAYING",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 10000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 4
+   },
+   "set": null
+  },
+  "WAND_OF_X": {
+   "id": "WAND_OF_X",
+   "name_de": "WAND_OF_X",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 6700,
+   "class": "major",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "UNICORN_HORN_BOW": {
+   "id": "UNICORN_HORN_BOW",
+   "name_de": "UNICORN_HORN_BOW",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 12000,
+   "class": "major",
+   "generated": true,
+   "effects": {},
+   "set": "archers_dream"
+  },
+  "TITANS_TRIDENT": {
+   "id": "TITANS_TRIDENT",
+   "name_de": "TITANS_TRIDENT",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 6000,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "STAFF_OF_VEXINGS": {
+   "id": "STAFF_OF_VEXINGS",
+   "name_de": "STAFF_OF_VEXINGS",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 17000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "enemy_initiative_pct": -20
+   },
+   "set": "death_embrace"
+  },
+  "SHACKLES_OF_WAR": {
+   "id": "SHACKLES_OF_WAR",
+   "name_de": "SHACKLES_OF_WAR",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "FOUR_LEAF_CLOVER": {
+   "id": "FOUR_LEAF_CLOVER",
+   "name_de": "FOUR_LEAF_CLOVER",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 3000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "luck": 1
+   },
+   "set": null
+  },
+  "ICEBERG_SHIELD": {
+   "id": "ICEBERG_SHIELD",
+   "name_de": "ICEBERG_SHIELD",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 9000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "defence": 2
+   },
+   "set": null
+  },
+  "GOLDEN_SEXTANT": {
+   "id": "GOLDEN_SEXTANT",
+   "name_de": "GOLDEN_SEXTANT",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 5000,
+   "class": "minor",
+   "generated": false,
+   "effects": {
+    "sea_movement_pct": 25
+   },
+   "set": null
+  },
+  "CROWN_OF_COURAGE": {
+   "id": "CROWN_OF_COURAGE",
+   "name_de": "CROWN_OF_COURAGE",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 12000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "morale": 2,
+    "luck": 2
+   },
+   "set": "lion"
+  },
+  "CROWN_OF_MANY_EYES": {
+   "id": "CROWN_OF_MANY_EYES",
+   "name_de": "CROWN_OF_MANY_EYES",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 4000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "sight": 4
+   },
+   "set": null
+  },
+  "PLATE_MAIL_OF_STABILITY": {
+   "id": "PLATE_MAIL_OF_STABILITY",
+   "name_de": "PLATE_MAIL_OF_STABILITY",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 28000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "attack": 2,
+    "defence": 2,
+    "spellpower": 2,
+    "knowledge": 2,
+    "magic_proof_pct": 20
+   },
+   "set": null
+  },
+  "BREASTPLATE_OF_PETRIFIED_WOOD": {
+   "id": "BREASTPLATE_OF_PETRIFIED_WOOD",
+   "name_de": "BREASTPLATE_OF_PETRIFIED_WOOD",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 5000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "spellpower": 2
+   },
+   "set": null
+  },
+  "PEDANT_OF_MASTERY": {
+   "id": "PEDANT_OF_MASTERY",
+   "name_de": "PEDANT_OF_MASTERY",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "racial_skill_plus": 1
+   },
+   "set": null
+  },
+  "NECKLACE_OF_BRAVERY": {
+   "id": "NECKLACE_OF_BRAVERY",
+   "name_de": "NECKLACE_OF_BRAVERY",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 3000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "morale": 1
+   },
+   "set": "lion"
+  },
+  "WEREWOLF_CLAW_NECKLACE": {
+   "id": "WEREWOLF_CLAW_NECKLACE",
+   "name_de": "WEREWOLF_CLAW_NECKLACE",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 8000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "damage": 1
+   },
+   "set": null
+  },
+  "EVERCOLD_ICICLE": {
+   "id": "EVERCOLD_ICICLE",
+   "name_de": "EVERCOLD_ICICLE",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 6000,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "NECKLACE_OF_POWER": {
+   "id": "NECKLACE_OF_POWER",
+   "name_de": "NECKLACE_OF_POWER",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 10000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 2,
+    "spellpower": 2
+   },
+   "set": null
+  },
+  "RING_OF_LIGHTING_PROTECTION": {
+   "id": "RING_OF_LIGHTING_PROTECTION",
+   "name_de": "RING_OF_LIGHTING_PROTECTION",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 4000,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "RING_OF_LIFE": {
+   "id": "RING_OF_LIFE",
+   "name_de": "RING_OF_LIFE",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 8000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "hp": 2
+   },
+   "set": null
+  },
+  "RING_OF_HASTE": {
+   "id": "RING_OF_HASTE",
+   "name_de": "RING_OF_HASTE",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 17000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "initiative_pct": 20
+   },
+   "set": null
+  },
+  "NIGHTMARISH_RING": {
+   "id": "NIGHTMARISH_RING",
+   "name_de": "NIGHTMARISH_RING",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 7000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "enemy_morale": -2
+   },
+   "set": "urgash"
+  },
+  "BOOTS_OF_SPEED": {
+   "id": "BOOTS_OF_SPEED",
+   "name_de": "BOOTS_OF_SPEED",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 15000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "movement_pct": 25
+   },
+   "set": null
+  },
+  "GOLDEN_HORSESHOE": {
+   "id": "GOLDEN_HORSESHOE",
+   "name_de": "GOLDEN_HORSESHOE",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 6000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "luck": 2
+   },
+   "set": null
+  },
+  "WAYFARER_BOOTS": {
+   "id": "WAYFARER_BOOTS",
+   "name_de": "WAYFARER_BOOTS",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 11000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "terrain_no_penalty": 1
+   },
+   "set": null
+  },
+  "BOOTS_OF_INTERFERENCE": {
+   "id": "BOOTS_OF_INTERFERENCE",
+   "name_de": "BOOTS_OF_INTERFERENCE",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 4000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "magic_proof_pct": 10
+   },
+   "set": null
+  },
+  "ENDLESS_SACK_OF_GOLD": {
+   "id": "ENDLESS_SACK_OF_GOLD",
+   "name_de": "ENDLESS_SACK_OF_GOLD",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 10000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "gold_per_day": 1000
+   },
+   "set": null
+  },
+  "ENDLESS_BAG_OF_GOLD": {
+   "id": "ENDLESS_BAG_OF_GOLD",
+   "name_de": "ENDLESS_BAG_OF_GOLD",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 3000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "gold_per_day": 250
+   },
+   "set": null
+  },
+  "ANGEL_WINGS": {
+   "id": "ANGEL_WINGS",
+   "name_de": "ANGEL_WINGS",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 40000,
+   "class": "relic",
+   "generated": false,
+   "effects": {},
+   "set": null
+  },
+  "LION_HIDE_CAPE": {
+   "id": "LION_HIDE_CAPE",
+   "name_de": "LION_HIDE_CAPE",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 6000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "morale": 2
+   },
+   "set": "lion"
+  },
+  "PHOENIX_FEATHER_CAPE": {
+   "id": "PHOENIX_FEATHER_CAPE",
+   "name_de": "PHOENIX_FEATHER_CAPE",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 6000,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "CLOAK_OF_MOURNING": {
+   "id": "CLOAK_OF_MOURNING",
+   "name_de": "CLOAK_OF_MOURNING",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 13000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "enemy_morale": -2,
+    "enemy_luck": -2
+   },
+   "set": "death_embrace"
+  },
+  "HELM_OF_ENLIGHTMENT": {
+   "id": "HELM_OF_ENLIGHTMENT",
+   "name_de": "HELM_OF_ENLIGHTMENT",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 6000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "xp_pct": 10
+   },
+   "set": "enlightenment"
+  },
+  "CHAIN_MAIL_OF_ENLIGHTMENT": {
+   "id": "CHAIN_MAIL_OF_ENLIGHTMENT",
+   "name_de": "CHAIN_MAIL_OF_ENLIGHTMENT",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 10000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "xp_pct": 20
+   },
+   "set": "enlightenment"
+  },
+  "DRAGON_SCALE_ARMOR": {
+   "id": "DRAGON_SCALE_ARMOR",
+   "name_de": "DRAGON_SCALE_ARMOR",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 10500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 3
+   },
+   "set": "dragons"
+  },
+  "DRAGON_SCALE_SHIELD": {
+   "id": "DRAGON_SCALE_SHIELD",
+   "name_de": "DRAGON_SCALE_SHIELD",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 10500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "defence": 3
+   },
+   "set": "dragons"
+  },
+  "DRAGON_BONE_GRAVES": {
+   "id": "DRAGON_BONE_GRAVES",
+   "name_de": "DRAGON_BONE_GRAVES",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 10500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "spellpower": 3
+   },
+   "set": "dragons"
+  },
+  "DRAGON_WING_MANTLE": {
+   "id": "DRAGON_WING_MANTLE",
+   "name_de": "DRAGON_WING_MANTLE",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 10500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "knowledge": 3
+   },
+   "set": "dragons"
+  },
+  "DRAGON_TEETH_NECKLACE": {
+   "id": "DRAGON_TEETH_NECKLACE",
+   "name_de": "DRAGON_TEETH_NECKLACE",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 10500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "spellpower": 3
+   },
+   "set": "dragons"
+  },
+  "DRAGON_TALON_CROWN": {
+   "id": "DRAGON_TALON_CROWN",
+   "name_de": "DRAGON_TALON_CROWN",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 10500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "knowledge": 3
+   },
+   "set": "dragons"
+  },
+  "DRAGON_EYE_RING": {
+   "id": "DRAGON_EYE_RING",
+   "name_de": "DRAGON_EYE_RING",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 13000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 1,
+    "defence": 1,
+    "spellpower": 1,
+    "knowledge": 1
+   },
+   "set": "dragons"
+  },
+  "DRAGON_FLAME_TONGUE": {
+   "id": "DRAGON_FLAME_TONGUE",
+   "name_de": "DRAGON_FLAME_TONGUE",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 14000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 2,
+    "defence": 2
+   },
+   "set": "dragons"
+  },
+  "ROBE_OF_MAGI": {
+   "id": "ROBE_OF_MAGI",
+   "name_de": "ROBE_OF_MAGI",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 15000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "spellpower": 6
+   },
+   "set": "sar_issus"
+  },
+  "STAFF_OF_MAGI": {
+   "id": "STAFF_OF_MAGI",
+   "name_de": "STAFF_OF_MAGI",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": "sar_issus"
+  },
+  "CROWN_OF_MAGI": {
+   "id": "CROWN_OF_MAGI",
+   "name_de": "CROWN_OF_MAGI",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 15000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "knowledge": 6
+   },
+   "set": "sar_issus"
+  },
+  "RING_OF_MAGI": {
+   "id": "RING_OF_MAGI",
+   "name_de": "RING_OF_MAGI",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": "sar_issus"
+  },
+  "DWARVEN_MITHRAL_CUIRASS": {
+   "id": "DWARVEN_MITHRAL_CUIRASS",
+   "name_de": "DWARVEN_MITHRAL_CUIRASS",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 17500,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "defence": 4
+   },
+   "set": "dwarven_kings"
+  },
+  "DWARVEN_MITHRAL_GREAVES": {
+   "id": "DWARVEN_MITHRAL_GREAVES",
+   "name_de": "DWARVEN_MITHRAL_GREAVES",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 17000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "attack": 4
+   },
+   "set": "dwarven_kings"
+  },
+  "DWARVEN_MITHRAL_HELMET": {
+   "id": "DWARVEN_MITHRAL_HELMET",
+   "name_de": "DWARVEN_MITHRAL_HELMET",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 17000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "knowledge": 4
+   },
+   "set": "dwarven_kings"
+  },
+  "DWARVEN_MITHRAL_SHIELD": {
+   "id": "DWARVEN_MITHRAL_SHIELD",
+   "name_de": "DWARVEN_MITHRAL_SHIELD",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 17000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "defence": 4
+   },
+   "set": "dwarven_kings"
+  },
+  "SCROLL_OF_SPELL_X": {
+   "id": "SCROLL_OF_SPELL_X",
+   "name_de": "SCROLL_OF_SPELL_X",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 5000,
+   "class": "major",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "GRAAL": {
+   "id": "GRAAL",
+   "name_de": "GRAAL",
+   "desc_de": "",
+   "slot": "inventory",
+   "cost": 20000,
+   "class": "grail",
+   "generated": false,
+   "effects": {},
+   "set": null
+  },
+  "BOOTS_OF_LEVITATION": {
+   "id": "BOOTS_OF_LEVITATION",
+   "name_de": "BOOTS_OF_LEVITATION",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 20000,
+   "class": "relic",
+   "generated": false,
+   "effects": {},
+   "set": null
+  },
+  "SKULL_HELMET": {
+   "id": "SKULL_HELMET",
+   "name_de": "SKULL_HELMET",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 5000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "knowledge": 2
+   },
+   "set": null
+  },
+  "VALORIOUS_ARMOR": {
+   "id": "VALORIOUS_ARMOR",
+   "name_de": "VALORIOUS_ARMOR",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 5500,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "defence": 1,
+    "morale": 1
+   },
+   "set": null
+  },
+  "BOOTS_OF_SWIFTNESS": {
+   "id": "BOOTS_OF_SWIFTNESS",
+   "name_de": "BOOTS_OF_SWIFTNESS",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 7000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "speed": 1
+   },
+   "set": null
+  },
+  "MOONBLADE": {
+   "id": "MOONBLADE",
+   "name_de": "MOONBLADE",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 7500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 3
+   },
+   "set": null
+  },
+  "RING_OF_CELERITY": {
+   "id": "RING_OF_CELERITY",
+   "name_de": "RING_OF_CELERITY",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 8700,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "initiative_pct": 10
+   },
+   "set": null
+  },
+  "BAND_OF_CONJURER": {
+   "id": "BAND_OF_CONJURER",
+   "name_de": "BAND_OF_CONJURER",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 6400,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "EARTHSLIDERS": {
+   "id": "EARTHSLIDERS",
+   "name_de": "EARTHSLIDERS",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 6000,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "RIGID_MANTLE": {
+   "id": "RIGID_MANTLE",
+   "name_de": "RIGID_MANTLE",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 4000,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "JINXING_BAND": {
+   "id": "JINXING_BAND",
+   "name_de": "JINXING_BAND",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 7000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "enemy_luck": -2
+   },
+   "set": null
+  },
+  "BONESTUDDED_LEATHER": {
+   "id": "BONESTUDDED_LEATHER",
+   "name_de": "BONESTUDDED_LEATHER",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 4700,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "spellpower": 3,
+    "morale": -1
+   },
+   "set": null
+  },
+  "WISPERING_RING": {
+   "id": "WISPERING_RING",
+   "name_de": "WISPERING_RING",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 4500,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "attack": 2,
+    "defence": 2,
+    "speed": -1
+   },
+   "set": null
+  },
+  "HELM_OF_CHAOS": {
+   "id": "HELM_OF_CHAOS",
+   "name_de": "HELM_OF_CHAOS",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 5500,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "defence": -1,
+    "knowledge": 3
+   },
+   "set": "urgash"
+  },
+  "TWISTING_NEITHER": {
+   "id": "TWISTING_NEITHER",
+   "name_de": "TWISTING_NEITHER",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 15000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "SANDALS_OF_THE_SAINT": {
+   "id": "SANDALS_OF_THE_SAINT",
+   "name_de": "SANDALS_OF_THE_SAINT",
+   "desc_de": "",
+   "slot": "feet",
+   "cost": 16000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "attack": 1,
+    "defence": 1,
+    "spellpower": 1,
+    "knowledge": 1,
+    "morale": 1,
+    "luck": 1
+   },
+   "set": null
+  },
+  "SHAWL_OF_GREAT_LICH": {
+   "id": "SHAWL_OF_GREAT_LICH",
+   "name_de": "SHAWL_OF_GREAT_LICH",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "RING_OF_DEATH": {
+   "id": "RING_OF_DEATH",
+   "name_de": "RING_OF_DEATH",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 7000,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": "death_embrace"
+  },
+  "NECROMANCER_PENDANT": {
+   "id": "NECROMANCER_PENDANT",
+   "name_de": "NECROMANCER_PENDANT",
+   "desc_de": "",
+   "slot": "neck",
+   "cost": 7000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": "death_embrace"
+  },
+  "FREIDA": {
+   "id": "FREIDA",
+   "name_de": "FREIDA",
+   "desc_de": "",
+   "slot": "inventory",
+   "cost": 12000,
+   "class": "relic",
+   "generated": false,
+   "effects": {},
+   "set": null
+  },
+  "RING_OF_THE_SHADOWBRAND": {
+   "id": "RING_OF_THE_SHADOWBRAND",
+   "name_de": "RING_OF_THE_SHADOWBRAND",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 12000,
+   "class": "relic",
+   "generated": false,
+   "effects": {
+    "attack": 1,
+    "defence": 1,
+    "spellpower": 1,
+    "knowledge": 1
+   },
+   "set": null
+  },
+  "OGRE_CLUB": {
+   "id": "OGRE_CLUB",
+   "name_de": "OGRE_CLUB",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 8500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 5,
+    "initiative_pct": -5
+   },
+   "set": "power"
+  },
+  "OGRE_SHIELD": {
+   "id": "OGRE_SHIELD",
+   "name_de": "OGRE_SHIELD",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 8500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "defence": 5,
+    "initiative_pct": -5
+   },
+   "set": "power"
+  },
+  "TOME_OF_DESTRUCTION": {
+   "id": "TOME_OF_DESTRUCTION",
+   "name_de": "TOME_OF_DESTRUCTION",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "TOME_OF_LIGHT_MAGIC": {
+   "id": "TOME_OF_LIGHT_MAGIC",
+   "name_de": "TOME_OF_LIGHT_MAGIC",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "TOME_OF_DARK_MAGIC": {
+   "id": "TOME_OF_DARK_MAGIC",
+   "name_de": "TOME_OF_DARK_MAGIC",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "TOME_OF_SUMMONING_MAGIC": {
+   "id": "TOME_OF_SUMMONING_MAGIC",
+   "name_de": "TOME_OF_SUMMONING_MAGIC",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "BEGINNER_MAGIC_STICK": {
+   "id": "BEGINNER_MAGIC_STICK",
+   "name_de": "BEGINNER_MAGIC_STICK",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 5000,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "spellpower": 2
+   },
+   "set": null
+  },
+  "RUNIC_WAR_AXE": {
+   "id": "RUNIC_WAR_AXE",
+   "name_de": "RUNIC_WAR_AXE",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 10000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 2,
+    "spellpower": 2
+   },
+   "set": "runic"
+  },
+  "RUNIC_WAR_HARNESS": {
+   "id": "RUNIC_WAR_HARNESS",
+   "name_de": "RUNIC_WAR_HARNESS",
+   "desc_de": "",
+   "slot": "chest",
+   "cost": 10000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "defence": 2,
+    "knowledge": 2
+   },
+   "set": "runic"
+  },
+  "SKULL_OF_MARKAL": {
+   "id": "SKULL_OF_MARKAL",
+   "name_de": "SKULL_OF_MARKAL",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 22000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "spellpower": 5,
+    "knowledge": 5,
+    "morale": -2
+   },
+   "set": null
+  },
+  "BEARHIDE_WRAPS": {
+   "id": "BEARHIDE_WRAPS",
+   "name_de": "BEARHIDE_WRAPS",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 4500,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "defence": 1
+   },
+   "set": null
+  },
+  "DWARVEN_SMITHY_HUMMER": {
+   "id": "DWARVEN_SMITHY_HUMMER",
+   "name_de": "DWARVEN_SMITHY_HUMMER",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 9500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "attack": 3
+   },
+   "set": null
+  },
+  "RUNE_OF_FLAME": {
+   "id": "RUNE_OF_FLAME",
+   "name_de": "RUNE_OF_FLAME",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 6500,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "spellpower": 1
+   },
+   "set": null
+  },
+  "TAROT_DECK": {
+   "id": "TAROT_DECK",
+   "name_de": "TAROT_DECK",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 5500,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "knowledge": 1,
+    "luck": 1
+   },
+   "set": null
+  },
+  "CROWN_OF_LEADER": {
+   "id": "CROWN_OF_LEADER",
+   "name_de": "CROWN_OF_LEADER",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 7000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "morale": 1
+   },
+   "set": null
+  },
+  "MASK_OF_DOPPELGANGER": {
+   "id": "MASK_OF_DOPPELGANGER",
+   "name_de": "MASK_OF_DOPPELGANGER",
+   "desc_de": "",
+   "slot": "head",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "EDGE_OF_BALANCE": {
+   "id": "EDGE_OF_BALANCE",
+   "name_de": "EDGE_OF_BALANCE",
+   "desc_de": "",
+   "slot": "weapon",
+   "cost": 5500,
+   "class": "minor",
+   "generated": true,
+   "effects": {
+    "attack": 3,
+    "defence": -1
+   },
+   "set": null
+  },
+  "RING_OF_MACHINE_AFFINITY": {
+   "id": "RING_OF_MACHINE_AFFINITY",
+   "name_de": "RING_OF_MACHINE_AFFINITY",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 20000,
+   "class": "relic",
+   "generated": true,
+   "effects": {
+    "defence": 1
+   },
+   "set": null
+  },
+  "HORN_OF_PLENTY": {
+   "id": "HORN_OF_PLENTY",
+   "name_de": "HORN_OF_PLENTY",
+   "desc_de": "",
+   "slot": "misc",
+   "cost": 10000,
+   "class": "major",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "RING_OF_UNSUMMONING": {
+   "id": "RING_OF_UNSUMMONING",
+   "name_de": "RING_OF_UNSUMMONING",
+   "desc_de": "",
+   "slot": "finger",
+   "cost": 4800,
+   "class": "minor",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "BOOK_OF_POWER": {
+   "id": "BOOK_OF_POWER",
+   "name_de": "BOOK_OF_POWER",
+   "desc_de": "",
+   "slot": "shield",
+   "cost": 9000,
+   "class": "major",
+   "generated": true,
+   "effects": {},
+   "set": null
+  },
+  "TREEBORN_QUIVER": {
+   "id": "TREEBORN_QUIVER",
+   "name_de": "TREEBORN_QUIVER",
+   "desc_de": "",
+   "slot": "shoulders",
+   "cost": 7000,
+   "class": "major",
+   "generated": true,
+   "effects": {
+    "shooter_attack": 4
+   },
+   "set": "archers_dream"
+  },
+  "PRINCESS": {
+   "id": "PRINCESS",
+   "name_de": "PRINCESS",
+   "desc_de": "",
+   "slot": "inventory",
+   "cost": 99999,
+   "class": "relic",
+   "generated": false,
+   "effects": {},
+   "set": null
+  }
+ },
+ "sets": {
+  "dragons": {
+   "name_de": "",
+   "parts": [
+    "DRAGON_SCALE_ARMOR",
+    "DRAGON_SCALE_SHIELD",
+    "DRAGON_BONE_GRAVES",
+    "DRAGON_WING_MANTLE",
+    "DRAGON_TEETH_NECKLACE",
+    "DRAGON_TALON_CROWN",
+    "DRAGON_EYE_RING",
+    "DRAGON_FLAME_TONGUE"
+   ],
+   "bonuses": {
+    "2": {
+     "attack": 1,
+     "defence": 1,
+     "spellpower": 1,
+     "knowledge": 1
+    },
+    "4": {
+     "tier7_attack": 5,
+     "tier7_defence": 5,
+     "tier7_hp": 20
+    },
+    "6": {
+     "attack": 3,
+     "defence": 3,
+     "spellpower": 3,
+     "knowledge": 3
+    },
+    "8": {
+     "tier7_creature_per_day": 1
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": "",
+    "4": "",
+    "6": "",
+    "8": ""
+   },
+   "beschreibung_klasse": {}
+  },
+  "sar_issus": {
+   "name_de": "",
+   "parts": [
+    "ROBE_OF_MAGI",
+    "STAFF_OF_MAGI",
+    "CROWN_OF_MAGI",
+    "RING_OF_MAGI"
+   ],
+   "bonuses": {
+    "2": {
+     "caster_mana_mult": 2
+    },
+    "4": {
+     "spell_atb_loss_pct": -10
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": "",
+    "4": ""
+   },
+   "beschreibung_klasse": {
+    "2|Wizard": ""
+   }
+  },
+  "dwarven_kings": {
+   "name_de": "",
+   "parts": [
+    "DWARVEN_MITHRAL_CUIRASS",
+    "DWARVEN_MITHRAL_GREAVES",
+    "DWARVEN_MITHRAL_HELMET",
+    "DWARVEN_MITHRAL_SHIELD"
+   ],
+   "bonuses": {
+    "2": {
+     "magic_proof_pct": 40
+    },
+    "4": {
+     "start_stoneskin_deflect": 1
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": "",
+    "4": ""
+   },
+   "beschreibung_klasse": {
+    "2|RuneMage": ""
+   }
+  },
+  "death_embrace": {
+   "name_de": "",
+   "parts": [
+    "CLOAK_OF_MOURNING",
+    "STAFF_OF_VEXINGS",
+    "RING_OF_DEATH",
+    "NECROMANCER_PENDANT"
+   ],
+   "bonuses": {
+    "2": {
+     "enemy_speed": -1
+    },
+    "4": {
+     "enemy_morale_fail_ad_pct": -20
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": "",
+    "4": ""
+   },
+   "beschreibung_klasse": {
+    "2|Necromancer": "",
+    "4|Necromancer": ""
+   }
+  },
+  "lion": {
+   "name_de": "",
+   "parts": [
+    "CROWN_OF_COURAGE",
+    "LION_HIDE_CAPE",
+    "NECKLACE_OF_BRAVERY"
+   ],
+   "bonuses": {
+    "3": {
+     "hero_atb_per_morale_pct": 10
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "3": ""
+   },
+   "beschreibung_klasse": {
+    "2|Knight": ""
+   }
+  },
+  "archers_dream": {
+   "name_de": "",
+   "parts": [
+    "UNICORN_HORN_BOW",
+    "TREEBORN_QUIVER"
+   ],
+   "bonuses": {
+    "2": {
+     "shooter_atb_loss_pct": -30
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": ""
+   },
+   "beschreibung_klasse": {
+    "2|Ranger": ""
+   }
+  },
+  "runic": {
+   "name_de": "",
+   "parts": [
+    "RUNIC_WAR_AXE",
+    "RUNIC_WAR_HARNESS"
+   ],
+   "bonuses": {
+    "2": {
+     "attack": 1,
+     "defence": 1,
+     "spellpower": 1,
+     "knowledge": 1
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": ""
+   },
+   "beschreibung_klasse": {
+    "2|Warlock": ""
+   }
+  },
+  "enlightenment": {
+   "name_de": "",
+   "parts": [
+    "HELM_OF_ENLIGHTMENT",
+    "CHAIN_MAIL_OF_ENLIGHTMENT"
+   ],
+   "bonuses": {
+    "2": {
+     "xp_pct": 15
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": ""
+   },
+   "beschreibung_klasse": {}
+  },
+  "power": {
+   "name_de": "",
+   "parts": [
+    "OGRE_CLUB",
+    "OGRE_SHIELD"
+   ],
+   "bonuses": {
+    "2": {
+     "creature_attack": 3,
+     "hp": 2
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": ""
+   },
+   "beschreibung_klasse": {
+    "2|Barbarian": ""
+   }
+  },
+  "urgash": {
+   "name_de": "",
+   "parts": [
+    "HELM_OF_CHAOS",
+    "NIGHTMARISH_RING"
+   ],
+   "bonuses": {
+    "2": {
+     "attack": 5
+    }
+   },
+   "name_tt": "",
+   "beschreibung": {
+    "2": ""
+   },
+   "beschreibung_klasse": {
+    "2|Demonlord": ""
+   }
+  }
+ }
+}

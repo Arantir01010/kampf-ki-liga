@@ -257,3 +257,13 @@ def test_forschungsplan_hat_keine_abnahme(tmp_path, capsys):
     assert "NICHT BEGONNEN" in aus and "Forschungsplan" in aus
     standard, _ = ablauf.plan_laden("standard")
     assert ablauf.netz_felder(standard) == {"geraet": "cpu", "stapel_netz": None, "forschung": False}
+
+
+def test_experte_lernparameter_hart_ist_vorgabe_und_weich_schaltbar():
+    hart = ablauf.experte_lernparameter({"kl": 0.5})
+    assert hart["ziel"] == "hart" and hart["beta"] == 8.0 and hart["lam"] == 1.0 and hart["kl"] == 0.5
+    assert hart["marge"] == 0.25 and hart["marge_rest"] == 0.05 and hart["lernrate"] == 3e-5
+    weich = ablauf.experte_lernparameter({"ziel": "weich", "beta": 4, "lam": 0.5})
+    assert weich["ziel"] == "weich" and weich["beta"] == 4.0 and weich["lam"] == 0.5
+    with pytest.raises(ValueError):
+        ablauf.experte_lernparameter({"ziel": "mittel"})
